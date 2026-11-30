@@ -486,13 +486,20 @@
       "source_title": "HOW I WILL CREATE MY PRODUCT VIDEOS",
       "quote": "add as the video creator to my marketing suite of tools (build into fit-to-brand)",
       "status": "open",
-      "tier": 1,
+      "tier": 2,
       "impact": 0.4,
       "deadline": null,
       "first_seen": "2026-10-16",
       "completed": null,
       "category": "money-machine",
-      "why": "money: money-machine"
+      "why": "money: money-machine | demoted: stale",
+      "demoted_from": 1,
+      "demoted_at": "2026-11-30",
+      "checkin_state": "demoted",
+      "checkin_due": "2026-11-30",
+      "checkin_at": "2026-11-30",
+      "checkin_jev": 0.33,
+      "checkin_reason": "jev 0.33"
     },
     {
       "id": "t025",
@@ -37912,6 +37919,23 @@
       "category": "money-machine",
       "why": "Completes job-hunting automation; money-machine category (t016 covers UI but this is the full finish)",
       "effort": "M"
+    },
+    {
+      "id": "b2163",
+      "title": "Search tweets for how to get Muse bot account in Nigeria",
+      "source_note": "6374f53c-4a64-459a-93d1-39e31f53dcc0",
+      "source_title": "2100 + 500 bread and akara",
+      "quote": "search all tweets for how to get muse bot account in Nigeria. some example tweets: https://x.com/PersonalRa25/status/2126954551299186913, https://x.com/youtubepriest01/status/2126577010667319376, https://x.com/EmekaOghali/status/2126310268388900867",
+      "status": "open",
+      "tier": 3,
+      "impact": 0.1,
+      "deadline": null,
+      "soft_deadline": null,
+      "first_seen": "2026-11-29",
+      "completed": null,
+      "category": "none",
+      "why": "Explicit action to search tweets for Muse bot access info; no money consequence, info-only",
+      "effort": "S"
     }
   ]
 }
