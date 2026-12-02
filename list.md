@@ -1,4 +1,4 @@
-# Open tasks by importance — updated 2026-11-30 15:01
+# Open tasks by importance — updated 2026-12-02 07:04
 
 1. [P1] [money-machine] Finish end-to-end automation of opportunity_desk-twitter_scraper-cold_email combo and write step-by-step processes
 2. [P1] [new-opportunity] Set up AI consulting business (theory-of-constraints framework, business process, cold-email profile, lead-gen, eval process, payment method)
@@ -6,139 +6,139 @@
 4. [P1] [money-machine] On any freellmapi error, copy the session traces and compare against saved direct API traces
 5. [P1] [blocks-work] [started] Restore the AUTH_DEV dev login to unblock QA
 6. [P1] [money-machine] [started] Pitch Yonder VC with the PITCH subject line
-7. [P1] [money-machine] Split every decision tool and sub-feature into individual apps, then combine them into market-ready suites
-8. [P1] [money-machine] Build the multi-user web SaaS: own keys free, Telegram free, and N5k per month paid tier
-9. [P1] Each morning pull all job, opportunity and freelance alerts, then apply and run the distilled Omoalhaja process
-10. [P1] [money-machine] Later turn the whole job-hunting into a WhatsApp bot
-11. [P1] [money-machine] Repeat that local business play for Nigeria and West Africa, adapting the automated workflow audit tool
-12. [P1] [money-machine] Build a cold email template for pitching the AI automation agency, combined with the workflow audit tool
-13. [P1] [money-machine] Send cold emails today
-14. [P1] [money-machine] Expand the architecture tool to CAD and to steel and manufacturing, starting with dad's Dorman Long
-15. [P1] [money-machine] Daily morning routine: collate twitter hiring tweets, batch cold-email processing, mass manual sending (first 3 hours)
-16. [P1] [money-machine] Cold-email: add feature for custom CVs based on personal_context (plus manually run CV customisation per job)
-17. [P1] [money-machine] Cold-email: study and implement the /goal-style continuous-run pattern for long batch jobs (dossiers without 'continue' prompts)
-18. [P1] [money-machine] Use 1000 Flow credits: mine image/video gen guides, point at codebase/specs/chats, run end-to-end for 3 products to promote (TASK 2)
-19. [P1] [money-machine] Adapt solarone marketing tool to work with any project/product; make twitter tool plug into it at all endpoints
-20. [P1] [money-machine] Cold-email: add wellspoken/Toastmasters interview prep resources to the interview feature (job-hunting and job-ops)
-21. [P1] [money-machine] Send the cold email
-22. [P1] [money-machine] Use Twitter scraper to track things, package and send to telegram channels
-23. [P1] [money-machine] Work through the cold DM Twitter guides one by one
-24. [P1] [money-machine] Write the SolarSizer case study article, first AI draft
-25. [P1] [money-machine] Begin part 2 of solar business marketing
-26. [P1] [money-machine] Track new free tier providers via twitter/reddit scrapers
-27. [P1] [money-machine] Test the Pomerado browser-use tool for job hunting
-28. [P1] [money-machine] Pull freelance gigs from the Twitter scraper and add them to Opportunity Desk
-29. [P1] [money-machine] Turn the Instagram cold email into a reusable template
-30. [P1] [money-machine] Add current community research to every grant and funding application
-31. [P1] [money-machine] Build freelance gig template from instagram response
-32. [P1] [money-machine] Collect opportunity accounts and platforms from opportunity and job tweets, add to opportunity_desk
-33. [P1] [money-machine] Add all free API models manually to opencode and the deepseek harness
-34. [P1] [money-machine] Manually test each NVIDIA NIM model; keys show green but it has not worked for some time
-35. [P1] [money-machine] Add the fully tested free APIs to freellmapi only after all manual testing passes
-36. [P1] [money-machine] Fix hermes agent as the second backup after free APIs in opencode and the deepseek harness
-37. [P1] [money-machine] Snowball-search bookmarks for tweets similar to the two AI gig example tweets
-38. [P1] [money-machine] Make the mercor twitter_scraper output a daily morning list of AI gigs to apply to
-39. [P1] [money-machine] Find and test the simplest browser automation tooling for form filling until one works satisfactorily
-40. [P1] [money-machine] Market Github-pia using the twitter tool: compare major products and find better open-source implementations
-41. [P1] [money-machine] Alert within five minutes when a job application goes live in Opportunity Desk
-42. [P1] [money-machine] Compare every SolarSizer SDK deploy and merge the working fixes
-43. [P1] [money-machine] [started] Finish the OpenCode agent version of the job workflow
-44. [P1] [money-machine] Redesign SolarSizer
-45. [P1] [money-machine] Redesign the gift recommender
-46. [P1] [money-machine] Build the job-hunting trait analysis from job descriptions and LinkedIn profiles
-47. [P1] [money-machine] Add an important-things morning briefing to task-digest
-48. [P1] [money-machine] Add a Gmail draft connector so a finished cold email needs one click
-49. [P1] [money-machine] Add full analytics and A/B testing to the cold email tool
-50. [P1] [money-machine] Add gmail draft connector to people search tool
-51. [P1] [money-machine] Add follow-up sequence automation to people search
-52. [P1] [money-machine] Build analytics for cold email A/B testing
-53. [P1] [money-machine] Test each added API on a multi-turn test and copy out full traces and session history
-54. [P1] [money-machine] Connect opportunity_desk feeds and twitter_scraper automations to the cold-email tool
-55. [P1] [money-machine] Merge job-hunting and opportunity_desk into one tool
-56. [P1] [money-machine] Make job-hunting a standalone tool/repo and plugin independent of Hermes, running on pi or Cloudflare pi harness
-57. [P1] [money-machine] Merge all daily notification outputs into task-digest app (single what-to-do-today page)
-58. [P1] [money-machine] Extract 2 days of bookmarked job openings and opportunities into opportunity_desk
-59. [P1] [money-machine] List every freelance role and client request from Upwork and other gig sites in bookmarked tweets, then mark those fulfillable with >80% certainty from personal context
-60. [P1] [money-machine] Combine all 3 tools together via session search
-61. [P1] [money-machine] Finish solarsizer: extract feature updates from commits
-62. [P1] [money-machine] Fix job-hunting auto-apply with mirage VLM model
-63. [P1] [money-machine] Run the AI-jobs pipeline: scrape with twitter_scraper, auto-fill with job-hunting, apply manually
-64. [P1] [money-machine] Turn the followed application processes into gig automation
-65. [P1] [money-machine] Run the opportunities pipeline: scrape with twitter_scraper, fill applications with cold-email
-66. [P1] [money-machine] Build independent plugins for all AI agents, IDEs, bots and the web version with Pi Harness
-67. [P1] [money-machine] Have the AI implement and test the cactus and mirage tools first
-68. [P1] [money-machine] Fix up gift-recommender and cold-email businesses to use it for end-of-year gifts
-69. [P1] [money-machine] Fix up SolarSizer and cold-email individuals and businesses on solar packages as year-end gifts
-70. [P1] [incoming-window] Find every bookmarked list of startup deadlines on Twitter
-71. [P1] [incoming-window] Search the bookmarks for hackathons and funding closing in two days
-72. [P1] Reply again with my best newest project from the GitHub repo
-73. [P1] [incoming-window] Find all grant deadlines from bookmarked twitter lists — due 2026-11-18
-74. [P1] [money-machine] Build the Retatrutide website quickly
-75. [P1] [money-machine] Add the watt meter as a prominent product on the site
-76. [P1] [money-machine] Add a home load sizing guide and load calculation spreadsheet to the site
-77. [P1] [money-machine] Add monthly total power generation effects to the usage profile PDF export
-78. [P1] [money-machine] Add new product type for wires, crimps and other solar setups before the scraper
-79. [P1] [money-machine] Add a cart to the site
-80. [P1] [money-machine] Run the existing job-hunting end-to-end pipeline in opencode and antigravity with crons
-81. [P1] [money-machine] Build the jiji scraper from scratch for the solar site
-82. [P1] [money-machine] Add all the websites to scrape and curate Nigerian solar sellers
-83. [P1] [money-machine] Finish the dating app and run Twitter marketing targeting japa people returning in December
-84. [P1] [started] Clean and reinsert the RAM in the laptop
-85. [P1] [money-machine] Add pictures to the hardware database
-86. [P1] [money-machine] Generalise scraper to be global
-87. [P1] [money-machine] Use opportunity_desk-twitter_scrapers-cold_email combo for subsequent credit applications
-88. [P1] [money-machine] Make UGC videos for my product using treg UGC skill
-89. [P1] [money-machine] A/B test cold email research and multi-stage strategies
-90. [P1] [money-machine] Build an open-ended dynamic skill for building strategies using the 100 bookmarked build-strategy-with-ai tweets as templates
-91. [P1] [incoming-window] Change location to fix micro1 camera issue
-92. [P1] [incoming-window] Retry the AskEthos voice calls
-93. [P1] [money-machine] Add Solar Sizer module: what my setup can power and how to adjust usage to fit
-94. [P1] [money-machine] Add Solar Sizer module: compare setup cost against budget
-95. [P1] [money-machine] Show the list of deadlines on the desktop page every morning
-96. [P1] [money-machine] Add AI natural language chat to Solar Sizer
-97. [P1] [money-machine] Implement useful parts of treg job report (6, 7, 11, 12) into job hunting process
-98. [P1] [blocks-work] Audit opencode session to identify refactor mess: list deleted/changed/restored files
-99. [P1] [money-machine] Finish hermes-to-general plugin refactoring and all-configs GUI control plane for job-hunting
-100. [P1] [money-machine] Combine opportunity_desk, twitter_scraper, cold_email, job_hunting into automated job/opportunity hunter
-101. [P1] [blocks-work] Red-team analysis and systematic refactor of prediction market project (github/local divergence)
-102. [P2] [value] Get Google Pro plan working in opencode (outside Antigravity)
-103. [P2] [outgoing-due] [value] Pay the one-time $25 Google developer fee to start deploying apps
-104. [P2] [value] Set up the product video creation tools this month
-105. [P2] [money-machine] [value] Start manual job applications and cold DMs via threads
-106. [P2] [incoming-window] [value] Apply to the Google form by tomorrow
-107. [P2] [incoming-promised] [value] Create and send the invoice to Seun
-108. [P2] [incoming-window] [value] Finish the job application
-109. [P2] [money-machine] [value] Register both products on CDCARE immediately
-110. [P2] [client-job] [value] Find South Western Ontario aggregators of trades companies first
-111. [P2] [money-machine] [value] Finish the retatrutide (peptide business) setup quickly
-112. [P2] [money-machine] [value] Open the WhatsApp Business account for SolarSizer today
-113. [P2] [incoming-window] [value] Set up Pioneer free tokens with OpenCode and Codex for June and July
-114. [P2] [money-machine] [value] Build the punter EV calculator/tracker for World Cup (which punters to bet on)
-115. [P2] [value] Finish the auto-apply extension, run 100 test applications, start 100 job-site scripts
-116. [P2] [value] Practice gratitude toward loved ones when angry
-117. [P2] [money-machine] [value] Set up Hermes desktop and mobile (Telegram) and test the free API
-118. [P2] [money-machine] [value] Build the Hermes job-hunting setup (agents, skills, rules, automated applications capped at 10-20/day)
-119. [P2] [money-machine] [value] Package the whole setup into a single licensed tool, record the video and list it on Selar (N30k/$100; N60k/$150 tier)
-120. [P2] [value] Manually apply for jobs (VA, customer support, low-level roles) every day
-121. [P2] [money-machine] [value] Run plain Hermes browser-use tests and an autoresearch loop until it is fixed
-122. [P2] [money-machine] [value] Start automation agency outreach now with Hermes-sourced customers
-123. [P2] [money-machine] [value] Run manual cold DMs with the Sales Nav trial
-124. [P2] [money-machine] [value] Build prioritization tool API endpoints served over the cloud
-125. [P2] [money-machine] [value] Define every hourly service role, the offer and the customers
-126. [P2] [money-machine] [value] Package QMD v1 with one base and 1-2 pay features
-127. [P2] [money-machine] [value] Build the Focus prioritization noteapp on Bolt and ship it
-128. [P2] [money-machine] [value] Fully integrate newsjack into solarone marketing
-129. [P2] [money-machine] [value] Run the 2500 naira TikTok ad for web design clients today
-130. [P2] [money-machine] [value] Define exactly what I will sell before starting cold outreach, using Qmd over my notes
-131. [P2] [blocks-work] [value] Merge the v1 and v2 AHPAS specs into the hybrid v2.0 core and planning outputs, replacing the older GLM v1
-132. [P2] [money-machine] [value] Ensure the automated cold outreach tool covers the tips from the linked guidance
-133. [P2] [money-machine] [value] Have gemini or muse audit the solarone marketing specs against github forks and bookmarks, then finish the tool
-134. [P2] [money-machine] [value] Build the open-source network monitor that can do all GlassWire can do and more, on desktop and mobile
-135. [P2] [value] Do manual job applications, grant applications and cold outreach via the ParameterAI website
-136. [P2] [money-machine] [value] Operationalise 1-2 GUI and frontend design skills into commercial website design work
-137. [P2] [money-machine] [value] Make launch and product videos for the Pangram writing skill and MTN, including the VPN
-138. [P2] [money-machine] [value] Advertise in all academic Facebook groups, threads groups, discords, telegrams, IG groups and forums
-139. [P2] [incoming-window] [value] Complete the TypeSafe job application by tomorrow morning, showing the jev-built specs
+7. [P1] [money-machine] Repeat that local business play for Nigeria and West Africa, adapting the automated workflow audit tool
+8. [P1] [money-machine] Build a cold email template for pitching the AI automation agency, combined with the workflow audit tool
+9. [P1] [money-machine] Send cold emails today
+10. [P1] [money-machine] Expand the architecture tool to CAD and to steel and manufacturing, starting with dad's Dorman Long
+11. [P1] [money-machine] Daily morning routine: collate twitter hiring tweets, batch cold-email processing, mass manual sending (first 3 hours)
+12. [P1] [money-machine] Cold-email: add feature for custom CVs based on personal_context (plus manually run CV customisation per job)
+13. [P1] [money-machine] Cold-email: study and implement the /goal-style continuous-run pattern for long batch jobs (dossiers without 'continue' prompts)
+14. [P1] [money-machine] Use 1000 Flow credits: mine image/video gen guides, point at codebase/specs/chats, run end-to-end for 3 products to promote (TASK 2)
+15. [P1] [money-machine] Adapt solarone marketing tool to work with any project/product; make twitter tool plug into it at all endpoints
+16. [P1] [money-machine] Cold-email: add wellspoken/Toastmasters interview prep resources to the interview feature (job-hunting and job-ops)
+17. [P1] [money-machine] Send the cold email
+18. [P1] [money-machine] Use Twitter scraper to track things, package and send to telegram channels
+19. [P1] [money-machine] Work through the cold DM Twitter guides one by one
+20. [P1] [money-machine] Write the SolarSizer case study article, first AI draft
+21. [P1] [money-machine] Begin part 2 of solar business marketing
+22. [P1] [money-machine] Track new free tier providers via twitter/reddit scrapers
+23. [P1] [money-machine] Test the Pomerado browser-use tool for job hunting
+24. [P1] [money-machine] Pull freelance gigs from the Twitter scraper and add them to Opportunity Desk
+25. [P1] [money-machine] Turn the Instagram cold email into a reusable template
+26. [P1] [money-machine] Add current community research to every grant and funding application
+27. [P1] [money-machine] Build freelance gig template from instagram response
+28. [P1] [money-machine] Collect opportunity accounts and platforms from opportunity and job tweets, add to opportunity_desk
+29. [P1] [money-machine] Add all free API models manually to opencode and the deepseek harness
+30. [P1] [money-machine] Manually test each NVIDIA NIM model; keys show green but it has not worked for some time
+31. [P1] [money-machine] Add the fully tested free APIs to freellmapi only after all manual testing passes
+32. [P1] [money-machine] Fix hermes agent as the second backup after free APIs in opencode and the deepseek harness
+33. [P1] [money-machine] Snowball-search bookmarks for tweets similar to the two AI gig example tweets
+34. [P1] [money-machine] Make the mercor twitter_scraper output a daily morning list of AI gigs to apply to
+35. [P1] [money-machine] Find and test the simplest browser automation tooling for form filling until one works satisfactorily
+36. [P1] [money-machine] Market Github-pia using the twitter tool: compare major products and find better open-source implementations
+37. [P1] [money-machine] Combine all 3 tools together via session search
+38. [P1] [money-machine] Finish solarsizer: extract feature updates from commits
+39. [P1] [money-machine] Fix job-hunting auto-apply with mirage VLM model
+40. [P1] [money-machine] Alert within five minutes when a job application goes live in Opportunity Desk
+41. [P1] [money-machine] Compare every SolarSizer SDK deploy and merge the working fixes
+42. [P1] [money-machine] [started] Finish the OpenCode agent version of the job workflow
+43. [P1] [money-machine] Redesign SolarSizer
+44. [P1] [money-machine] Redesign the gift recommender
+45. [P1] [money-machine] Build the job-hunting trait analysis from job descriptions and LinkedIn profiles
+46. [P1] [money-machine] Add an important-things morning briefing to task-digest
+47. [P1] [money-machine] Add a Gmail draft connector so a finished cold email needs one click
+48. [P1] [money-machine] Add full analytics and A/B testing to the cold email tool
+49. [P1] [money-machine] Add gmail draft connector to people search tool
+50. [P1] [money-machine] Add follow-up sequence automation to people search
+51. [P1] [money-machine] Build analytics for cold email A/B testing
+52. [P1] [money-machine] Test each added API on a multi-turn test and copy out full traces and session history
+53. [P1] [money-machine] Connect opportunity_desk feeds and twitter_scraper automations to the cold-email tool
+54. [P1] [money-machine] Merge job-hunting and opportunity_desk into one tool
+55. [P1] [money-machine] Make job-hunting a standalone tool/repo and plugin independent of Hermes, running on pi or Cloudflare pi harness
+56. [P1] [money-machine] Merge all daily notification outputs into task-digest app (single what-to-do-today page)
+57. [P1] [money-machine] Extract 2 days of bookmarked job openings and opportunities into opportunity_desk
+58. [P1] [money-machine] List every freelance role and client request from Upwork and other gig sites in bookmarked tweets, then mark those fulfillable with >80% certainty from personal context
+59. [P1] [money-machine] Run the AI-jobs pipeline: scrape with twitter_scraper, auto-fill with job-hunting, apply manually
+60. [P1] [money-machine] Turn the followed application processes into gig automation
+61. [P1] [money-machine] Run the opportunities pipeline: scrape with twitter_scraper, fill applications with cold-email
+62. [P1] [money-machine] Build independent plugins for all AI agents, IDEs, bots and the web version with Pi Harness
+63. [P1] [money-machine] Have the AI implement and test the cactus and mirage tools first
+64. [P1] [money-machine] Fix up gift-recommender and cold-email businesses to use it for end-of-year gifts
+65. [P1] [money-machine] Fix up SolarSizer and cold-email individuals and businesses on solar packages as year-end gifts
+66. [P1] [money-machine] Build the Retatrutide website quickly
+67. [P1] [money-machine] Add the watt meter as a prominent product on the site
+68. [P1] [money-machine] Add a home load sizing guide and load calculation spreadsheet to the site
+69. [P1] [money-machine] Add monthly total power generation effects to the usage profile PDF export
+70. [P1] [money-machine] Add new product type for wires, crimps and other solar setups before the scraper
+71. [P1] [money-machine] Add a cart to the site
+72. [P1] [money-machine] Run the existing job-hunting end-to-end pipeline in opencode and antigravity with crons
+73. [P1] [money-machine] Build the jiji scraper from scratch for the solar site
+74. [P1] [money-machine] Add all the websites to scrape and curate Nigerian solar sellers
+75. [P1] [money-machine] Finish the dating app and run Twitter marketing targeting japa people returning in December
+76. [P1] [incoming-window] Find every bookmarked list of startup deadlines on Twitter
+77. [P1] [incoming-window] Search the bookmarks for hackathons and funding closing in two days
+78. [P1] Reply again with my best newest project from the GitHub repo
+79. [P1] [incoming-window] Find all grant deadlines from bookmarked twitter lists — due 2026-11-18
+80. [P1] [money-machine] Add pictures to the hardware database
+81. [P1] [money-machine] Generalise scraper to be global
+82. [P1] [started] Clean and reinsert the RAM in the laptop
+83. [P1] [money-machine] Use opportunity_desk-twitter_scrapers-cold_email combo for subsequent credit applications
+84. [P1] [money-machine] Make UGC videos for my product using treg UGC skill
+85. [P1] [money-machine] A/B test cold email research and multi-stage strategies
+86. [P1] [money-machine] Build an open-ended dynamic skill for building strategies using the 100 bookmarked build-strategy-with-ai tweets as templates
+87. [P1] [incoming-window] Change location to fix micro1 camera issue
+88. [P1] [incoming-window] Retry the AskEthos voice calls
+89. [P1] [money-machine] Add Solar Sizer module: what my setup can power and how to adjust usage to fit
+90. [P1] [money-machine] Add Solar Sizer module: compare setup cost against budget
+91. [P1] [money-machine] Show the list of deadlines on the desktop page every morning
+92. [P1] [money-machine] Add AI natural language chat to Solar Sizer
+93. [P1] [money-machine] Implement useful parts of treg job report (6, 7, 11, 12) into job hunting process
+94. [P1] [blocks-work] Audit opencode session to identify refactor mess: list deleted/changed/restored files
+95. [P1] [money-machine] Finish hermes-to-general plugin refactoring and all-configs GUI control plane for job-hunting
+96. [P1] [money-machine] Combine opportunity_desk, twitter_scraper, cold_email, job_hunting into automated job/opportunity hunter
+97. [P1] [blocks-work] Red-team analysis and systematic refactor of prediction market project (github/local divergence)
+98. [P2] [value] Get Google Pro plan working in opencode (outside Antigravity)
+99. [P2] [outgoing-due] [value] Pay the one-time $25 Google developer fee to start deploying apps
+100. [P2] [value] Set up the product video creation tools this month
+101. [P2] [money-machine] [value] Start manual job applications and cold DMs via threads
+102. [P2] [incoming-window] [value] Apply to the Google form by tomorrow
+103. [P2] [incoming-promised] [value] Create and send the invoice to Seun
+104. [P2] [incoming-window] [value] Finish the job application
+105. [P2] [money-machine] [value] Register both products on CDCARE immediately
+106. [P2] [client-job] [value] Find South Western Ontario aggregators of trades companies first
+107. [P2] [money-machine] [value] Finish the retatrutide (peptide business) setup quickly
+108. [P2] [money-machine] [value] Open the WhatsApp Business account for SolarSizer today
+109. [P2] [incoming-window] [value] Set up Pioneer free tokens with OpenCode and Codex for June and July
+110. [P2] [money-machine] [value] Build the punter EV calculator/tracker for World Cup (which punters to bet on)
+111. [P2] [value] Finish the auto-apply extension, run 100 test applications, start 100 job-site scripts
+112. [P2] [value] Practice gratitude toward loved ones when angry
+113. [P2] [money-machine] [value] Set up Hermes desktop and mobile (Telegram) and test the free API
+114. [P2] [money-machine] [value] Build the Hermes job-hunting setup (agents, skills, rules, automated applications capped at 10-20/day)
+115. [P2] [money-machine] [value] Package the whole setup into a single licensed tool, record the video and list it on Selar (N30k/$100; N60k/$150 tier)
+116. [P2] [value] Manually apply for jobs (VA, customer support, low-level roles) every day
+117. [P2] [money-machine] [value] Run plain Hermes browser-use tests and an autoresearch loop until it is fixed
+118. [P2] [money-machine] [value] Start automation agency outreach now with Hermes-sourced customers
+119. [P2] [money-machine] [value] Run manual cold DMs with the Sales Nav trial
+120. [P2] [money-machine] [value] Build prioritization tool API endpoints served over the cloud
+121. [P2] [money-machine] [value] Define every hourly service role, the offer and the customers
+122. [P2] [money-machine] [value] Package QMD v1 with one base and 1-2 pay features
+123. [P2] [money-machine] [value] Build the Focus prioritization noteapp on Bolt and ship it
+124. [P2] [money-machine] [value] Fully integrate newsjack into solarone marketing
+125. [P2] [money-machine] [value] Run the 2500 naira TikTok ad for web design clients today
+126. [P2] [money-machine] [value] Define exactly what I will sell before starting cold outreach, using Qmd over my notes
+127. [P2] [blocks-work] [value] Merge the v1 and v2 AHPAS specs into the hybrid v2.0 core and planning outputs, replacing the older GLM v1
+128. [P2] [money-machine] [value] Ensure the automated cold outreach tool covers the tips from the linked guidance
+129. [P2] [money-machine] [value] Have gemini or muse audit the solarone marketing specs against github forks and bookmarks, then finish the tool
+130. [P2] [money-machine] [value] Build the open-source network monitor that can do all GlassWire can do and more, on desktop and mobile
+131. [P2] [value] Do manual job applications, grant applications and cold outreach via the ParameterAI website
+132. [P2] [money-machine] [value] Operationalise 1-2 GUI and frontend design skills into commercial website design work
+133. [P2] [money-machine] [value] Make launch and product videos for the Pangram writing skill and MTN, including the VPN
+134. [P2] [money-machine] [value] Advertise in all academic Facebook groups, threads groups, discords, telegrams, IG groups and forums
+135. [P2] [incoming-window] [value] Complete the TypeSafe job application by tomorrow morning, showing the jev-built specs
+136. [P2] [money-machine] [value] Split every decision tool and sub-feature into individual apps, then combine them into market-ready suites
+137. [P2] [money-machine] [value] Build the multi-user web SaaS: own keys free, Telegram free, and N5k per month paid tier
+138. [P2] [value] Each morning pull all job, opportunity and freelance alerts, then apply and run the distilled Omoalhaja process
+139. [P2] [money-machine] [value] Later turn the whole job-hunting into a WhatsApp bot
 140. [P2] [value] Send LinkedIn cold emails using the summary template plus the personal context folder
 141. [P2] [money-machine] [value] Add that AI pilot failure list and all his tweets as checklists to expand the workflow automation audit tool
 142. [P2] [incoming-window] [value] Deeply research a16z speedrun, note my previous mistakes, and reapply by October 8th
@@ -184,1024 +184,1024 @@
 182. [P2] [value] Search all bookmarks for hiring and cold outreach keywords, one keyword at a time
 183. [P2] [incoming-window] [value] Drop all 101 Tangent open roles in at once and run the full pipeline
 184. [P2] [incoming-window] [value] Drop all 50+ Plaid open roles in at once and run the full pipeline
-185. [P2] [value] Send 50 cold LinkedIn DMs using the summarised Omoalhaja method
-186. [P2] [value] Go through all my twitter bookmarks and list every new job directory, using their tweets as keywords for more
-187. [P2] [value] Build a website with demo, ICP and an optional deck for each project, first two for job applications
-188. [P2] [value] Grill with Snow Bunny to build very detailed interactive demos, then practise on all my repos and specs
-189. [P2] [value] Build the perfect demo engine first, then pick one website example for each of the 60+ repos
-190. [P2] [value] Build the scrapers that are the only thing blocking modelAPI, the real estate site, SolarSizer and the forwarder
-191. [P2] [value] Do the Twitter crawl today
-192. [P2] [value] Finish Obsidian so I can start semantic search
-193. [P2] [value] Update LinkedIn and the personal portfolio website, using the many saved guides
-194. [P2] [value] Turn all my ideas and projects into interactive demo websites, including spec-only projects with no code
-195. [P2] [value] Prove I am chronically online by tracking trends with timestamps that predate the events
-196. [P2] [value] Then cold email all the frontier labs
-197. [P2] [value] Search the n8n corpus deeply for twitter automations meeting the six criteria and build it as a native Cloudflare app
-198. [P2] [value] Integrate freellmapi into the IDEs and use it as the API endpoint for all my AI apps
-199. [P2] [value] Finish getting my Google pro plan working in both opencode and hermes
-200. [P2] [value] Optimise LinkedIn profile (use bookmarked prompt)
-201. [P2] [new-opportunity] [value] Set up data-selling business (find bookmarked set-up tweets, automated framework, quick animated website, payment method)
-202. [P2] [value] Map all projects against each other: which work in synergy, in what sequence, which merge into hybrids
-203. [P2] [value] Audit all 180 ModelAPI scrapers: test each one, list platform/endpoint/exact outputs with samples, write fix plan for broken ones
-204. [P2] [started] [value] Get google plan to work globally
-205. [P2] [value] Create social media and marketing plans targeting East Africa
-206. [P2] [value] Integrate freellmapi into IDEs
-207. [P2] [value] Fix hermes agent
-208. [P2] [value] Finish all dynamic crawlers and updated data for rent-or-by, then add the last set of features
-209. [P2] [value] Cold-email: feed past cold DMs and personal-context application answers in as a new profile for more natural, less AI-sounding writing
-210. [P2] [value] Read every Jobmate feature and list what to implement here
-211. [P2] [value] Track every new free tier provider posted on Twitter
-212. [P2] [value] Collate every API gateway and inference provider into bestmodelpicker
-213. [P2] [started] [value] Make FreeLLMAPI available in the deepseek harness and every other harness
-214. [P2] [value] Add every provider key to FreeLLMAPI and Experiential, in rank order
-215. [P2] [value] Export all AI chats, Google Keep and text files into personal_context
-216. [P2] [value] Update portfolio, hide old repos on GitHub and refresh LinkedIn
-217. [P2] [incoming-window] [value] Search twitter bookmarks for pre-seed funding opportunities
-218. [P2] [incoming-window] [value] Search twitter bookmarks for startup token fundings
-219. [P2] [incoming-window] [value] Export all AI chats and their generated files, keep plus all txt files, as funding-application raw material
-220. [P2] [value] Work on the founder video: mine motion-video and video-asset tweets, shortlist repos, then discuss
-221. [P2] [incoming-window] [value] Batch-craft the startup programme applications with personal_context
-222. [P2] [incoming-window] [value] Run the personal_context skill for the pre-seed funding hunt
-223. [P2] [incoming-window] [value] Run the personal_context skill for startup token funding hunts
-224. [P2] [incoming-window] [value] Finish the hackathon/grant/funding application
-225. [P2] [incoming-window] [value] Cold-email Canadian admission coordinators about research-fit scholarship programs, then repeat for Netherlands, Italy, Austria
-226. [P2] Make the note cutoff date a user setting
-227. [P2] Add full traces for dropped tasks
-228. [P2] Change the job-ops AI API to a better free one
-229. [P2] Load $2 into Treg for the cold-email follow-ups
-230. [P2] Compare brewkeg.dev pricing with current user-reported Claude plan costs per million tokens
-231. [P2] Set up UptimeRobot pinging to keep all startup sites active
-232. [P2] Add voice input to the to-do app
-233. [P2] Call Alex and send him voice notes
-234. [P2] Add mandatory offline mode to the sound manager app
-235. [P2] Buy new clothes
-236. [P2] Order the three-pack attitude spray from Lagos
-237. [P2] Run the sophia script to optimize the laptop, then install GlassWire
-238. [P2] Solve the data leaks and data issues, likely reinstalling glasswire
-239. [P2] Create the grilling and mastery module and embed it into all my apps
-240. [P2] Join the crawler tool to QMD and compare it to the job-hunting suite for gaps or redundancy
-241. [P2] Check whether my prioritization engine solves analysis paralysis and when to stop and just do the work
-242. [P2] Compare my prioritization engine and noteapp against the proactive features of every assistant bot
-243. [P2] Give ChatGPT my data records, opencode exports and Chrome history to find what used the high data
-244. [P2] Run the ICP analysis for all 100+ use cases to power all content and general marketing
-245. [P2] Add the seven remote job boards, Remoters through Remotely.jobs, as sources
-246. [P2] Compare opportunity-radar and job-hunting cold email systems to avoid rebuilding the same features
-247. [P2] Implement the remaining opportunity-radar features, then join the tool and redesign with emilkowalski and hyperframes
-248. [P2] Design pseudo-semantic search over Twitter by looping keyword search and AI pattern analysis
-249. [P2] List all my rants over the last year and turn them into blog posts or voice notes to show taste
-250. [P2] Save the bookmark search scripts together as a module for repeatedly searching for hiring tweets
-251. [P2] Add a control plane to construct and add multiple individual search queries and their schedules
-252. [P2] Use grilling skills as the onboarding UI framework: minimal settings first, then the most important ones
-253. [P2] Then search my forked repos to finalise the processes for both websites and pitch decks
-254. [P2] Finish finalizing the Obsidian smart-connections system with my Gemini pro plan
-255. [P2] Fix the hermes agent and use its free tier as a coding alternative to opencode
-256. [P2] [started] Use github deploy commit state to create all scrapers
-257. [P2] Install freellm api globally
-258. [P2] Audit 180 scrapers in ModelAPI
-259. [P2] Add sticky note functionality to daily digest
-260. [P2] Add shuffle button to tier one tasks in daily digest
-261. [P2] Compile list of tech sales job roles
-262. [P2] Implement diagnostic walk-through for system performance
-263. [P2] Connect Gmail auth to job-ops
-264. [P2] Finish the NFX scraping
-265. [P2] Fix OpenCode with GLM-5.3 in the deepseek harness
-266. [P2] Run the AI governance portfolio project: review a regular AI tool's privacy policy, document risks, recommend controls
-267. [P2] Decide if freellmapi scoring should switch to AA index with benchmark fallbacks, and design the seam
-268. [P2] Use jev-job-search repo to fix the auto-application feature of job-hunting
-269. [P2] Run /setup-matt-pocock-skills then /grill-with-docs before building the free twitter automation tool
-270. [P2] Finish the telegram forwarder after the twitter tools, after checking my notes for the full list
-271. [P2] Find freellm desktop shortcut and settings
-272. [P2] Move 'hardware db' tab to admin-only access
-273. [P2] Add 'starting from N135,000' price subtitle to internet device cards
-274. [P2] Move 'profiles' and 'results' tabs to a dropdown beside the 'save profile' button
-275. [P2] Add a 'buy' button to each product in the 'products' and 'internet' tabs
-276. [P2] Reorganize the convoluted product catalog categories into a clear structure
-277. [P2] Create a dedicated System Configuration Details modal for internet devices
-278. [P2] [value] Customise CV for gig applications
-279. [P2] [incoming-window] [value] Complete Polygon Labs job application and cold email
-280. [P2] [incoming-window] [value] Apply and cold email for strimblez opportunity and OpenAI startup roles
-281. [P2] [incoming-window] [value] Cold email Keanaalabre opportunity
-282. [P2] [incoming-window] [value] Apply and cold email caromcc_ opportunity
-283. [P2] [incoming-window] [value] Apply for Sentient Foundation grant
-284. [P2] [incoming-window] [value] Apply for Alive Prize using old responses
-285. [P2] [incoming-window] [value] Apply and complete remaining opentrain/micro1 applications
-286. [P2] [incoming-window] [value] Process every VisaJobsDaily job
-287. [P2] Fix or pause the failing Verify cron config job (failed 75 runs)
-288. [P2] Make AI Studio with Neon the new coding environment (stop using Antigravity)
-289. [P2] Read the mercor guides (bookmarked)
-290. [P2] Create ChatGPT script to monitor network — due 2026-11-28
-291. [P3] [client-job] [value] Build the Omni-Sourcing Engine zero-backend orchestrator with an IndexedDB browser brain
-292. [P3] [money-machine] [value] Build the solar website with prompt C
-293. [P3] [money-machine] [value] Build the SolarOne website skeleton and all pages from the hybrid architecture prompts
-294. [P3] [client-job] [value] Write the Seun sourcing crawler code
-295. [P3] [value] Build the comparison/router plugin with provider list, AA evals and intelligent routing
-296. [P3] [money-machine] [value] Finish the job autoapplier, integrate into the hosted oracle app, begin job hunting
-297. [P3] [money-machine] [value] Run the full prediction-market launch checklist to a live working app
-298. [P3] [incoming-window] [value] Apply to gig platforms: Mercor, Outlier, Handshake
-299. [P3] [money-machine] [value] Finish the prediction market strategy builder
-300. [P3] [value] Master taste-design (watch tutorials, recreate their advanced designs)
-301. [P3] [money-machine] [value] Make freeaifinder answer the best free model question
-302. [P3] [money-machine] [value] Run pi-autoresearch to test and improve Apexpunter features
-303. [P3] [money-machine] [value] Kick off Savecoins with draft plan, research and demo
-304. [P3] [money-machine] [value] Get Job-ops auto-application and 6 prompts working
-305. [P3] [money-machine] [value] Build and sell the skill add-on packages (job hunting, marketing, freelance, betting, forex, prediction markets)
-306. [P3] [money-machine] [value] Implement all growth-engineer line items into SolarOne Marketer
-307. [P3] [value] Finish the DeepSeek debugging with a before/after comparison
-308. [P3] [money-machine] [value] Fix and improve computer use form filling with the Browser Use 3.0 CLI
-309. [P3] [value] Build the QMD-powered personal knowledgebase and search engine
-310. [P3] [value] Run muse 1.3 code review and UI review before the viral-launcher merge
-311. [P3] [incoming-window] [value] Do the Amazon hackathon application in muse
-312. [P3] [value] Finish the QMD knowledgebase
-313. [P3] [incoming-window] [value] Finish the AI policy application
-314. [P3] [money-machine] [value] Revamp the gift recommender scoring system
-315. [P3] [money-machine] [value] Fix gift chat truncation to drop oldest messages, not newest
-316. [P3] [money-machine] [value] Perfect product page linking and prices for gift ordering
-317. [P3] [value] Implement full trace logging for all agents
-318. [P3] [money-machine] [value] Get the Twitter scraper working in AI Studio
-319. [P3] [value] Map SRI/Big 5 research into a deterministic profile taxonomy
-320. [P3] [value] Ground the engagement/conversion simulation in collated real guides
-321. [P3] [value] Build the detailed ad-guide generation skill from collated guides
-322. [P3] [value] Find free video APIs to automate the video generation process
-323. [P3] [value] Fix the telegram bot in AI Studio using the repo and old chats
-324. [P3] [money-machine] [value] Finalize solar site requirements with Gemini or Kimi, then generate PRD and tasks in AI Studio
-325. [P3] [money-machine] [value] Build the solar one-page site in AI Studio with OPay transfer, receipts and delivery section
-326. [P3] [value] Add match-mode options (revealed plus stated preferences) to the dating app
-327. [P3] [value] Build the talking-stage bot that flags when you are not wanted
-328. [P3] [value] Redesign the matching algo as a modifiable modular workflow
-329. [P3] [value] Finish the Opencode setup (free API, Ralph, context engineering, skills)
-330. [P3] [money-machine] [value] Build openclaw marketing bots and complete the subscription feature
-331. [P3] [money-machine] [value] Show soft human gift descriptions while logging technical ones in the backend
-332. [P3] [money-machine] [value] Implement the cost-effective satiation scoring system
-333. [P3] [value] Run the deep assistant-agent comparison (features plus scenario workbook)
-334. [P3] [client-job] [value] Find the company and industry taxonomy for the sourcing engine
-335. [P3] [client-job] [value] Focus the sourcing engine on finding owner contacts
-336. [P3] [client-job] [value] Export and combine the Gemini and Claude sourcing source chats
-337. [P3] [client-job] [value] List all data sources per step with prices and free tiers
-338. [P3] [client-job] [value] Build the NAICS 7-trait scoring table in the Sourcing Engine
-339. [P3] [money-machine] [value] Spend a month turning scripts into products with frontends, pinned on GitHub and profile site
-340. [P3] [client-job] [value] Scrape TSSA and MCAO directories to build the initial Ontario target list
-341. [P3] [client-job] [value] Run the multi-database sweep for $7M+ Ontario private companies
-342. [P3] [client-job] [value] Automate the five proxy signal checks for revenue and headcount estimation
-343. [P3] [money-machine] [value] Make 5-Whys the premium engine of the gift recommender
-344. [P3] [value] Set up the full 7-day week system from idea to marketing
-345. [P3] [value] Build the 'why does this matter, to me' analogy-rewriter Chrome extension
-346. [P3] [value] Redo the OpenClaw deep dive from scratch including all claw variants and managed templates
-347. [P3] [client-job] [value] Have Sonnet extended break down all steps needed for the Seun task
-348. [P3] [money-machine] [value] Build the combined Troubleshoot tab as its own page in the solar sizer
-349. [P3] [money-machine] [value] Generalize Mark Essien's solar strategy into the trait-agnostic Smart Usage engine
-350. [P3] [money-machine] [value] Add the Essien 'best setup within my budget' tool as its own tab
-351. [P3] [money-machine] [value] Implement the Smart Usage Strategy Engine module in the solar sizer
-352. [P3] [money-machine] [value] Merge framework 1 and framework 2 into one integrated strategy framework
-353. [P3] [money-machine] [value] Add the structured device behavior data model to the strategy engine
-354. [P3] [value] Write the 5-Whys functional requirements as a full agent framework
-355. [P3] [value] Decide the final agent harness base by comparing Claude code, Opencode, Hermes, OpenClaw and Pi-agent
-356. [P3] [money-machine] [value] Build and deploy the VoltKinetic solar business website from the prepared UI code
-357. [P3] [blocks-work] [value] Fix all suspended accounts
-358. [P3] [money-machine] [value] Collate the troubleshooting mega-feature PRD
-359. [P3] [money-machine] [value] Fix user data not being saved (Supabase on Render)
-360. [P3] [money-machine] [value] Design the Behavior Diagnosis Engine second layer
-361. [P3] [money-machine] [value] Build retatrutide testimonial sections from tweets and studies
-362. [P3] [money-machine] [value] Run 4-scenario dating A/B test with 6-month outcome measurement
-363. [P3] [money-machine] [value] Build the AdAdvisor organic/AI UGC and affiliate tabs
-364. [P3] [new-opportunity] [value] Create own VA business
-365. [P3] [money-machine] [value] Build the remaining solar website pages
-366. [P3] [money-machine] [value] Render the prediction market PRD in AI Studio to present
-367. [P3] [value] Finish the sourcing engine report and OpenClaw comparisons
-368. [P3] [value] Move AI APIs and redeploy apps on Cloudflare Workers
-369. [P3] [money-machine] [value] Add default load profiles for household types
-370. [P3] [money-machine] [value] Build the solar promo Twitter bot
-371. [P3] [money-machine] [value] Add four new product categories to the calculator
-372. [P3] [money-machine] [value] Build the retatrutide weight loss calculator
-373. [P3] [money-machine] [value] Add restrictions and warnings to the reta calculator and guides
-374. [P3] [money-machine] [value] Finish job hunting and marketing agents and workflows
-375. [P3] [money-machine] [value] Finish solar website and update profile and CV
-376. [P3] [money-machine] [value] Turn AdAdvisor into an API with creator ranking and scripting
-377. [P3] [value] Build the GitHub repo comparison and search tool
-378. [P3] [money-machine] [value] Set up n8n automated social media marketing
-379. [P3] [money-machine] [value] Research money-back guarantee handling with escrow
-380. [P3] [money-machine] [value] Build the upgrading, troubleshooting and strategizing feature page
-381. [P3] [money-machine] [value] Host the monolith Telegram trading bot with rate limiting
-382. [P3] [money-machine] [value] Add analysis and user and public performance rankings
-383. [P3] [value] Port Twitter and Telegram userscripts into Python
-384. [P3] [money-machine] [value] Ensure payments work
-385. [P3] [money-machine] [value] Create the n8n AI bot for the five post types
-386. [P3] [money-machine] [value] Include solar sizer as an input pillar in the content system
-387. [P3] [value] Criticize and improve 5-Whys with GPT Codex 5.4
-388. [P3] [money-machine] [value] Turn the solar calculator into an API or SDK
-389. [P3] [value] Build the benchmarking tool with custom and shared benchmarks
-390. [P3] [value] Build the writing agent using collected AI writing ideas
-391. [P3] [money-machine] [value] Integrate the Opay payment hack into the website
-392. [P3] [money-machine] [value] Integrate the calculator into the solar consultant tab
-393. [P3] [money-machine] [value] Compile all notes and Gemini chats as the website PRD
-394. [P3] [money-machine] [value] Generate all the comparison articles
-395. [P3] [money-machine] [value] Start adding products on all ecommerce sites
-396. [P3] [money-machine] [value] Compile functional requirements and PRD and generate the 3 prompts
-397. [P3] [value] Add testing and validation system to 5-Whys
-398. [P3] [value] Add the Suggestiveness Catcher to the PR tool
-399. [P3] [money-machine] [value] Build the corporate installation page with requirements typeform and call booking
-400. [P3] [value] Build the personal index and search tool for AI chats and notes
-401. [P3] [value] Produce the final architecture, data flow and requirements for the memory system
-402. [P3] [new-opportunity] [value] Build the industry-wide outreach AI agent from the pool-installation concept
-403. [P3] [value] Build the writing agent skill for voice and structure
-404. [P3] [money-machine] [value] Add admin profit-margin percentages to the SolarSizer hardware catalog
-405. [P3] [money-machine] [value] Add Powerstations/Kits/Full Results toggle to the SolarSizer calculator
-406. [P3] [value] Fix the supabase.sql operator error (uuid = text)
-407. [P3] [money-machine] [value] Add profile-analysis tag filters to the revealed preferences dating app
-408. [P3] [value] Record and publish the 2-3 hour Codex setup video
-409. [P3] [value] Add autoresearch as a default in the Hermes Agent setup
-410. [P3] [value] Build the AI benchmarking sticker tool (4 components)
-411. [P3] [value] Build the content system: rant capture, writing, podcasts, radio
-412. [P3] [money-machine] [value] Revise the trading bot final plan with the 2 tailoring edits
-413. [P3] [value] Add RLM as the memory module in the Hermes agent
-414. [P3] [value] Audit every search-needing tool against the AhmadOsman search stack
-415. [P3] [value] Add UptimeRobot or Cloudflare/Supabase services to all deploys
-416. [P3] [value] Replace Crawl4AI with Scrapling in every scraper
-417. [P3] [money-machine] [value] Add save/share anonymized load profiles to SolarSizer
-418. [P3] [client-job] [value] Finish the Seun enrichment: owners, managers, contacts, free-tier services
-419. [P3] [client-job] [value] Run the Seun PRD and Antigravity task breakdown, then AI Studio
-420. [P3] [money-machine] [value] Combine everything into the final detailed Clawdbot setup guide
-421. [P3] [money-machine] [value] Build the Clawdbot onboarding form plus invoice and payment flow
-422. [P3] [value] Define myself fully from all my notes (job-hunting stage 4)
-423. [P3] [money-machine] [value] Build the automated job applier and related agent skills
-424. [P3] [money-machine] [value] Build the workflow-automation seller one-pager website
-425. [P3] [money-machine] [value] Design job-app monetization: free core features, paid impact features, auto-apply unit charges
-426. [P3] [money-machine] [value] Decide payment provider for the peptide website (Gumroad vs Whop vs RevenueCat)
-427. [P3] [money-machine] [value] Research the problems with chaining many small batteries (10x PowMr 50A) in SolarSizer
-428. [P3] [money-machine] [value] Cross-check SolarSizer's multiple-inverter suggestions (e.g. 2x 3kVA for 2,650W peak)
-429. [P3] [money-machine] [value] Add a suggestion-limiting feature for chained devices (prefer single big devices; define judging metrics)
-430. [P3] [money-machine] [value] Restore SolarSizer features broken on the Cloudflare-hosted version
-431. [P3] [money-machine] [value] Fix SolarSizer mobile rendering across the whole site
-432. [P3] [money-machine] [value] Create a 30+ question FAQ / HOW-TO-USE page for Freeaifinder
-433. [P3] [money-machine] [value] Redesign Freeaifinder using a taste-skill file in Claude
-434. [P3] [money-machine] [value] Port gift recommender, aiadvisor and Life-Coach to Cloudflare
-435. [P3] [money-machine] [value] Redo the full provider-model list (missing models and providers)
-436. [P3] [value] Deploy all projects on Cloudflare
-437. [P3] [money-machine] [value] Add natural language search to the site (AI translates to operator queries)
-438. [P3] [value] Add destructive_command_guard to every coding/agent setup
-439. [P3] [value] Build the smart intent inferer for the router plugin (prompt to domain to model)
-440. [P3] [money-machine] [value] Add tool sections/tabs to Freeaifinder (agents, skills, apps, plugins)
-441. [P3] [money-machine] [value] Add $5/month premium access to Freeaifinder rankings
-442. [P3] [money-machine] [value] Finish the solar business website using the old Stitch prompt-splitting method
-443. [P3] [value] Write case study articles (SolarSizer, solar business, gift recommender, adadvisor, Freeaifinder)
-444. [P3] [value] Update CV
-445. [P3] [value] Update and clean GitHub profile and repos
-446. [P3] [value] Update and clean portfolio links (projects tab, AI tab)
-447. [P3] [money-machine] [value] Build the free-alternatives directory on the Chrome deploy/installer extension
-448. [P3] [money-machine] [value] Add salary negotiation (levels.fyi) to the job automation system
-449. [P3] [money-machine] [value] Create job application templates for all 50+ remote job sites
-450. [P3] [money-machine] [value] Rebuild the gift recommender on Hermes Agent as the backbone
-451. [P3] [value] Use free DeepSeek Flash to start building one idea a day
-452. [P3] [value] Backup NotebookLM (archive plus manual chat backups), clean it out, then begin searching
-453. [P3] [money-machine] [value] Make the strategy builders usable with zero coding knowledge (timeframes, niche markets, risk premiums)
-454. [P3] [money-machine] [value] Add application-form question tracking to the job autoapplier (Simplify-style saved answers)
-455. [P3] [money-machine] [value] Verify every integrated tool's capabilities are enabled (Hermes, TabPFN, Toto-2, etc.)
-456. [P3] [money-machine] [value] Go line-by-line through the Claude and Gemini TabPFN chats to verify decided features
-457. [P3] [money-machine] [value] Ensure pasted tweets can be recreated as strategies via internal functions
-458. [P3] [money-machine] [value] Make the prediction market app as simple as Robinhood in look and use
-459. [P3] [money-machine] [value] Build the meta-strategies module (rotation promotions and confluence)
-460. [P3] [money-machine] [value] Build copytrading: pi-autoresearch improvement of others' strategies
-461. [P3] [money-machine] [value] Build the complete list of trading factors/functions/formulas as app nodes
-462. [P3] [value] Fix sparse implementation plans: enforce granular task breakdowns in orchestration skills
-463. [P3] [value] Add dependency mapping to implementation plans before multi-session runs
-464. [P3] [money-machine] [value] Build reverse-engineering of external traders' strategies from trade history
-465. [P3] [money-machine] [value] Add money-management nodes for automated withdrawals (find old notes first)
-466. [P3] [money-machine] [value] Re-research and correct all Freeaifinder details
-467. [P3] [money-machine] [value] Add video/audio/all usage capabilities as new Freeaifinder columns
-468. [P3] [money-machine] [value] Add per-capability badges and full rate-limit/plan info with filters
-469. [P3] [money-machine] [value] Let users pick which benchmark drives BCWES/MCWES composites
-470. [P3] [money-machine] [value] Finish Freeaifinder line by line and test the first build
-471. [P3] [money-machine] [value] Build proper install version of the punter check plus telegram/twitter crawler
-472. [P3] [value] Finish the quick GitHub improver
-473. [P3] [money-machine] [value] Begin building the marketing content system template
-474. [P3] [money-machine] [value] Make Freeaifinder dynamically crawl provider sites for rate limits and plans
-475. [P3] [incoming-window] [value] Chase CSR customer-service remote roles
-476. [P3] [new-opportunity] [value] Build the Quick AI Consulting offering (paid course plus live calls)
-477. [P3] [money-machine] [value] Support all 4 strategy creation methods (AI chat, dropdown, node canvas, code scripts)
-478. [P3] [money-machine] [value] Extract design.md specs for PM builder and Robinhood, then rework the PM information architecture
-479. [P3] [value] Check why OpenCode isn't using the full Superpowers orchestration
-480. [P3] [value] Overhaul frontend/usability testing (critical tests, screenshots, 500+ intents)
-481. [P3] [value] Add detailed design.md plan creation to the OpenCode development process
-482. [P3] [value] Add /goal (ralph-loop) as a default feature to all projects
-483. [P3] [money-machine] [value] Manually test the Prediction Market app after skipping Docker
-484. [P3] [value] Do a deep whole-codebase review of frontend-backend connections, then deploy
-485. [P3] [money-machine] [value] Test Apexpunter (tipster rubric v2) against the 100 biggest punters of the last 6 years with train/test data sets
-486. [P3] [money-machine] [value] Find, replicate and backtest every online strategy, adding missing node types to cover them
-487. [P3] [money-machine] [value] Redesign Apexpunter's UI/UX and information architecture
-488. [P3] [value] Structure the domain expertise step in the IA process
-489. [P3] [value] Set up the cloud server so coding works from the phone
-490. [P3] [incoming-window] [value] Apply to every grant, VC and funding program
-491. [P3] [value] Develop the complete labelling system design
-492. [P3] [value] Audit all Twitter access tools and pick the best
-493. [P3] [money-machine] [value] Collect a punter Twitter archive to catalogue bet formats
-494. [P3] [money-machine] [value] Set up continuous autoresearch on newly crawled betting data
-495. [P3] [value] Add last30days as a mandatory opencode research skill
-496. [P3] [money-machine] [value] Add a monthly budget input to freeaifinder
-497. [P3] [value] Fix the codex setup
-498. [P3] [money-machine] [value] Finish the Apexpunter IA file
-499. [P3] [money-machine] [value] Crosscheck the AI nodes in the current PMSB implementation
-500. [P3] [money-machine] [value] Define PMSB positioning against other AI sports betting platforms
-501. [P3] [money-machine] [value] Determine how to convert Jobops into a job hunting strategy builder
-502. [P3] [value] Complete the four-part design stack
-503. [P3] [money-machine] [value] Make the research trifecta nodes of the prediction market builder
-504. [P3] [money-machine] [value] Integrate the Industry Sourcing Engine into the negotiation tool
-505. [P3] [money-machine] [value] Expose customisation points in the trifecta for the negotiation app
-506. [P3] [money-machine] [value] Brainstorm Job-ops onboarding themes with progressive disclosure
-507. [P3] [money-machine] [value] Build the punter wins and losses dataset from the tweet archive
-508. [P3] [money-machine] [value] Brainstorm all workplace and career needs as product categories
-509. [P3] [money-machine] [value] Map new nodes for the almost-winning tracking system
-510. [P3] [value] Define when work becomes a node, strategy, skill or hook
-511. [P3] [value] Deep dive last30days to learn what makes it special
-512. [P3] [value] Make printing-press the default first crawler step
-513. [P3] [money-machine] [value] Build pitchdeck, financial plan and demo from the 17 docs
-514. [P3] [money-machine] [value] Replicate the model-fusion calculator for freeaifinder
-515. [P3] [money-machine] [value] Finish merging the combined Savecoins notes into the documents
-516. [P3] [money-machine] [value] Build a list of 100+ Nigerian fintech competitors
-517. [P3] [money-machine] [value] Run the competitor analysis across all 100+ competitors
-518. [P3] [money-machine] [value] Find unique gaps by comparing the cohesive form to each competitor
-519. [P3] [money-machine] [value] Revise the cohesive form again around the unique gaps
-520. [P3] [money-machine] [value] Run the ACES marketing process for Savecoins
-521. [P3] [money-machine] [value] Build the Savecoins prototype from the design process
-522. [P3] [value] Repeat the notebooklm GitHub searches in opencode
-523. [P3] [value] Extract all skill files from curated-list repos' linked locations
-524. [P3] [money-machine] [value] Make GitHub-pia a working tool
-525. [P3] [value] Make constraints-grilling plug and play with any PRD skill
-526. [P3] [value] Create the budget-tiered tech stack list
-527. [P3] [value] Recreate the 17 documents in minimax
-528. [P3] [money-machine] [value] Find positioning skills and define the positioning document
-529. [P3] [money-machine] [value] Upgrade the pia analysis arm with Matt Pocuck's skills
-530. [P3] [money-machine] [value] Do a line-by-line analysis of the Savecoins notes
-531. [P3] [value] Revise the competitive analysis prompting process
-532. [P3] [money-machine] [value] Abstract the sourcing engine for any industry
-533. [P3] [money-machine] [value] Review the Industry Sourcing Engine v1 and its source papers
-534. [P3] [money-machine] [value] Make Job-ops prompts and flow modular
-535. [P3] [money-machine] [value] Use the advanced writing component for Job-ops writing tasks
-536. [P3] [money-machine] [value] Set the Job-ops pricing tiers
-537. [P3] [money-machine] [value] Decide if GitHub-pia is still needed given codex
-538. [P3] [value] Add reuse-check first to brainstorming and PRD skills
-539. [P3] [money-machine] [value] Find out how skill scoring works and rebuild it
-540. [P3] [money-machine] [value] Build the learning plan feature from skill gaps
-541. [P3] [value] Integrate Hermes self-learning capacities into projects
-542. [P3] [value] Make tool call repair present in every project
-543. [P3] [money-machine] [value] Replicate the cheap Claude token feature in freeaifinder
-544. [P3] [money-machine] [value] Build the automated marketing system
-545. [P3] [money-machine] [value] Build the 100 job website corpus for the auto-applier
-546. [P3] [money-machine] [value] Collect 100 company career pages for the crawler
-547. [P3] [money-machine] [value] Evaluate codex and opencode automation for Job-ops applications
-548. [P3] [value] Study and copy Hermes web search and crawling
-549. [P3] [value] Write the updated UI-SE v6.0 product requirements document
-550. [P3] [money-machine] [value] Run the job application and job score tests on the five IDEs
-551. [P3] [value] Build the gift recommender skill from the discussion document
-552. [P3] [money-machine] [value] Run the prepared SolarOne mockup, copy and build prompts
-553. [P3] [money-machine] [value] Fix the job-ops server startup failure
-554. [P3] [value] Add cold DM and email sending to job-ops
-555. [P3] [value] Merge the UI-SE v3 improvements into the v2.0 Complete document
-556. [P3] [value] Learn and master RL training
-557. [P3] [value] Install destructive-command guards on all local projects
-558. [P3] [value] Build the hackathon, competition and angel application feature
-559. [P3] [money-machine] [value] Ship SolarOne and the solar sizer first after the fixing process
-560. [P3] [new-opportunity] [value] Open Outlier and other data-broker accounts via friends
-561. [P3] [money-machine] [value] Ship Safari mobile extensions for the PR, price and review tools
-562. [P3] [value] Build the job-ops interview features
-563. [P3] [value] Clear the job-ops to-dos and test the extension end to end
-564. [P3] [value] Turn all my projects into advanced Hermes skills
-565. [P3] [value] Collect all old and fresh job-ops errors
-566. [P3] [value] Brief K3 with the errors, graph and end goal for the fix plan
-567. [P3] [value] Add job-hunting strategies (Google Alerts, VC directories, LinkedIn posts, communities) to the Hermes job hunting setup
-568. [P3] [value] Finish the Mathcademy program
-569. [P3] [money-machine] [value] Fix up my profile site to present completed projects and target jobs and gigs
-570. [P3] [money-machine] [value] Set up a quick n8n automation to market my automation services (search, reply, quote posts)
-571. [P3] [value] Build Zillow-style house selection: requirements + budget in, ranked buy vs rent+invest options out
-572. [P3] [incoming-window] [value] Fix up my existing projects, then start applying to YC and as many grants and programs as possible
-573. [P3] [value] Implement refinancing in the housing model
-574. [P3] [value] Run formal tests (unit-root/ADF) on the 55-year data and build an exact regime classifier from all patterns
-575. [P3] [value] Integrate the Excel workbook into the simulator
-576. [P3] [value] Model insurance, maintenance, HOA and utilities rising over time (own rates, user settings)
-577. [P3] [value] Implement pensions, social security and retirement income in the housing tool
-578. [P3] [value] Implement retirement decumulation, sequence-of-returns and inheritance tax modelling
-579. [P3] [value] Redo my 6-7 job-hunting prompts using the linked threads and integrate them
-580. [P3] [value] Build the one-tap approve/submit flow: Hermes stops before the final click and pings me in Telegram
-581. [P3] [value] Build complete analytics and self-improvement loops over every job application metric
-582. [P3] [value] Implement Hermes agent-curated memory, cross-session recall, cron scheduler and security features at every useful point
-583. [P3] [money-machine] [value] Build the central base/orchestrator that shares self-improvement results across all user nodes
-584. [P3] [money-machine] [value] Package and sell the Hermes setup service (N20k plus costs; repositioned as 'Set up your Virtual Assistant')
-585. [P3] [value] Apply on Outlier and Mercor
-586. [P3] [value] Combine the sourcing engine and gift recommender profiling into a hybrid company profiler
-587. [P3] [value] Implement automated scheduled backups across the full pipeline using Hermes checkpoints
-588. [P3] [value] Extend company research to profile company staff and hiring managers for cold DMs
-589. [P3] [value] Integrate the QMD memory bundle to extend the FTS5/BM25 memory and update the project to use it
-590. [P3] [value] Crawl all Hermes Agent docs and skill catalogs line by line and use them to optimize the project
-591. [P3] [money-machine] [value] Integrate last30days as the search function for all search and profiling processes
-592. [P3] [value] Generate job search source lists: 100+ job boards, company career pages, and a career-page finder heuristic
-593. [P3] [value] Curate all brainstormed projects from every AI chat into zip packages with ordered steps for Opus 5/Kimi K3
-594. [P3] [value] Build the docs crawler and vector knowledgebase, starting with all Hermes Agent docs
-595. [P3] [value] Implement all agreed suggestions; context architect must interview until answers match every output schema
-596. [P3] [value] Make Hermes auto-learn each job board's query structure and auto-generate and run search queries per site
-597. [P3] [value] Add deterministic schema-conformance crosschecks to every pipeline stage output, with redo on failure
-598. [P3] [money-machine] [value] Feed every user metric to the central server and build an admin dashboard; use metrics as marketing proof
-599. [P3] [value] Crosscheck and integrate the best user-suggested cold outreach and email-finding methods into the pipeline
-600. [P3] [value] Build the adversarial objection-handling process and complete follow-up systems for cold pitches and applications
-601. [P3] [value] Collect security resources (vibecode security threads, vulnerability collections) and lock down the plugin
-602. [P3] [value] Execute the merge blueprint: fold addendum assets into job-hunting-upgraded-2
-603. [P3] [value] Re-answer and fully implement the location-effects handling across the pipeline
-604. [P3] [money-machine] [value] Design the Quick mode: a fast-money pipeline with cold approaches and lax matching for quick gigs
-605. [P3] [value] Build the freelance-platform target needs research system (Upwork listings to granular needs and service offers)
-606. [P3] [value] Build the user voice customization for all artifacts except the CV (writing samples from submitted profiles)
-607. [P3] [value] Build the who-to-outreach system mapping offers to markets and channels
-608. [P3] [value] Make automatic language translation complete at every needed point
-609. [P3] [value] Fix the 26 unresolved paths across the packages (B21)
-610. [P3] [value] Flesh out the stepping-stone job role suggestions into a full system
-611. [P3] [value] Add a hook enforcing subagent row ownership
-612. [P3] [value] Design the tool that maps the best free AI model per task and medium
-613. [P3] [value] Run the two remerges on the new stopping gap base
-614. [P3] [money-machine] [value] Finish the house buying tool and the best AI harness plan tool, then marketing
-615. [P3] [value] Build the unified inbox for replies and DMs across all social accounts
-616. [P3] [value] Add AI-led negotiation to the multi-step cold outreach
-617. [P3] [value] Build the self branding feature from online profiles and local files
-618. [P3] [value] Redo merge 2 with merged-27, addendum 27 and the career pulse addendum
-619. [P3] [value] Adapt the writing skills as the content generation engine for job hunting
-620. [P3] [value] Adapt the interviewing skills to the solarone marketing data bank
-621. [P3] [value] Add OSINT profiling features across all projects from the forked repos
-622. [P3] [value] Red team all rent-or-buy assumptions and data accuracy
-623. [P3] [value] Port the email management system into the twitter tool
-624. [P3] [value] Build the personal details starbank from social media and personal files
-625. [P3] [value] Add retirement decumulation and the other remaining rent-or-buy simulator items
-626. [P3] [value] Replace interpolated rent-or-buy data with real year-by-year series
-627. [P3] [money-machine] [value] Use the matt pocock tools to fix solarone marketing and the strategy builder
-628. [P3] [value] Crawl the composiohq and n8n-community repos into docs for skill mining
-629. [P3] [value] Add per-gate auto approval switches with side-by-side usecase tooltips
-630. [P3] [money-machine] [value] Decide hosting and payment rails for the licensing server, pipeline and ledger
-631. [P3] [value] Build a quick tool for uploading to as many directories as possible
-632. [P3] [money-machine] [value] Build a quick website for the job plugin
-633. [P3] [money-machine] [value] Run apply_preflight.py and finish the ten Bachs products and deploy steps
-634. [P3] [value] Evaluate semgrep and similar projects before building github-pia
-635. [P3] [value] Fully add back dynamic testing with all the original suggestions
-636. [P3] [value] Do the final deep crosscheck pass over all questions and the corpus
-637. [P3] [value] Run the red team analysis over the collated reports in a new chat
-638. [P3] [money-machine] [value] Design the seamless system for product outputs as affiliate marketing feeds
-639. [P3] [money-machine] [value] Add the self development learning module to job hunter
-640. [P3] [value] Red team the code quality notes and research all measurement methods
-641. [P3] [legal-account] [value] Write the draft EULA and a note on NCC registration
-642. [P3] [money-machine] [value] Check marketplace payment fees against the Bachs payment system
-643. [P3] [value] Write the injection corpus and vulnerability sources runbook
-644. [P3] [money-machine] [value] Build the quick website with mapped features and the writing skills
-645. [P3] [money-machine] [value] Fix the Twitter Automation website
-646. [P3] [money-machine] [value] Finish the Modelapi crawlers and start populating benchmarks
-647. [P3] [value] Completely fix the rent-or-buy UI and add the external website links
-648. [P3] [money-machine] [value] Compile up to 100 opportunity types with domain models and step-by-step guides
-649. [P3] [money-machine] [value] Add the negotiation tool to job hunting
-650. [P3] [money-machine] [value] Make job hunting handle the AI consulting lead generation
-651. [P3] [value] Install Hermes agent and compare it with OpenClaw
-652. [P3] [money-machine] [value] Begin the deploy-by-deploy SolarSizer SDK comparison to merge working features
-653. [P3] [money-machine] [value] Turn the personal job prompts into an automated job-hunting workflow or agent
-654. [P3] [money-machine] [value] Start applying the cold DM guides one by one
-655. [P3] [money-machine] [value] Finish the job autoapplier feature and run it on the hosted Oracle app
-656. [P3] [incoming-window] [value] Build the PR Chrome extension and its Android overlay harness for the Google hackathon
-657. [P3] [money-machine] [value] Generate the final feature spec, database schema and validation rules for the Strategy Engine
-658. [P3] [money-machine] [value] Ship all job-hunting cron jobs as installable blueprints
-659. [P3] [value] Completely rearchitect the codebase from the ground up using /grill-me-with-docs
-660. [P3] [money-machine] [value] Add separate minimum intelligence sliders for the brainstorm and execution tables
-661. [P3] [money-machine] [value] Fix the ranking math so the most intelligent model does not exclude itself
-662. [P3] [value] Factor actor aging into every part of the casting tool pipeline
-663. [P3] [money-machine] [value] Add all plans and providers plus a crawler that keeps them updated
-664. [P3] [money-machine] [value] Add task and project labels, averages and toggles to the spend tool
-665. [P3] [money-machine] [value] Add the two paid comparisons: best mix among plans and best plan for a model
-666. [P3] [value] Build GitHub-pia to run the usecase/best-option/hybrid process across systems
-667. [P3] [money-machine] [value] Perfect job-hunting's codebase component mapping for applications and outreach
-668. [P3] [money-machine] [value] Build a system to track viral tweets early, before they go viral
-669. [P3] [money-machine] [value] Build the final advanced ICP mapping and targeting system
-670. [P3] [money-machine] [value] Ensure the Twitter tool can perform every step of the account-building guide
-671. [P3] [money-machine] [value] Add the one-time payment system for the paid features
-672. [P3] [money-machine] [value] Add Threads then Instagram support to the Twitter tool
-673. [P3] [money-machine] [value] Read old notes and Twitter bookmarks for UGC/influencer marketing guides and optimise
-674. [P3] [value] Move backups to a remote location
-675. [P3] [money-machine] [value] Fix the wrong email parsing (phone number and email address)
-676. [P3] [value] Run the full smoke test, wipe and reinstall pipeline test regimen
-677. [P3] [money-machine] [value] Add the alerts and notifications system to bestmodelpicker
-678. [P3] [money-machine] [value] Deep dive how user inputs are translated into eval datasets
-679. [P3] [money-machine] [value] Solve helping workers quickly create eval datasets from their tasks
-680. [P3] [money-machine] [value] Write the implementation plan, ADR set and CONTEXT.md per the build list
-681. [P3] [money-machine] [value] Build the free-stack deployment runbook tool as both a product and a skill
-682. [P3] [value] Turn the Telegram send and receive fixes into patches and upstream PRs
-683. [P3] [value] Fix the ready application flow and apply the remaining suggested fixes
-684. [P3] [value] Do a deep grill/QA session to fix the too-lax scoring system
-685. [P3] [value] Map every function in your projects and classify content-generating vs search-and-comment
-686. [P3] [value] Research how semantic search works across tools and design its Twitter tool implementation
-687. [P3] [value] Add per-section search queries, personas and pairs to the Twitter tool UI
-688. [P3] [value] Dump all of Cody Schneider's tweets into Hermes agent until each is implemented
-689. [P3] [value] Create a hosted tool to extract all bookmarks with fieldtheory-cli and qmd
-690. [P3] [value] Do the prediction market teardown and rebuild
-691. [P3] [value] Deep debug Twitter A and test every button and feature
-692. [P3] [value] Merge Twitter A and B, add all new features, and link job-hunter-plugin with the Twitter tool
-693. [P3] [value] Go through the solarsizer commits to test and solve all the problems
-694. [P3] [value] Run the hostile red team analysis of the industry sourcing engine
-695. [P3] [value] Red-team strip the gift recommender spec using Ox Alpha
-696. [P3] [value] Build job-hunter-plugin add-on packages from Victoria's and Omoalhaja's tweets and Telegram posts
-697. [P3] [value] Build a job-hunter add-on package covering the RemoteReady job-search tips
-698. [P3] [value] Fix the transitivity and statelessness issues, then implement the APIM extensions
-699. [P3] [money-machine] [value] Turn the project ideas into services instead of software products
-700. [P3] [money-machine] [value] Launch the retatrutide site quickly using GLM 5.3
-701. [P3] [value] Do the exhaustive PRISMA-style search for all pattern library entries
-702. [P3] [value] Add thousands of romantic writing samples to the writing system
-703. [P3] [value] Build the four core dating app v2 components
-704. [P3] [value] Find and collate all free AI API sources to test bestmodelpicker's discovery engine
-705. [P3] [value] Run the waterfall chat-session comparison process to merge dating app versions
-706. [P3] [money-machine] [value] Build the grant-application variant of job hunting
-707. [P3] [money-machine] [value] Extend the decision engine with the v2 leverage tool
-708. [P3] [value] Revise the AI therapist memory and framework parsing systems
-709. [P3] [value] Add lago-voice-skill to job hunting with the user's writing samples
-710. [P3] [value] Clear all open grant and job application tabs
-711. [P3] [value] Add video, audio, and image generation models to the free-model provider tool
-712. [P3] [value] Deep dive on how voice AI agents handle semantic turn detection
-713. [P3] [money-machine] [value] Revise the MTN rollout campaign plans and website design
-714. [P3] [new-opportunity] [value] Explore every listed crypto earning opportunity with OpenCode, Hermes, grill-me, and qmd
-715. [P3] [value] Deep-compare the ResumeSkills repo against job-hunter
-716. [P3] [value] Curate 300+ application form questions into the starbank and verify the interview-question framework
-717. [P3] [value] Decide the best order for the four writing filters
-718. [P3] [value] Adapt style extraction to also work from user descriptions
-719. [P3] [value] Add automated profile updates to job hunter
-720. [P3] [value] Finish the target market file expansions and merge old and new files in ChatGPT
-721. [P3] [value] Apply the a16z speedrun system to every job application
-722. [P3] [money-machine] [value] Build detailed Nigeria ISP location maps with price-quality comparison
-723. [P3] [value] Build the simple note app to help focus
-724. [P3] [value] Run a granular skill-by-skill test of the job pipeline
-725. [P3] [money-machine] [value] Build the automated decision-engine API endpoint for AI agents
-726. [P3] [outgoing-due] [value] Subscribe to LeadMarina and Panbreak for manual cold outreach
-727. [P3] [value] Make autoresearch a core part of the AI therapist
-728. [P3] [value] Map LLM functions per project and train tiny local models with autoresearch
-729. [P3] [value] Layer a 'what is most important now' agent on qmd and the simple note app
-730. [P3] [money-machine] [value] Perfect the offering (website, service details) before pitching
-731. [P3] [value] Create the MapsData free account and pull leads for outreach
-732. [P3] [value] Collate essay and cold email answers into the first starbank document
-733. [P3] [value] Redo the base CV with new projects
-734. [P3] [value] Search all bookmarks for the hiring keyword set
-735. [P3] [value] Clean up existing websites and add them to CV, portfolio, GitHub, LinkedIn
-736. [P3] [incoming-window] [value] Apply to the listed grants and funding using Hermes application questions
-737. [P3] [value] Research how to become a fractional product manager
-738. [P3] [value] Build an evals system for the writing filters and their combinations
-739. [P3] [value] Build advanced evals comparing all memory options
-740. [P3] [value] Expand the job-hunting anti-scam feature into full scam-company detection
-741. [P3] [value] Extend job-hunting to discover all opportunity types for people like me
-742. [P3] [value] Answer questionnaire items Q3 to Q9
-743. [P3] [value] Pick which proposed ticket to start
-744. [P3] [value] Build the competition-analysis skill for every project
-745. [P3] [value] Make all GitHub repos private
-746. [P3] [value] Build the handle-to-best-match campaign
-747. [P3] [value] Move MTN to opencode muse after a red-team pass
-748. [P3] [value] Finish the job-hunting plugin and forwarder-bot
-749. [P3] [value] Confirm the S1 freeze and open S2
-750. [P3] [value] Add an applications-deadline calendar to the job-hunting plugin
-751. [P3] [value] Build the heuristic ranker and performance-ingestion engine with schema
-752. [P3] [value] Fully integrate the remaining humor frameworks with no duplicated functions
-753. [P3] [value] Make pooling similarity-aware as a knowledge graph
-754. [P3] [outgoing-due] [value] Buy the cheap G2G Google Flow and Gemini Pro plans
-755. [P3] [value] Architect the autoresearch recalibration system and benchmark schema
-756. [P3] [value] Bundle QMD into a desktop app
-757. [P3] [value] Build the boundless interview tool
-758. [P3] [outgoing-due] [value] Buy the omoalhaja cold emailing course and integrate it
-759. [P3] [value] Make the whole prioritization noteapp tool end-to-end working
-760. [P3] [value] Begin working on the your-advantages tool as the first filter or ranker
-761. [P3] [value] Use jev in QMD to replace the heavy embedding, reranking and expansion models
-762. [P3] [value] Set the prioritization engine goal to make as much money as possible
-763. [P3] [value] Apply for the next job and find all similar jobs
-764. [P3] [value] Build the redaction tool based solely on jev that edits and scrubs regional and semantic signals
-765. [P3] [value] Make job-hunting completely independent of Hermes, decoupled memory and self contained
-766. [P3] [value] Wrap Supermemory as the 2nd brain so semantic search can start
-767. [P3] [value] Collate all essays and cold email answers into the first starbank document
-768. [P3] [value] Redo LinkedIn and arrange and pin the best projects on GitHub
-769. [P3] [incoming-window] [value] Finally deliver the prediction market build if the opportunity is still open
-770. [P3] [new-opportunity] [value] Wrap Obsidian plus Smart Connections plus my fixes and sell on Nestuge for N10k
-771. [P3] [value] When wrapping open source repos, check each open issue is valid and fix all the valid ones
-772. [P3] [value] Collate complaints about all the assistant bots and build their fixes into the prioritization plugin and noteapp
-773. [P3] [value] Add model selectors to the QMD desktop executable based on device specs, downloading during install
-774. [P3] [value] Extract all GitHub projects, all filled applications and forms into the first starbank folder
-775. [P3] [value] Red-team all chat assumptions and verify every claimed task actually exists in the specs
-776. [P3] [value] Set up the YC outreach email finder tool repo as another section of the cloudflare scrapers
-777. [P3] [value] Decide what exactly is being sold in the YC outreach: a job search or AI automation services
-778. [P3] [value] Add a quick calendar module on the control plane with combined deadline warnings to WhatsApp
-779. [P3] [value] Put jev into the search query system so queries are semantic instead of boolean
-780. [P3] [value] Port the job scoring system and prompts from job hunting into the job alerts site
-781. [P3] [value] Add a feature that builds search queries from your CV, LinkedIn, GitHub and stated interests
-782. [P3] [value] Install a twitter tool and crawl all my bookmarks so I can keyword and semantically search them
-783. [P3] [value] Repeat the same for threads, reddit, IG, maybe Linkedin, tiktok and Facebook
-784. [P3] [value] Add freelancing sites with advanced filters and the same jev scoring engine as CVs and opportunities
-785. [P3] [value] Decide whether to add Linkedin, and how to do it safely with full query search and many running queries
-786. [P3] [value] Build a quick jev-based CV customisation, cover letter, form application answering and cold DM system
-787. [P3] [value] Gather personal source repo files, commit history and issue histories into starbank
-788. [P3] [value] Gather all my application answers so far into one folder called PERSONAL FILES
-789. [P3] [incoming-window] [value] Only then manually use job hunting to apply for the TypeSafe job
-790. [P3] [value] Set end-time ranges and warning periods so I am warned as an opportunity nears closing
-791. [P3] [value] Add Upwork and all freelance sites as sources
-792. [P3] [value] Add all the AI training job sites, mercor, micro1 and handshake, as sources
-793. [P3] [value] Add the follow-up messages from the tutorial to opportunity-desk
-794. [P3] [value] Add a one-button email connector for Gmail when the control plane runs through WhatsApp
-795. [P3] [value] Build the cold-email dashboard using the same prompt as the twitter scraper
-796. [P3] [incoming-window] [value] Search my notes for every startup-credit website and apply to all of them through cold-email
-797. [P3] [value] Ask AI to find all hiring and freelance sites in my notes and add them at once as opportunity-desk sources
-798. [P3] [value] Deep grill each repo and project to list everything left to do and every presentation artifact for funders
-799. [P3] [outgoing-due] [value] Pay N3,800 for the Twitter blue tick so DMs get visible replies
-800. [P3] [value] Set up the loop using twitter scraper and personal_context to kick things off
-801. [P3] [value] Search my notes and personal_context for all things I can offer, including cold-email additions
-802. [P3] [value] Build the 'where you should be in your career' flashcards test into the full job-ops platform
-803. [P3] [value] Finish formalizing and installing the semantic search system in twitter_scraper and as a shared module
-804. [P3] [value] Deep-read fork_readmes and personal_context for existing niche-combination and localisation work
-805. [P3] [value] Use the job-hunting app as engine for a real-life career simulation game
-806. [P3] [value] Deep-compare the FeedHive AI slop detector with my cold-email writing system
-807. [P3] [value] Compile the new games strategy for me and Rotimi's game studio
-808. [P3] [value] Update and redesign personal portfolio website (mine twitter bookmarks for design guidance)
-809. [P3] [value] Weekly sprint: apply for startup grants, hackathons, and opportunities (collate from bookmarks + aggregator, close combo tool gaps)
-810. [P3] [value] Use Hermes SDK to add a UI to the job-hunting plugin
-811. [P3] [value] Build final full PR tool (knowledge graph of 5 tools' features vs PR specs; close gaps)
-812. [P3] [value] Bestmodelpicker: build system that turns community posts/opinions into qualitative model rankings
-813. [P3] [value] RL gap analysis: list remaining gaps between my apps/projects and real RL environments used at labs
-814. [P3] [value] Search notes + fork_readmes for non-embedding memory/retrieval systems to improve personal_context search (QMD alternative)
-815. [P3] [new-opportunity] [value] Get pangram-humanizer free or fund the $20/mo subscription (last piece of cold email, enables Japa/scholarship essays)
-816. [P3] [new-opportunity] [value] Set up the two VA engagements: $15/hr and $10/hr, 20 hours each per month
-817. [P3] [new-opportunity] [value] Apply the bookmarked zainab_ayoo technique: list high-fit freelance roles with exact step-by-step application instructions
-818. [P3] Show the exact model used on every response
-819. [P3] Try oh-my-openagent as the OpenCode orchestrator
-820. [P3] Decide whether lookback runs on user machines or central storage
-821. [P3] Check that the custom system prompt system controls every parameter
-822. [P3] Correct the website design system prompt with Claude
-823. [P3] Repeat the input parameter correction in the FreeLLMAPI config patch
-824. [P3] [new-opportunity] Check whether LightPost can replace postiz for the unified comments/DM inbox
-825. [P3] Check for existing automation or scripts that find jobs, opportunities and mercor-type AI gigs on twitter
-826. [P3] [money-machine] Verify the gift recommender crawls jiji.ng for lowest prices
-827. [P3] [money-machine] Fix gift suggestions to always use the highest scoring issue
-828. [P3] [money-machine] Add a button for gift suggestions on other mentioned issues
-829. [P3] Start the Twitter archive CLI-based download
-830. [P3] Build the modular viral marketing tab UI
-831. [P3] Switch AdAdvisor to free AI APIs (OpenRouter or kilo.ai minimax)
-832. [P3] Add beginner wizard page explaining each AdAdvisor input
-833. [P3] Fix psychographic agent profiles not showing on Netlify
-834. [P3] Add granular creator/influencer detail inputs to AdAdvisor
-835. [P3] Redesign AdAdvisor UI via AI Studio design pass
-836. [P3] Speed up AdAdvisor app performance
-837. [P3] Add per-ROAS download buttons and fix export bundling
-838. [P3] Load open-source video, audio and image models plus ComfyUI workflows in Colab if the pro trial expired
-839. [P3] [money-machine] Rebuild the jiji webscraper for the solar site with scrapling
-840. [P3] Implement the Tinder-style match presentation with tailored reasons
-841. [P3] [money-machine] Build the personal installation one-pager with three estimate packages
-842. [P3] [money-machine] Deploy the solar site to Vercel following the saved instructions
-843. [P3] Reconfirm every instrument and strategy description with fetched sources
-844. [P3] Verify every fund criterion against term sheets or investor presentations
-845. [P3] [money-machine] Add the product catalog with wattages and images to the solar calculator
-846. [P3] [money-machine] Mark in-stock and out-of-stock products in the solar calculator
-847. [P3] Improve the product scraper to scrape product listings for shop owners
-848. [P3] Run autoresearch optimization on all my apps
-849. [P3] [to-save] Execute the savings plan: save 1.25m across March to July
-850. [P3] Build the Reddit crawler/scraper from the /.json thread guide
-851. [P3] Run the smaug fetch until two consecutive runs return the same count
-852. [P3] Set up the GitHub scraper on the AWS server and download its output
-853. [P3] Add the OpenClaw RL piece to the AI therapy app
-854. [P3] Turn the whole Twitter download system into a webapp
-855. [P3] Ask the GitHub notebooklm for the best skills for the opencode orchestration stack
-856. [P3] Collate skills.md files and prompts into advanced search prompt templates for notebooklm
-857. [P3] Extend the GitHub scraper to readmes and text files and handle duplicates
-858. [P3] Add customizable opening-message skills to the dating app
-859. [P3] Add the dating app advanced profiling techniques to the AI therapist app
-860. [P3] Load the GitHub readmes into a quick notebooklm
-861. [P3] Load quick notes and temp files into a quick notebooklm
-862. [P3] Search notebooklm for complete OpenClaw setup guides, for myself then Seun
-863. [P3] [money-machine] Segment gift pain points into at most 3 or 4
-864. [P3] [money-machine] Diagnose the 2-5 minute gift generation time
-865. [P3] [money-machine] Set developer default search and NVIDIA API keys, drop user keys
-866. [P3] Collate links from all notes into the ultimate setup guide
-867. [P3] Add the logs, metrics, traces rule to all agent skill files
-868. [P3] Automate the skill-file audit on every new skill file
-869. [P3] [client-job] Integrate OpenAI and Anthropic automation reports into the AI-resistance trait
-870. [P3] [client-job] Red-team each Gemini data source suggestion
-871. [P3] [client-job] Deep dive on what changes by geography
-872. [P3] Turn products, AI chats and saved notes into blogs
-873. [P3] Replace all Tauri implementations with Electrobun and give the AI the full docs
-874. [P3] Add the Council of Advisors addon to the coach builder tool
-875. [P3] Add batch PDF-to-markdown conversion to the colab crawler and convert stored PDFs
-876. [P3] [client-job] Write the marketing proposal for Aunt Ngozi (layers.com and service chaining parts)
-877. [P3] Compare the old 5-Whys system against the new Abstraction Laddering system side by side
-878. [P3] Create the four scenario workbook comparing every assistant configuration and plan
-879. [P3] Go through every app and add 5-Whys only where it naturally fits
-880. [P3] Install and configure the pi-agent on the Oracle cloud
-881. [P3] Set up the Oracle phone-accessible agent stack with backups and the davinci job applier
-882. [P3] Add simple schedules (time ranges and notifications) to the to-do app
-883. [P3] Design the to-do app prioritization system (AI starred, drag ordered)
-884. [P3] Fix the Google authentication failure on the Render deployment
-885. [P3] Get the Twitter search colab tool working and the new archive scraper formatting files for NotebookLM
-886. [P3] [client-job] Fix all suspended accounts handling in the Seun app
-887. [P3] [money-machine] Research and update generator costs with current Nigerian prices
-888. [P3] [money-machine] Revert solar sizer PSH values to Gemini's or a midpoint
-889. [P3] [money-machine] Add a simple three-tab user guide to the top of solar sizer
-890. [P3] Use 5-Whys twice in the therapy app (retrieval and synthetic data generation)
-891. [P3] Apply 5-Whys to synthetic data generation for every LLM RL training run
-892. [P3] A/B test 5-Whys outputs against current designs with friends
-893. [P3] Update the CV and profile website with new sites and Google Drive links
-894. [P3] Finalize the 5-whys PRD
-895. [P3] [money-machine] Build the semi-manual solarsizer database update process
-896. [P3] [money-machine] Change the remaining calculator exports to PDF format
-897. [P3] Work out the 'best to use' categories list
-898. [P3] [money-machine] Add the load shedding feature
-899. [P3] [money-machine] Add seller margin and order buttons to scraper results
-900. [P3] Try every context compression skill and prompt
-901. [P3] [money-machine] Add installer-only product categories and fees
-902. [P3] [money-machine] Verify peak hourly overload handling in the algorithm
-903. [P3] [money-machine] Hand the gift website deploy chat to Antigravity to debug
-904. [P3] [money-machine] Find cheapest delivery service and set free shipping threshold
-905. [P3] [money-machine] Replicate the ORAIMO onepager for our product
-906. [P3] [money-machine] Produce demo videos showing runtime versus competitors
-907. [P3] [money-machine] Mark tab 1 and tab 2 prices as early bird and raise them
-908. [P3] [money-machine] Test 3 peptide suppliers with orders and add to supplier list
-909. [P3] [money-machine] Finalize prompt C after homepage
-910. [P3] [incoming-promised] Send devices to buyers in Lagos and to Rotimi
-911. [P3] [money-machine] Add extra panel addition fields and max-addition guides during order
-912. [P3] [money-machine] Reduce homepage copy and include missing prompt A parts
-913. [P3] [money-machine] Reduce Tab 3 Internet copy further for website cards
-914. [P3] [money-machine] Build the footer contact page marked not done
-915. [P3] [money-machine] Add graceful storage-full alerts to the SolarSizer SDK app
-916. [P3] [money-machine] Produce formatted catalog data for manual upload (labels, powerstations, internet)
-917. [P3] [money-machine] Fix SolarSizer admin import/export buttons (internet tab, catalog, profiles)
-918. [P3] [money-machine] Fix SolarSizer PDF exports and profit-margin fields
-919. [P3] [money-machine] Run the 8-subagent cleanup and ruff on the Telegram trading bot
-920. [P3] [money-machine] Build the Retatrutide website quickly after finishing SolarOne
-921. [P3] Move all script runs from Colab to the Google Cloud VM
-922. [P3] Add Unbrowse to OpenClaw and the Twitter PR tool
-923. [P3] [money-machine] Set up marketing reply and lead-gen bots from the clawdhub
-924. [P3] [money-machine] Explain the best free model score and its derivation on Freeaifinder
-925. [P3] [money-machine] Test how many FAQ questions the site can answer and update faq_version_3
-926. [P3] [money-machine] Apply fix to the 222kb HTML version, check completeness, combine final FAQ
-927. [P3] Compile the complete skill/plugin/MCP list and crosscheck against OpenCode and Codex
-928. [P3] [money-machine] Correct inaccurate FAQ questions before building the AI chat feature
-929. [P3] Fix issues with the ChatGPT taste-skills design version and integrate via diffs
-930. [P3] [money-machine] Redesign adadvisor
-931. [P3] [money-machine] Finish the AI therapist backend, then redesign it
-932. [P3] Adopt the new test stack (skill to test cases; Chrome MCP E2E; GUI route tests)
-933. [P3] Map all Hermes Agent abilities (self-improvement, skill creation, plugins)
-934. [P3] First map and build the AI plus personal notes qmd chat
-935. [P3] Create a PowerShell script to extract NotebookLM notes and chat histories
-936. [P3] Run code review and testing skills after each prediction-market phase
-937. [P3] Add hover tooltips with example usages to all buttons/functions
-938. [P3] [money-machine] Note missing functions exposed by the strategy-replication chat response
-939. [P3] Set up a warehousing/kanban system to coordinate multiple agent sessions
-940. [P3] Add 'automatically commit after each turn' to the orchestration rules
-941. [P3] Fix the SHAP installation issue
-942. [P3] Crawl the whole NFX website with the colab crawling tool
-943. [P3] [money-machine] Add lookback history scanning and central database download to the GitHub tool
-944. [P3] [money-machine] Check if the PM strategy builder can track and analyse other traders
-945. [P3] [money-machine] Package the GitHub tool for non-technical use (scripts/GUI installers)
-946. [P3] [money-machine] Test limits of Hermes self-learning on the prediction bot before trying evo
-947. [P3] [money-machine] Add OpenRouter rankings as the second default ranker in Freeaifinder
-948. [P3] [money-machine] Run line-by-line Hermes feature assessment for the prediction market builder
-949. [P3] Run react-doctor on all React apps and fix issues to score 100
-950. [P3] Map my full Solar-One website generation process (prompts, tools, order)
-951. [P3] Go along Jesus Save Street looking for a carpenter and an affordable mini fumigation seller
-952. [P3] [money-machine] Test replicating whole strategies in the Prediction Market builder via tipster_rubric v1 and v2
-953. [P3] [money-machine] Expand Freeaifinder to OpenRouter models, AI companies, assistants, the Chinese $1 providers and local options
-954. [P3] Update the OpenCode build flow with any gaps from the how-to-build-anything checklist
-955. [P3] [money-machine] Combine the tipster and punter tools into the strategy builder with a deep comparison
-956. [P3] Build tools to quickly edit and improve existing benchmarks alongside the benchmark creation tools
-957. [P3] [new-opportunity] Develop the AI save-a-cat based screenwriter tool with cinematographer and casting add-ons
-958. [P3] [money-machine] Add sentiment and trending features/nodes to the Prediction Market strategy builder
-959. [P3] [money-machine] Add market-manipulation and scam detection nodes to the Prediction Market builder, starting from Zachxbt sources
-960. [P3] Update the CV and all other profiles
-961. [P3] [money-machine] Factor caching into the freeaifinder cost calculator
-962. [P3] [outgoing-due] Buy more data months to reach four months total
-963. [P3] Sort out the two inverter settings
-964. [P3] Fix the typst resume export to include project links and sections
-965. [P3] Install Hermes desktop and audit installed coding tools
-966. [P3] Add a leak check for outgoing posts and documents
-967. [P3] Export opencode chats and mine the PowerShell fixes into AGENTS.md
-968. [P3] [money-machine] Add purchase and usage quality-check instructions to solar sizer exports
-969. [P3] [money-machine] Copy the HuggingFace leaderboard scoring and design into Freeaifinder
-970. [P3] Add the cold DM approval-or-autosend options to job-ops
-971. [P3] Expand enrichment search across people-data platforms
-972. [P3] Mine bookmarks and forks for AI writing tools and threads
-973. [P3] Expose QMD enrichment features in the UI
-974. [P3] Replicate expert judgment in the strategy builder
-975. [P3] [money-machine] Add usage-based charging to the apps
-976. [P3] Fix opencode's bad compaction behavior
-977. [P3] Run the next Gemini ablation prompt on the UI-SE process
-978. [P3] Pull the AI-VC paper's tips into the Industry Sourcing Engine
-979. [P3] Create 100 cold DM training examples without identifiable info
-980. [P3] [money-machine] Finish the ngozi, real estate and furniture n8n flows
-981. [P3] Set up Grok in opencode
-982. [P3] Set up nvidia models in opencode
-983. [P3] Create the Chatgpt-Claude-Gemini project chat
-984. [P3] Add the new chemicals to the retatrutide website
-985. [P3] Implement the 5k-plan onboarding system
-986. [P3] [money-machine] Repair the broken issues on the solar marketing website
-987. [P3] Get ngrok working and test all n8n workflows
-988. [P3] Complete the searxng/camoufox/scrapling and QMD merges
-989. [P3] Add the realistic best-candidate profile feature for HR
-990. [P3] Produce the updated job-ops architecture and end-to-end user flows
-991. [P3] Export the Claude and ChatGPT methods into Kimi K3 for comparison
-992. [P3] Red-team the full project in K3 and produce the final dev docs
-993. [P3] Expand the housing model's period options beyond 5-10 years (20-30, 30-45, all 55 years)
-994. [P3] Add last30days and my job, CDPA and other prompts to Claude and ChatGPT
-995. [P3] Try connecting Apollo or similar to find people and social accounts for cold DMs
-996. [P3] Implement stability, eviction/rent-hike risk and psychological value of owning in the housing tool
-997. [P3] Split Lagos into regions and use median home prices per region in the housing tool
-998. [P3] Add mortgage-interest tax deduction and rent stabilization/control effects to the housing tool
-999. [P3] Add CV parsing into potential roles to feed job search queries
-1000. [P3] Turn the whole application process into a step-by-step wizard
-1001. [P3] Follow omoahaljaba and send cold DMs of what I can do, including VA applications
-1002. [P3] [outgoing-due] Buy the focus supplements (modafinil, magnesium, iron, zinc) and pay for the most powerful AI models
-1003. [P3] Make the multi-platform gateway include WhatsApp (Hermes internal connectors first)
-1004. [P3] Curate jobfather's tweets and similar sites into the answer bank structure for application answers
-1005. [P3] Back up the memory card to the Rotimi hard drive
-1006. [P3] Install the RAM and verify the machine works
-1007. [P3] Naturalise the tool's own conversations with users (humanizer skills plus self-improvement on tone and style)
-1008. [P3] Expand the self-improvement loop to cover every artifact, output, metric and setting (not only skills)
-1009. [P3] Verify and complete the user-set output templates system (3 ways, 2 modes) for every artifact
-1010. [P3] Add user-supplied API key support for all paid people-search and enrichment providers
-1011. [P3] Add automated congratulatory messages for milestones
-1012. [P3] Export the career journal to markdown so qmd can see it
-1013. [P3] Implement all agreed qmd suggestions into the hybrid package
-1014. [P3] [money-machine] Upgrade portfolio pages with templates, embedded media frames and motion
-1015. [P3] Ensure LinkedIn and CV auto-update from the memory bank
-1016. [P3] Clone my GitHub repos starting with marketing
-1017. [P3] Clone the n8n community workflow repos for marketing workflows
-1018. [P3] Compare the final merge against all root packages for missed features
-1019. [P3] Add system and user-set rate limits to the twitter tool
-1020. [P3] Crawl complete data for the first 1,000 most popular cities
-1021. [P3] Supply the missing rent-or-buy inputs: Lagos price, build-to-buy ratios, stability value
-1022. [P3] Run the red team analysis prompt on the CDPA comparison
-1023. [P3] Add the measured trust system that stops asking once suggestions keep being accepted
-1024. [P3] [money-machine] Build the compile stage and the activation installer client
-1025. [P3] Run everything done in claude, gemini and chatgpt through Kimi K3
-1026. [P3] Run the adversarial red team on whether xbrowser is even needed
-1027. [P3] Crosscheck that every global skill actually works in OpenCode
-1028. [P3] [money-machine] [started] Finish installing job-ops
-1029. [P3] [money-machine] Update CV, clean the GitHub and refresh portfolio links
-1030. [P3] [money-machine] Begin the prediction market strategy builder
-1031. [P3] [money-machine] Collate the virtual assistant tweet strategies and implement them on job sites one by one
-1032. [P3] [legal-account] Complete the TEF application
-1033. [P3] [promise] Finish Aunty Ngozi's n8n automations
-1034. [P3] [money-machine] Start solar business marketing: social media, website, then price comparison bot and solar chatbot
-1035. [P3] Finish the final QMD version of the Twitter bookmark scraper (Smaug)
-1036. [P3] [money-machine] Run the next Aistudio prompt: Max Charging Current and DC System Voltage checks
-1037. [P3] [money-machine] Verify the blackout risk warning system and revisit the blackout risk prompts
-1038. [P3] [money-machine] Modify the 24hr cache to start from measured net recharge instead of a full battery at 6pm
-1039. [P3] Search Twitter bookmarks for cold DM and job hunting guides and note the phone-friendly ones
-1040. [P3] [money-machine] Add plug-and-play ports to the external batteries including the generator wire outlet
-1041. [P3] [money-machine] Rework the solar website prices, raising tab 1 and 2 by N5-12k and increasing tab 3
-1042. [P3] Red team the whole job-hunting pipeline using the Hermes browser docs
-1043. [P3] Turn all the Hermes fixes into a patch shipped with the skills bundle
-1044. [P3] [money-machine] Implement the agreed job-hunting upgrades from the Q19-Q23 review
-1045. [P3] Integrate every Weave piece that fits PIA
-1046. [P3] [money-machine] Build the Twitter reply pipeline: seed creators, semantic and viral search, analysis, 6-phase writing
-1047. [P3] [money-machine] Expand job hunting's user testimonial monitoring with the Twitter tool's discovery system
-1048. [P3] Produce the full red team reports on the concepts and the current implementation
-1049. [P3] [money-machine] Redo the prediction market unfuck and job-hunting pipeline fixes in fresh chats with the new models
-1050. [P3] Fix the job-hunting backup cron so snapshots are encrypted
-1051. [P3] [money-machine] Extend Job-Ops sourcing to AI-resistant and physical-interaction jobs
-1052. [P3] [money-machine] Fix the app 2 template currency conversion and tighten the scoring
-1053. [P3] [outgoing-due] Buy around 12 more domain names and finish the Bachs setup
-1054. [P3] [outgoing-due] Send Rotimi N75k to help with the LLC registration
-1055. [P3] [money-machine] Implement the bookmarked social-search idea in the job hunter
-1056. [P3] [money-machine] Add Microsoft partner directory sourcing to the job hunter
-1057. [P3] Model OpenCode Go usage limits and how long the $60 models last for the job-hunting runs
-1058. [P3] [money-machine] Copy everything from xpilot.ink for the Twitter marketing tool
-1059. [P3] Set up the AI-powered science replication model this evening
-1060. [P3] [money-machine] Fix the table sorting and add sort-by-any-column
-1061. [P3] [money-machine] Solve the negative ratio ranking so the cost-effective model is not sunk to the bottom
-1062. [P3] [money-machine] Add separate floor sliders for brainstorm and execution tiers
-1063. [P3] Research how automation experts estimate token usage of unbuilt workflows
-1064. [P3] [money-machine] Add all benchmarks and a toggle to switch the intelligence column
-1065. [P3] [money-machine] Add deep user profiling to the Twitter tool's semantic search
-1066. [P3] [money-machine] Redesign bestmodelpicker so it does not look AI-made
-1067. [P3] [money-machine] Build the Reddit sales system for Hermes
-1068. [P3] [money-machine] Work on the slideshow video platform, then search bookmarks for free video tutorials
-1069. [P3] Add semantic search as a third ingestion option in the Twitter tool
-1070. [P3] Add the option to route tweets to third-party API or inbuilt content responses
-1071. [P3] Add memes, jokes and sarcasm content types to the Twitter tool
-1072. [P3] Add /last30days to Hermes agent
-1073. [P3] Install destructive_command_guard on OpenCode and Hermes
-1074. [P3] Add ponytail globally to OpenCode, Antigravity, and Hermes
-1075. [P3] [to-save] Fund the GitHub-PIA CSR non-profit to protect platforms with top models
-1076. [P3] Find a free way to use muse 1.3 on the phone
-1077. [P3] Add the 20 missing site essentials
-1078. [P3] Sort out Google Flow UGC technicals with the three maps
-1079. [P3] Connect the twitter tool to fit-to-brand
-1080. [P3] Run the Layer 1 cross-check and cross-mapping exercise
-1081. [P3] Complete the narrative extension questions before repair features
-1082. [P3] Pass the AmirMushich design guides through fit-to-brand
-1083. [P3] Finish the QMD login task
-1084. [P3] Switch QMD web search to tinyfish with searxng as backup
-1085. [P3] Build the video production pipeline on cheap Google Flow credits
-1086. [P3] Build the pre-launch checklist knowledgebase in QMD
-1087. [P3] Start the QMD skills, plugins and connectors work with the system prompt sections
-1088. [P3] Extract jev capabilities, strengths and weaknesses from every bookmarked usecase
-1089. [P3] Save each jev usecase and repo as an individual ADR file
-1090. [P3] Synthesize the jev ADRs into one central architecture design specification
-1091. [P3] Use the central architecture doc to find 150-300 more jev usecases via the ICP prompt process
-1092. [P3] Parse each project against the jev ADRs to find replaces, plug-ins and companions
-1093. [P3] Finish the workflow to use googleflow credits
-1094. [P3] Finish the twitter tool and its associated tools
-1095. [P3] Keep reworking the forwarder bot spec until it self-runs in fomo.app
-1096. [P3] Use the remaining free jev credits on Vercel and typesafe before they expire
-1097. [P3] Add RLM to jev and to the whole project to solve the small context window
-1098. [P3] Combine the jev-autoresearch system with grilling into one comprehensive interview system
-1099. [P3] Search notes and bookmarks with QMD for tutorials on running ads
-1100. [P3] Build the therapy app low-cost finetuning system on the jev-autoresearch and RLM chassis
-1101. [P3] Build a red team training program for myself with a weekly routine of books, tools and drills
-1102. [P3] Check whether everything from the second-brain example is applied in the prioritization noteapp
-1103. [P3] Check whether everything from the second-brain example is applied in QMD
-1104. [P3] Secure the cloud-side and static corpus with cloudflare security and tunnel tools
-1105. [P3] Add user settings to choose which files and corpuses stay offline only
-1106. [P3] Use jev for the natural-language-to-strategy workflow in the prediction market strategy builder
-1107. [P3] Record all user actions, inputs and outputs in the logs as a separate section
-1108. [P3] Make cloudflare artifacts sync automatically every 30 to 60 minutes
-1109. [P3] Swap all the models across the projects
-1110. [P3] Deeply dig through the qmd tool to find every granular place jev can apply
-1111. [P3] Get QMD working first, then change all the models from notes, bookmarks and benchmarks
-1112. [P3] Add the grilling skills and tinyfish agent-reach data layer plus zvec-grep memory on top of red teaming
-1113. [P3] Feed all the twitter repos to qmd to design its twitter reading feature
-1114. [P3] Crawl all of omoalhaja's twitter account and collate his techniques one by one
-1115. [P3] Use the decision-engine-redteaming engine to design pricing for all my apps and services
-1116. [P3] Build the PR tool now that jev is available
-1117. [P3] Ensure image reading is perfect for all tweet screenshots using Qmd over bookmarks and repos
-1118. [P3] Integrate cogsend into the twitter tool for easier posting instead of postiz
-1119. [P3] Resolve the flagged genesis-trigger fix and verify it is fully built out
-1120. [P3] Bake the shared agent tools into the next Instinct, Muse or Grokbot by default
-1121. [P3] Integrate the high-leverage job hunt skill into the job-hunting routine
-1122. [P3] Convince yourself to watch the omoalhaja cold outreach course to perfect the cold outreach system
-1123. [P3] Use jev to revise and red-team the industry sourcing engine architecture and consolidate its enrichment APIs
-1124. [P3] Add a hold-body blue collar job mode to the career path planner
-1125. [P3] Fix the browser use in job-hunting, trying old hermes options then jev, checking bookmarks
-1126. [P3] Perfect the cold outreach and email monitoring systems in job-hunting
-1127. [P3] Find whether a simplenote API exists and tools that build API/MCP/CLI endpoints for any website
-1128. [P3] Add a pipeline step that rejects shallow restatements of a book's idea in favour of non-obvious ones
-1129. [P3] Fix the provenance and knowledge-graph lineage chain when the first link is a bare empirical trigger
-1130. [P3] Document the outcome_predictors, intervention_testing and departure_impact experiment types
-1131. [P3] Specify how pi-autoresearch finds new correlations and what counts as a real discovery
-1132. [P3] Build the live zoom listener that transcribes, suggests questions and fact-checks calls against the knowledgebase
-1133. [P3] Design a universal empirical objective scoring system to evaluate the red teaming tool
-1134. [P3] Test the red teaming tool against the best vanilla models as a full benchmark
-1135. [P3] Build a dirt-cheap jev-based crawler to track job boards and hiring posts across all social media
-1136. [P3] Add Thinking Fast and Slow as the pre-eminent foundational framework under every component
-1137. [P3] Expand the internal mode by borrowing agency and independence concepts from all the books and the paper
-1138. [P3] Build PRE and the prioritization engine as Muse plugins with the specific empowerment
-1139. [P3] Build the repeated daily QMD task that recategorizes the newest bookmarks and surfaces money opportunities
-1140. [P3] Design and architect all my projects to use cloudflare wrangler and the cloudflare agents sdk
-1141. [P3] Use the finished red teaming tool as the base for all my twitter bots, one book at a time
-1142. [P3] [new-opportunity] Use a book, tweets, reddit and discord extracts with the redteaming framework to make quick topic apps
-1143. [P3] [new-opportunity] Dump all my projects and start wrapping twitter repos and tutorials onto parameterAI and free domains
-1144. [P3] [new-opportunity] Wrap the supermemory second brain first, compile to a binary and improve it with jev
-1145. [P3] Swap job-hunting for the toyosi prompts, the Abayomi repo and the 59-application replies
-1146. [P3] [new-opportunity] Next week wrap one repo and two lead gen, GTM or cold email articles for marketing
-1147. [P3] Operationalize one or two GUI and frontend design skills from bookmarks and repos using the 2nd brain
-1148. [P3] Let AI read screens, chats and calls to proactively suggest or do tasks
-1149. [P3] Add the axis framework of digital/physical, people/non-people and internal/external impact across all domains
-1150. [P3] Do a deep line-by-line red team comparison between the red teaming tool and the AI Therapist app
-1151. [P3] Extend the business-skeleton rigour to every domain: canonical resources, framework mapping and gap filling
-1152. [P3] Verify every output from all the chats was fully included in the specs, including the lost opera turns
-1153. [P3] Build this paper's core method as a formal addendum to AHPAS §4.4 validation, in full
-1154. [P3] Factor in a new location/culture axis and filter all modes through local variants in per-profile validation
-1155. [P3] Close the four gaps one by one: disattenuation addendum, trait-match category, reviewer_model, health domain
-1156. [P3] Add Opus 5.5 with curated launch-video seeds as the video generator process in fit-to-brand
-1157. [P3] Write Section 7 expanded with the 65 analysis dimensions
-1158. [P3] Write Section 8 expanded with the 6 guardrails
-1159. [P3] Add the architecture diagram and question-battery template library as additional structural material
-1160. [P3] Reconcile the General Business Operations section against §4.10
-1161. [P3] Write §6.2 domain-specific question batteries for Medicine, Law and Engineering
-1162. [P3] Write §6.3 cross-domain meta-patterns: Experience Paradox, Two-Person Rule, Communication Goldilocks
-1163. [P3] Write the five LLM and Jev combination patterns
-1164. [P3] Crosscheck that every single task in the consolidated queue has been completed
-1165. [P3] Turn the Windows optimizing njemanze thread into a tool
-1166. [P3] Curate the complete list of Windows optimization themes, use cases and dimensions
-1167. [P3] Add a real-time rate-limit fallback router to bestmodelpicker
-1168. [P3] Design the Windows tool onboarding UX so it beats plain AI chat
-1169. [P3] Check whether the prioritization engine breaks down exactly as the variance critique describes
-1170. [P3] Train a skill bundle that constantly passes Pangram using backpass and jev
-1171. [P3] Improve salaryindex.ng know-your-worth with CV matching and pay-scale ranking
-1172. [P3] Add the incentives feature to the leverage tool so the decider also bears the consequences
-1173. [P3] Add Kahneman's biases, network theory and incentives as foundational frameworks in every app
-1174. [P3] Find and map the best researched frameworks for the full CFT Sequence inputs
-1175. [P3] Expand the Matzner Test deal-screening scorecard until it is exhaustive
-1176. [P3] Generate in full all the files of both toolkits
-1177. [P3] [new-opportunity] Create the full end-to-end AI consultant version for selling AI change programmes by business size
-1178. [P3] Use levels.fyi, Blind and Glassdoor-style sites as data sources for negotiation features
-1179. [P3] Build the advanced deploy router putting every platform CLI into one tool with openship
-1180. [P3] Build the one-click Chrome bundler and deploy tool
-1181. [P3] Evaluate knowledge-graph systems to close the QMD wiki limitations, starting with Supermemory
-1182. [P3] Install Supermemory on Antigravity, make a desktop binary and build out all UI surfaces in the spec
-1183. [P3] Ask opencode for a detailed granular breakdown of the end-to-end job hunting process
-1184. [P3] Wire supermemory with jev entity and fact extraction plus connectors
-1185. [P3] Clear out the LinkedIn Sales Navigator with Omoalhaja
-1186. [P3] Set up a quick social media automation process and accounts on reddit, threads, Bluesky and IG
-1187. [P3] Run a quick SEO audit and improvement on my sites using seoo.tools
-1188. [P3] Replicate the new QMD knowledgebase features into the zvec-grep based knowledgebase
-1189. [P3] Complete a deep read of all current, valid and core chats and flag every issue
-1190. [P3] Merge everything accurately, deleting nothing, fitting each component into its right slot
-1191. [P3] Unify everything into one systematic architecture with structures applied the same everywhere
-1192. [P3] Borrow all the QMD user and control planes for job-hunting
-1193. [P3] Finish setting up the Gemini Pro account in opencode
-1194. [P3] Finish the bandwidthguard internet management chat
-1195. [P3] Run the video pipeline: project specs, ICP, video types, script templates, character maps, videos
-1196. [P3] Read the relationship transcripts and turn each recurring lesson into its own relationship app
-1197. [P3] Set up Omp as the Antigravity replacement and fix Hermes
-1198. [P3] Export full application pages as markdown or text, individually on WhatsApp and as a one-click zip
-1199. [P3] Package application pages by category and sort source platforms by category, with deadline query operators
-1200. [P3] Redesign the job alerts control plane with the emilkowalski plugin and reorder the information architecture
-1201. [P3] Write a fast calculator for total estimated messages, limited by the provider usage limit
-1202. [P3] Add application tracking with no authentication, or a very simple Google authentication setup
+185. [P2] [value] Build a website with demo, ICP and an optional deck for each project, first two for job applications
+186. [P2] [value] Grill with Snow Bunny to build very detailed interactive demos, then practise on all my repos and specs
+187. [P2] [value] Build the perfect demo engine first, then pick one website example for each of the 60+ repos
+188. [P2] [value] Build the scrapers that are the only thing blocking modelAPI, the real estate site, SolarSizer and the forwarder
+189. [P2] [value] Do the Twitter crawl today
+190. [P2] [value] Finish Obsidian so I can start semantic search
+191. [P2] [value] Update LinkedIn and the personal portfolio website, using the many saved guides
+192. [P2] [value] Turn all my ideas and projects into interactive demo websites, including spec-only projects with no code
+193. [P2] [value] Prove I am chronically online by tracking trends with timestamps that predate the events
+194. [P2] [value] Then cold email all the frontier labs
+195. [P2] [value] Search the n8n corpus deeply for twitter automations meeting the six criteria and build it as a native Cloudflare app
+196. [P2] [value] Integrate freellmapi into the IDEs and use it as the API endpoint for all my AI apps
+197. [P2] [value] Finish getting my Google pro plan working in both opencode and hermes
+198. [P2] [value] Optimise LinkedIn profile (use bookmarked prompt)
+199. [P2] [new-opportunity] [value] Set up data-selling business (find bookmarked set-up tweets, automated framework, quick animated website, payment method)
+200. [P2] [value] Map all projects against each other: which work in synergy, in what sequence, which merge into hybrids
+201. [P2] [value] Audit all 180 ModelAPI scrapers: test each one, list platform/endpoint/exact outputs with samples, write fix plan for broken ones
+202. [P2] [started] [value] Get google plan to work globally
+203. [P2] [value] Create social media and marketing plans targeting East Africa
+204. [P2] [value] Integrate freellmapi into IDEs
+205. [P2] [value] Fix hermes agent
+206. [P2] [value] Finish all dynamic crawlers and updated data for rent-or-by, then add the last set of features
+207. [P2] [value] Cold-email: feed past cold DMs and personal-context application answers in as a new profile for more natural, less AI-sounding writing
+208. [P2] [value] Read every Jobmate feature and list what to implement here
+209. [P2] [value] Track every new free tier provider posted on Twitter
+210. [P2] [value] Collate every API gateway and inference provider into bestmodelpicker
+211. [P2] [started] [value] Make FreeLLMAPI available in the deepseek harness and every other harness
+212. [P2] [value] Add every provider key to FreeLLMAPI and Experiential, in rank order
+213. [P2] [value] Export all AI chats, Google Keep and text files into personal_context
+214. [P2] [value] Update portfolio, hide old repos on GitHub and refresh LinkedIn
+215. [P2] [incoming-window] [value] Search twitter bookmarks for pre-seed funding opportunities
+216. [P2] [incoming-window] [value] Search twitter bookmarks for startup token fundings
+217. [P2] [incoming-window] [value] Export all AI chats and their generated files, keep plus all txt files, as funding-application raw material
+218. [P2] [value] Work on the founder video: mine motion-video and video-asset tweets, shortlist repos, then discuss
+219. [P2] [incoming-window] [value] Batch-craft the startup programme applications with personal_context
+220. [P2] [incoming-window] [value] Run the personal_context skill for the pre-seed funding hunt
+221. [P2] [incoming-window] [value] Run the personal_context skill for startup token funding hunts
+222. [P2] [incoming-window] [value] Finish the hackathon/grant/funding application
+223. [P2] [incoming-window] [value] Cold-email Canadian admission coordinators about research-fit scholarship programs, then repeat for Netherlands, Italy, Austria
+224. [P2] Make the note cutoff date a user setting
+225. [P2] Add full traces for dropped tasks
+226. [P2] Change the job-ops AI API to a better free one
+227. [P2] Load $2 into Treg for the cold-email follow-ups
+228. [P2] Compare brewkeg.dev pricing with current user-reported Claude plan costs per million tokens
+229. [P2] Set up UptimeRobot pinging to keep all startup sites active
+230. [P2] Add voice input to the to-do app
+231. [P2] Call Alex and send him voice notes
+232. [P2] Add mandatory offline mode to the sound manager app
+233. [P2] Buy new clothes
+234. [P2] Order the three-pack attitude spray from Lagos
+235. [P2] Run the sophia script to optimize the laptop, then install GlassWire
+236. [P2] Solve the data leaks and data issues, likely reinstalling glasswire
+237. [P2] Check whether my prioritization engine solves analysis paralysis and when to stop and just do the work
+238. [P2] Compare my prioritization engine and noteapp against the proactive features of every assistant bot
+239. [P2] Give ChatGPT my data records, opencode exports and Chrome history to find what used the high data
+240. [P2] Run the ICP analysis for all 100+ use cases to power all content and general marketing
+241. [P2] Add the seven remote job boards, Remoters through Remotely.jobs, as sources
+242. [P2] Compare opportunity-radar and job-hunting cold email systems to avoid rebuilding the same features
+243. [P2] Implement the remaining opportunity-radar features, then join the tool and redesign with emilkowalski and hyperframes
+244. [P2] Design pseudo-semantic search over Twitter by looping keyword search and AI pattern analysis
+245. [P2] List all my rants over the last year and turn them into blog posts or voice notes to show taste
+246. [P2] Save the bookmark search scripts together as a module for repeatedly searching for hiring tweets
+247. [P2] Add a control plane to construct and add multiple individual search queries and their schedules
+248. [P2] Use grilling skills as the onboarding UI framework: minimal settings first, then the most important ones
+249. [P2] Then search my forked repos to finalise the processes for both websites and pitch decks
+250. [P2] Finish finalizing the Obsidian smart-connections system with my Gemini pro plan
+251. [P2] Fix the hermes agent and use its free tier as a coding alternative to opencode
+252. [P2] [started] Use github deploy commit state to create all scrapers
+253. [P2] Install freellm api globally
+254. [P2] Audit 180 scrapers in ModelAPI
+255. [P2] Add sticky note functionality to daily digest
+256. [P2] Add shuffle button to tier one tasks in daily digest
+257. [P2] Compile list of tech sales job roles
+258. [P2] Implement diagnostic walk-through for system performance
+259. [P2] Connect Gmail auth to job-ops
+260. [P2] Finish the NFX scraping
+261. [P2] Fix OpenCode with GLM-5.3 in the deepseek harness
+262. [P2] Run the AI governance portfolio project: review a regular AI tool's privacy policy, document risks, recommend controls
+263. [P2] Decide if freellmapi scoring should switch to AA index with benchmark fallbacks, and design the seam
+264. [P2] Use jev-job-search repo to fix the auto-application feature of job-hunting
+265. [P2] Move 'hardware db' tab to admin-only access
+266. [P2] Add 'starting from N135,000' price subtitle to internet device cards
+267. [P2] Run /setup-matt-pocock-skills then /grill-with-docs before building the free twitter automation tool
+268. [P2] Finish the telegram forwarder after the twitter tools, after checking my notes for the full list
+269. [P2] Find freellm desktop shortcut and settings
+270. [P2] Move 'profiles' and 'results' tabs to a dropdown beside the 'save profile' button
+271. [P2] Add a 'buy' button to each product in the 'products' and 'internet' tabs
+272. [P2] Reorganize the convoluted product catalog categories into a clear structure
+273. [P2] Create a dedicated System Configuration Details modal for internet devices
+274. [P2] [value] Customise CV for gig applications
+275. [P2] [incoming-window] [value] Complete Polygon Labs job application and cold email
+276. [P2] [incoming-window] [value] Apply and cold email for strimblez opportunity and OpenAI startup roles
+277. [P2] [incoming-window] [value] Cold email Keanaalabre opportunity
+278. [P2] [incoming-window] [value] Apply and cold email caromcc_ opportunity
+279. [P2] [incoming-window] [value] Apply for Sentient Foundation grant
+280. [P2] [incoming-window] [value] Apply for Alive Prize using old responses
+281. [P2] [incoming-window] [value] Apply and complete remaining opentrain/micro1 applications
+282. [P2] [incoming-window] [value] Process every VisaJobsDaily job
+283. [P2] Fix or pause the failing Verify cron config job (failed 75 runs)
+284. [P2] Make AI Studio with Neon the new coding environment (stop using Antigravity)
+285. [P2] Read the mercor guides (bookmarked)
+286. [P2] Create ChatGPT script to monitor network — due 2026-11-28
+287. [P3] [client-job] [value] Build the Omni-Sourcing Engine zero-backend orchestrator with an IndexedDB browser brain
+288. [P3] [money-machine] [value] Build the solar website with prompt C
+289. [P3] [money-machine] [value] Build the SolarOne website skeleton and all pages from the hybrid architecture prompts
+290. [P3] [client-job] [value] Write the Seun sourcing crawler code
+291. [P3] [value] Build the comparison/router plugin with provider list, AA evals and intelligent routing
+292. [P3] [money-machine] [value] Finish the job autoapplier, integrate into the hosted oracle app, begin job hunting
+293. [P3] [money-machine] [value] Run the full prediction-market launch checklist to a live working app
+294. [P3] [incoming-window] [value] Apply to gig platforms: Mercor, Outlier, Handshake
+295. [P3] [money-machine] [value] Finish the prediction market strategy builder
+296. [P3] [value] Master taste-design (watch tutorials, recreate their advanced designs)
+297. [P3] [money-machine] [value] Make freeaifinder answer the best free model question
+298. [P3] [money-machine] [value] Run pi-autoresearch to test and improve Apexpunter features
+299. [P3] [money-machine] [value] Kick off Savecoins with draft plan, research and demo
+300. [P3] [money-machine] [value] Get Job-ops auto-application and 6 prompts working
+301. [P3] [money-machine] [value] Build and sell the skill add-on packages (job hunting, marketing, freelance, betting, forex, prediction markets)
+302. [P3] [money-machine] [value] Implement all growth-engineer line items into SolarOne Marketer
+303. [P3] [value] Finish the DeepSeek debugging with a before/after comparison
+304. [P3] [money-machine] [value] Fix and improve computer use form filling with the Browser Use 3.0 CLI
+305. [P3] [value] Build the QMD-powered personal knowledgebase and search engine
+306. [P3] [value] Run muse 1.3 code review and UI review before the viral-launcher merge
+307. [P3] [incoming-window] [value] Do the Amazon hackathon application in muse
+308. [P3] [value] Finish the QMD knowledgebase
+309. [P3] [incoming-window] [value] Finish the AI policy application
+310. [P3] [money-machine] [value] Revamp the gift recommender scoring system
+311. [P3] [money-machine] [value] Fix gift chat truncation to drop oldest messages, not newest
+312. [P3] [money-machine] [value] Perfect product page linking and prices for gift ordering
+313. [P3] [value] Implement full trace logging for all agents
+314. [P3] [money-machine] [value] Get the Twitter scraper working in AI Studio
+315. [P3] [value] Map SRI/Big 5 research into a deterministic profile taxonomy
+316. [P3] [value] Ground the engagement/conversion simulation in collated real guides
+317. [P3] [value] Build the detailed ad-guide generation skill from collated guides
+318. [P3] [value] Find free video APIs to automate the video generation process
+319. [P3] [value] Fix the telegram bot in AI Studio using the repo and old chats
+320. [P3] [money-machine] [value] Finalize solar site requirements with Gemini or Kimi, then generate PRD and tasks in AI Studio
+321. [P3] [money-machine] [value] Build the solar one-page site in AI Studio with OPay transfer, receipts and delivery section
+322. [P3] [value] Add match-mode options (revealed plus stated preferences) to the dating app
+323. [P3] [value] Build the talking-stage bot that flags when you are not wanted
+324. [P3] [value] Redesign the matching algo as a modifiable modular workflow
+325. [P3] [value] Finish the Opencode setup (free API, Ralph, context engineering, skills)
+326. [P3] [money-machine] [value] Build openclaw marketing bots and complete the subscription feature
+327. [P3] [money-machine] [value] Show soft human gift descriptions while logging technical ones in the backend
+328. [P3] [money-machine] [value] Implement the cost-effective satiation scoring system
+329. [P3] [value] Run the deep assistant-agent comparison (features plus scenario workbook)
+330. [P3] [client-job] [value] Find the company and industry taxonomy for the sourcing engine
+331. [P3] [client-job] [value] Focus the sourcing engine on finding owner contacts
+332. [P3] [client-job] [value] Export and combine the Gemini and Claude sourcing source chats
+333. [P3] [client-job] [value] List all data sources per step with prices and free tiers
+334. [P3] [client-job] [value] Build the NAICS 7-trait scoring table in the Sourcing Engine
+335. [P3] [money-machine] [value] Spend a month turning scripts into products with frontends, pinned on GitHub and profile site
+336. [P3] [client-job] [value] Scrape TSSA and MCAO directories to build the initial Ontario target list
+337. [P3] [client-job] [value] Run the multi-database sweep for $7M+ Ontario private companies
+338. [P3] [client-job] [value] Automate the five proxy signal checks for revenue and headcount estimation
+339. [P3] [money-machine] [value] Make 5-Whys the premium engine of the gift recommender
+340. [P3] [value] Set up the full 7-day week system from idea to marketing
+341. [P3] [value] Build the 'why does this matter, to me' analogy-rewriter Chrome extension
+342. [P3] [value] Redo the OpenClaw deep dive from scratch including all claw variants and managed templates
+343. [P3] [client-job] [value] Have Sonnet extended break down all steps needed for the Seun task
+344. [P3] [money-machine] [value] Build the combined Troubleshoot tab as its own page in the solar sizer
+345. [P3] [money-machine] [value] Generalize Mark Essien's solar strategy into the trait-agnostic Smart Usage engine
+346. [P3] [money-machine] [value] Add the Essien 'best setup within my budget' tool as its own tab
+347. [P3] [money-machine] [value] Implement the Smart Usage Strategy Engine module in the solar sizer
+348. [P3] [money-machine] [value] Merge framework 1 and framework 2 into one integrated strategy framework
+349. [P3] [money-machine] [value] Add the structured device behavior data model to the strategy engine
+350. [P3] [value] Write the 5-Whys functional requirements as a full agent framework
+351. [P3] [value] Decide the final agent harness base by comparing Claude code, Opencode, Hermes, OpenClaw and Pi-agent
+352. [P3] [money-machine] [value] Build and deploy the VoltKinetic solar business website from the prepared UI code
+353. [P3] [blocks-work] [value] Fix all suspended accounts
+354. [P3] [money-machine] [value] Collate the troubleshooting mega-feature PRD
+355. [P3] [money-machine] [value] Fix user data not being saved (Supabase on Render)
+356. [P3] [money-machine] [value] Design the Behavior Diagnosis Engine second layer
+357. [P3] [money-machine] [value] Build retatrutide testimonial sections from tweets and studies
+358. [P3] [money-machine] [value] Run 4-scenario dating A/B test with 6-month outcome measurement
+359. [P3] [money-machine] [value] Build the AdAdvisor organic/AI UGC and affiliate tabs
+360. [P3] [new-opportunity] [value] Create own VA business
+361. [P3] [money-machine] [value] Build the remaining solar website pages
+362. [P3] [money-machine] [value] Render the prediction market PRD in AI Studio to present
+363. [P3] [value] Finish the sourcing engine report and OpenClaw comparisons
+364. [P3] [value] Move AI APIs and redeploy apps on Cloudflare Workers
+365. [P3] [money-machine] [value] Add default load profiles for household types
+366. [P3] [money-machine] [value] Build the solar promo Twitter bot
+367. [P3] [money-machine] [value] Add four new product categories to the calculator
+368. [P3] [money-machine] [value] Build the retatrutide weight loss calculator
+369. [P3] [money-machine] [value] Add restrictions and warnings to the reta calculator and guides
+370. [P3] [money-machine] [value] Finish job hunting and marketing agents and workflows
+371. [P3] [money-machine] [value] Finish solar website and update profile and CV
+372. [P3] [money-machine] [value] Turn AdAdvisor into an API with creator ranking and scripting
+373. [P3] [value] Build the GitHub repo comparison and search tool
+374. [P3] [money-machine] [value] Set up n8n automated social media marketing
+375. [P3] [money-machine] [value] Research money-back guarantee handling with escrow
+376. [P3] [money-machine] [value] Build the upgrading, troubleshooting and strategizing feature page
+377. [P3] [money-machine] [value] Host the monolith Telegram trading bot with rate limiting
+378. [P3] [money-machine] [value] Add analysis and user and public performance rankings
+379. [P3] [value] Port Twitter and Telegram userscripts into Python
+380. [P3] [money-machine] [value] Ensure payments work
+381. [P3] [money-machine] [value] Create the n8n AI bot for the five post types
+382. [P3] [money-machine] [value] Include solar sizer as an input pillar in the content system
+383. [P3] [value] Criticize and improve 5-Whys with GPT Codex 5.4
+384. [P3] [money-machine] [value] Turn the solar calculator into an API or SDK
+385. [P3] [value] Build the benchmarking tool with custom and shared benchmarks
+386. [P3] [value] Build the writing agent using collected AI writing ideas
+387. [P3] [money-machine] [value] Integrate the Opay payment hack into the website
+388. [P3] [money-machine] [value] Integrate the calculator into the solar consultant tab
+389. [P3] [money-machine] [value] Compile all notes and Gemini chats as the website PRD
+390. [P3] [money-machine] [value] Generate all the comparison articles
+391. [P3] [money-machine] [value] Start adding products on all ecommerce sites
+392. [P3] [money-machine] [value] Compile functional requirements and PRD and generate the 3 prompts
+393. [P3] [value] Add testing and validation system to 5-Whys
+394. [P3] [value] Add the Suggestiveness Catcher to the PR tool
+395. [P3] [money-machine] [value] Build the corporate installation page with requirements typeform and call booking
+396. [P3] [value] Build the personal index and search tool for AI chats and notes
+397. [P3] [value] Produce the final architecture, data flow and requirements for the memory system
+398. [P3] [new-opportunity] [value] Build the industry-wide outreach AI agent from the pool-installation concept
+399. [P3] [value] Build the writing agent skill for voice and structure
+400. [P3] [money-machine] [value] Add admin profit-margin percentages to the SolarSizer hardware catalog
+401. [P3] [money-machine] [value] Add Powerstations/Kits/Full Results toggle to the SolarSizer calculator
+402. [P3] [value] Fix the supabase.sql operator error (uuid = text)
+403. [P3] [money-machine] [value] Add profile-analysis tag filters to the revealed preferences dating app
+404. [P3] [value] Record and publish the 2-3 hour Codex setup video
+405. [P3] [value] Add autoresearch as a default in the Hermes Agent setup
+406. [P3] [value] Build the AI benchmarking sticker tool (4 components)
+407. [P3] [value] Build the content system: rant capture, writing, podcasts, radio
+408. [P3] [money-machine] [value] Revise the trading bot final plan with the 2 tailoring edits
+409. [P3] [value] Add RLM as the memory module in the Hermes agent
+410. [P3] [value] Audit every search-needing tool against the AhmadOsman search stack
+411. [P3] [value] Add UptimeRobot or Cloudflare/Supabase services to all deploys
+412. [P3] [value] Replace Crawl4AI with Scrapling in every scraper
+413. [P3] [money-machine] [value] Add save/share anonymized load profiles to SolarSizer
+414. [P3] [client-job] [value] Finish the Seun enrichment: owners, managers, contacts, free-tier services
+415. [P3] [client-job] [value] Run the Seun PRD and Antigravity task breakdown, then AI Studio
+416. [P3] [money-machine] [value] Combine everything into the final detailed Clawdbot setup guide
+417. [P3] [money-machine] [value] Build the Clawdbot onboarding form plus invoice and payment flow
+418. [P3] [value] Define myself fully from all my notes (job-hunting stage 4)
+419. [P3] [money-machine] [value] Build the automated job applier and related agent skills
+420. [P3] [money-machine] [value] Build the workflow-automation seller one-pager website
+421. [P3] [money-machine] [value] Design job-app monetization: free core features, paid impact features, auto-apply unit charges
+422. [P3] [money-machine] [value] Decide payment provider for the peptide website (Gumroad vs Whop vs RevenueCat)
+423. [P3] [money-machine] [value] Research the problems with chaining many small batteries (10x PowMr 50A) in SolarSizer
+424. [P3] [money-machine] [value] Cross-check SolarSizer's multiple-inverter suggestions (e.g. 2x 3kVA for 2,650W peak)
+425. [P3] [money-machine] [value] Add a suggestion-limiting feature for chained devices (prefer single big devices; define judging metrics)
+426. [P3] [money-machine] [value] Restore SolarSizer features broken on the Cloudflare-hosted version
+427. [P3] [money-machine] [value] Fix SolarSizer mobile rendering across the whole site
+428. [P3] [money-machine] [value] Create a 30+ question FAQ / HOW-TO-USE page for Freeaifinder
+429. [P3] [money-machine] [value] Redesign Freeaifinder using a taste-skill file in Claude
+430. [P3] [money-machine] [value] Port gift recommender, aiadvisor and Life-Coach to Cloudflare
+431. [P3] [money-machine] [value] Redo the full provider-model list (missing models and providers)
+432. [P3] [value] Deploy all projects on Cloudflare
+433. [P3] [money-machine] [value] Add natural language search to the site (AI translates to operator queries)
+434. [P3] [value] Add destructive_command_guard to every coding/agent setup
+435. [P3] [value] Build the smart intent inferer for the router plugin (prompt to domain to model)
+436. [P3] [money-machine] [value] Add tool sections/tabs to Freeaifinder (agents, skills, apps, plugins)
+437. [P3] [money-machine] [value] Add $5/month premium access to Freeaifinder rankings
+438. [P3] [money-machine] [value] Finish the solar business website using the old Stitch prompt-splitting method
+439. [P3] [value] Write case study articles (SolarSizer, solar business, gift recommender, adadvisor, Freeaifinder)
+440. [P3] [value] Update CV
+441. [P3] [value] Update and clean GitHub profile and repos
+442. [P3] [value] Update and clean portfolio links (projects tab, AI tab)
+443. [P3] [money-machine] [value] Build the free-alternatives directory on the Chrome deploy/installer extension
+444. [P3] [money-machine] [value] Add salary negotiation (levels.fyi) to the job automation system
+445. [P3] [money-machine] [value] Create job application templates for all 50+ remote job sites
+446. [P3] [money-machine] [value] Rebuild the gift recommender on Hermes Agent as the backbone
+447. [P3] [value] Use free DeepSeek Flash to start building one idea a day
+448. [P3] [value] Backup NotebookLM (archive plus manual chat backups), clean it out, then begin searching
+449. [P3] [money-machine] [value] Make the strategy builders usable with zero coding knowledge (timeframes, niche markets, risk premiums)
+450. [P3] [money-machine] [value] Add application-form question tracking to the job autoapplier (Simplify-style saved answers)
+451. [P3] [money-machine] [value] Verify every integrated tool's capabilities are enabled (Hermes, TabPFN, Toto-2, etc.)
+452. [P3] [money-machine] [value] Go line-by-line through the Claude and Gemini TabPFN chats to verify decided features
+453. [P3] [money-machine] [value] Ensure pasted tweets can be recreated as strategies via internal functions
+454. [P3] [money-machine] [value] Make the prediction market app as simple as Robinhood in look and use
+455. [P3] [money-machine] [value] Build the meta-strategies module (rotation promotions and confluence)
+456. [P3] [money-machine] [value] Build copytrading: pi-autoresearch improvement of others' strategies
+457. [P3] [money-machine] [value] Build the complete list of trading factors/functions/formulas as app nodes
+458. [P3] [value] Fix sparse implementation plans: enforce granular task breakdowns in orchestration skills
+459. [P3] [value] Add dependency mapping to implementation plans before multi-session runs
+460. [P3] [money-machine] [value] Build reverse-engineering of external traders' strategies from trade history
+461. [P3] [money-machine] [value] Add money-management nodes for automated withdrawals (find old notes first)
+462. [P3] [money-machine] [value] Re-research and correct all Freeaifinder details
+463. [P3] [money-machine] [value] Add video/audio/all usage capabilities as new Freeaifinder columns
+464. [P3] [money-machine] [value] Add per-capability badges and full rate-limit/plan info with filters
+465. [P3] [money-machine] [value] Let users pick which benchmark drives BCWES/MCWES composites
+466. [P3] [money-machine] [value] Finish Freeaifinder line by line and test the first build
+467. [P3] [money-machine] [value] Build proper install version of the punter check plus telegram/twitter crawler
+468. [P3] [value] Finish the quick GitHub improver
+469. [P3] [money-machine] [value] Begin building the marketing content system template
+470. [P3] [money-machine] [value] Make Freeaifinder dynamically crawl provider sites for rate limits and plans
+471. [P3] [incoming-window] [value] Chase CSR customer-service remote roles
+472. [P3] [new-opportunity] [value] Build the Quick AI Consulting offering (paid course plus live calls)
+473. [P3] [money-machine] [value] Support all 4 strategy creation methods (AI chat, dropdown, node canvas, code scripts)
+474. [P3] [money-machine] [value] Extract design.md specs for PM builder and Robinhood, then rework the PM information architecture
+475. [P3] [value] Check why OpenCode isn't using the full Superpowers orchestration
+476. [P3] [value] Overhaul frontend/usability testing (critical tests, screenshots, 500+ intents)
+477. [P3] [value] Add detailed design.md plan creation to the OpenCode development process
+478. [P3] [value] Add /goal (ralph-loop) as a default feature to all projects
+479. [P3] [money-machine] [value] Manually test the Prediction Market app after skipping Docker
+480. [P3] [value] Do a deep whole-codebase review of frontend-backend connections, then deploy
+481. [P3] [money-machine] [value] Test Apexpunter (tipster rubric v2) against the 100 biggest punters of the last 6 years with train/test data sets
+482. [P3] [money-machine] [value] Find, replicate and backtest every online strategy, adding missing node types to cover them
+483. [P3] [money-machine] [value] Redesign Apexpunter's UI/UX and information architecture
+484. [P3] [value] Structure the domain expertise step in the IA process
+485. [P3] [value] Set up the cloud server so coding works from the phone
+486. [P3] [incoming-window] [value] Apply to every grant, VC and funding program
+487. [P3] [value] Develop the complete labelling system design
+488. [P3] [value] Audit all Twitter access tools and pick the best
+489. [P3] [money-machine] [value] Collect a punter Twitter archive to catalogue bet formats
+490. [P3] [money-machine] [value] Set up continuous autoresearch on newly crawled betting data
+491. [P3] [value] Add last30days as a mandatory opencode research skill
+492. [P3] [money-machine] [value] Add a monthly budget input to freeaifinder
+493. [P3] [value] Fix the codex setup
+494. [P3] [money-machine] [value] Finish the Apexpunter IA file
+495. [P3] [money-machine] [value] Crosscheck the AI nodes in the current PMSB implementation
+496. [P3] [money-machine] [value] Define PMSB positioning against other AI sports betting platforms
+497. [P3] [money-machine] [value] Determine how to convert Jobops into a job hunting strategy builder
+498. [P3] [value] Complete the four-part design stack
+499. [P3] [money-machine] [value] Make the research trifecta nodes of the prediction market builder
+500. [P3] [money-machine] [value] Integrate the Industry Sourcing Engine into the negotiation tool
+501. [P3] [money-machine] [value] Expose customisation points in the trifecta for the negotiation app
+502. [P3] [money-machine] [value] Brainstorm Job-ops onboarding themes with progressive disclosure
+503. [P3] [money-machine] [value] Build the punter wins and losses dataset from the tweet archive
+504. [P3] [money-machine] [value] Brainstorm all workplace and career needs as product categories
+505. [P3] [money-machine] [value] Map new nodes for the almost-winning tracking system
+506. [P3] [value] Define when work becomes a node, strategy, skill or hook
+507. [P3] [value] Deep dive last30days to learn what makes it special
+508. [P3] [value] Make printing-press the default first crawler step
+509. [P3] [money-machine] [value] Build pitchdeck, financial plan and demo from the 17 docs
+510. [P3] [money-machine] [value] Replicate the model-fusion calculator for freeaifinder
+511. [P3] [money-machine] [value] Finish merging the combined Savecoins notes into the documents
+512. [P3] [money-machine] [value] Build a list of 100+ Nigerian fintech competitors
+513. [P3] [money-machine] [value] Run the competitor analysis across all 100+ competitors
+514. [P3] [money-machine] [value] Find unique gaps by comparing the cohesive form to each competitor
+515. [P3] [money-machine] [value] Revise the cohesive form again around the unique gaps
+516. [P3] [money-machine] [value] Run the ACES marketing process for Savecoins
+517. [P3] [money-machine] [value] Build the Savecoins prototype from the design process
+518. [P3] [value] Repeat the notebooklm GitHub searches in opencode
+519. [P3] [value] Extract all skill files from curated-list repos' linked locations
+520. [P3] [money-machine] [value] Make GitHub-pia a working tool
+521. [P3] [value] Make constraints-grilling plug and play with any PRD skill
+522. [P3] [value] Create the budget-tiered tech stack list
+523. [P3] [value] Recreate the 17 documents in minimax
+524. [P3] [money-machine] [value] Find positioning skills and define the positioning document
+525. [P3] [money-machine] [value] Upgrade the pia analysis arm with Matt Pocuck's skills
+526. [P3] [money-machine] [value] Do a line-by-line analysis of the Savecoins notes
+527. [P3] [value] Revise the competitive analysis prompting process
+528. [P3] [money-machine] [value] Abstract the sourcing engine for any industry
+529. [P3] [money-machine] [value] Review the Industry Sourcing Engine v1 and its source papers
+530. [P3] [money-machine] [value] Make Job-ops prompts and flow modular
+531. [P3] [money-machine] [value] Use the advanced writing component for Job-ops writing tasks
+532. [P3] [money-machine] [value] Set the Job-ops pricing tiers
+533. [P3] [money-machine] [value] Decide if GitHub-pia is still needed given codex
+534. [P3] [value] Add reuse-check first to brainstorming and PRD skills
+535. [P3] [money-machine] [value] Find out how skill scoring works and rebuild it
+536. [P3] [money-machine] [value] Build the learning plan feature from skill gaps
+537. [P3] [value] Integrate Hermes self-learning capacities into projects
+538. [P3] [value] Make tool call repair present in every project
+539. [P3] [money-machine] [value] Replicate the cheap Claude token feature in freeaifinder
+540. [P3] [money-machine] [value] Build the automated marketing system
+541. [P3] [money-machine] [value] Build the 100 job website corpus for the auto-applier
+542. [P3] [money-machine] [value] Collect 100 company career pages for the crawler
+543. [P3] [money-machine] [value] Evaluate codex and opencode automation for Job-ops applications
+544. [P3] [value] Study and copy Hermes web search and crawling
+545. [P3] [value] Write the updated UI-SE v6.0 product requirements document
+546. [P3] [money-machine] [value] Run the job application and job score tests on the five IDEs
+547. [P3] [value] Build the gift recommender skill from the discussion document
+548. [P3] [money-machine] [value] Run the prepared SolarOne mockup, copy and build prompts
+549. [P3] [money-machine] [value] Fix the job-ops server startup failure
+550. [P3] [value] Add cold DM and email sending to job-ops
+551. [P3] [value] Merge the UI-SE v3 improvements into the v2.0 Complete document
+552. [P3] [value] Learn and master RL training
+553. [P3] [value] Install destructive-command guards on all local projects
+554. [P3] [value] Build the hackathon, competition and angel application feature
+555. [P3] [money-machine] [value] Ship SolarOne and the solar sizer first after the fixing process
+556. [P3] [new-opportunity] [value] Open Outlier and other data-broker accounts via friends
+557. [P3] [money-machine] [value] Ship Safari mobile extensions for the PR, price and review tools
+558. [P3] [value] Build the job-ops interview features
+559. [P3] [value] Clear the job-ops to-dos and test the extension end to end
+560. [P3] [value] Turn all my projects into advanced Hermes skills
+561. [P3] [value] Collect all old and fresh job-ops errors
+562. [P3] [value] Brief K3 with the errors, graph and end goal for the fix plan
+563. [P3] [value] Add job-hunting strategies (Google Alerts, VC directories, LinkedIn posts, communities) to the Hermes job hunting setup
+564. [P3] [value] Finish the Mathcademy program
+565. [P3] [money-machine] [value] Fix up my profile site to present completed projects and target jobs and gigs
+566. [P3] [money-machine] [value] Set up a quick n8n automation to market my automation services (search, reply, quote posts)
+567. [P3] [value] Build Zillow-style house selection: requirements + budget in, ranked buy vs rent+invest options out
+568. [P3] [incoming-window] [value] Fix up my existing projects, then start applying to YC and as many grants and programs as possible
+569. [P3] [value] Implement refinancing in the housing model
+570. [P3] [value] Run formal tests (unit-root/ADF) on the 55-year data and build an exact regime classifier from all patterns
+571. [P3] [value] Integrate the Excel workbook into the simulator
+572. [P3] [value] Model insurance, maintenance, HOA and utilities rising over time (own rates, user settings)
+573. [P3] [value] Implement pensions, social security and retirement income in the housing tool
+574. [P3] [value] Implement retirement decumulation, sequence-of-returns and inheritance tax modelling
+575. [P3] [value] Redo my 6-7 job-hunting prompts using the linked threads and integrate them
+576. [P3] [value] Build the one-tap approve/submit flow: Hermes stops before the final click and pings me in Telegram
+577. [P3] [value] Build complete analytics and self-improvement loops over every job application metric
+578. [P3] [value] Implement Hermes agent-curated memory, cross-session recall, cron scheduler and security features at every useful point
+579. [P3] [money-machine] [value] Build the central base/orchestrator that shares self-improvement results across all user nodes
+580. [P3] [money-machine] [value] Package and sell the Hermes setup service (N20k plus costs; repositioned as 'Set up your Virtual Assistant')
+581. [P3] [value] Apply on Outlier and Mercor
+582. [P3] [value] Combine the sourcing engine and gift recommender profiling into a hybrid company profiler
+583. [P3] [value] Implement automated scheduled backups across the full pipeline using Hermes checkpoints
+584. [P3] [value] Extend company research to profile company staff and hiring managers for cold DMs
+585. [P3] [value] Integrate the QMD memory bundle to extend the FTS5/BM25 memory and update the project to use it
+586. [P3] [value] Crawl all Hermes Agent docs and skill catalogs line by line and use them to optimize the project
+587. [P3] [money-machine] [value] Integrate last30days as the search function for all search and profiling processes
+588. [P3] [value] Generate job search source lists: 100+ job boards, company career pages, and a career-page finder heuristic
+589. [P3] [value] Curate all brainstormed projects from every AI chat into zip packages with ordered steps for Opus 5/Kimi K3
+590. [P3] [value] Build the docs crawler and vector knowledgebase, starting with all Hermes Agent docs
+591. [P3] [value] Implement all agreed suggestions; context architect must interview until answers match every output schema
+592. [P3] [value] Make Hermes auto-learn each job board's query structure and auto-generate and run search queries per site
+593. [P3] [value] Add deterministic schema-conformance crosschecks to every pipeline stage output, with redo on failure
+594. [P3] [money-machine] [value] Feed every user metric to the central server and build an admin dashboard; use metrics as marketing proof
+595. [P3] [value] Crosscheck and integrate the best user-suggested cold outreach and email-finding methods into the pipeline
+596. [P3] [value] Build the adversarial objection-handling process and complete follow-up systems for cold pitches and applications
+597. [P3] [value] Collect security resources (vibecode security threads, vulnerability collections) and lock down the plugin
+598. [P3] [value] Execute the merge blueprint: fold addendum assets into job-hunting-upgraded-2
+599. [P3] [value] Re-answer and fully implement the location-effects handling across the pipeline
+600. [P3] [money-machine] [value] Design the Quick mode: a fast-money pipeline with cold approaches and lax matching for quick gigs
+601. [P3] [value] Build the freelance-platform target needs research system (Upwork listings to granular needs and service offers)
+602. [P3] [value] Build the user voice customization for all artifacts except the CV (writing samples from submitted profiles)
+603. [P3] [value] Build the who-to-outreach system mapping offers to markets and channels
+604. [P3] [value] Make automatic language translation complete at every needed point
+605. [P3] [value] Fix the 26 unresolved paths across the packages (B21)
+606. [P3] [value] Flesh out the stepping-stone job role suggestions into a full system
+607. [P3] [value] Add a hook enforcing subagent row ownership
+608. [P3] [value] Design the tool that maps the best free AI model per task and medium
+609. [P3] [value] Run the two remerges on the new stopping gap base
+610. [P3] [money-machine] [value] Finish the house buying tool and the best AI harness plan tool, then marketing
+611. [P3] [value] Build the unified inbox for replies and DMs across all social accounts
+612. [P3] [value] Add AI-led negotiation to the multi-step cold outreach
+613. [P3] [value] Build the self branding feature from online profiles and local files
+614. [P3] [value] Redo merge 2 with merged-27, addendum 27 and the career pulse addendum
+615. [P3] [value] Adapt the writing skills as the content generation engine for job hunting
+616. [P3] [value] Adapt the interviewing skills to the solarone marketing data bank
+617. [P3] [value] Add OSINT profiling features across all projects from the forked repos
+618. [P3] [value] Red team all rent-or-buy assumptions and data accuracy
+619. [P3] [value] Port the email management system into the twitter tool
+620. [P3] [value] Build the personal details starbank from social media and personal files
+621. [P3] [value] Add retirement decumulation and the other remaining rent-or-buy simulator items
+622. [P3] [value] Replace interpolated rent-or-buy data with real year-by-year series
+623. [P3] [money-machine] [value] Use the matt pocock tools to fix solarone marketing and the strategy builder
+624. [P3] [value] Crawl the composiohq and n8n-community repos into docs for skill mining
+625. [P3] [value] Add per-gate auto approval switches with side-by-side usecase tooltips
+626. [P3] [money-machine] [value] Decide hosting and payment rails for the licensing server, pipeline and ledger
+627. [P3] [value] Build a quick tool for uploading to as many directories as possible
+628. [P3] [money-machine] [value] Build a quick website for the job plugin
+629. [P3] [money-machine] [value] Run apply_preflight.py and finish the ten Bachs products and deploy steps
+630. [P3] [value] Evaluate semgrep and similar projects before building github-pia
+631. [P3] [value] Fully add back dynamic testing with all the original suggestions
+632. [P3] [value] Do the final deep crosscheck pass over all questions and the corpus
+633. [P3] [value] Run the red team analysis over the collated reports in a new chat
+634. [P3] [money-machine] [value] Design the seamless system for product outputs as affiliate marketing feeds
+635. [P3] [money-machine] [value] Add the self development learning module to job hunter
+636. [P3] [value] Red team the code quality notes and research all measurement methods
+637. [P3] [legal-account] [value] Write the draft EULA and a note on NCC registration
+638. [P3] [money-machine] [value] Check marketplace payment fees against the Bachs payment system
+639. [P3] [value] Write the injection corpus and vulnerability sources runbook
+640. [P3] [money-machine] [value] Build the quick website with mapped features and the writing skills
+641. [P3] [money-machine] [value] Fix the Twitter Automation website
+642. [P3] [money-machine] [value] Finish the Modelapi crawlers and start populating benchmarks
+643. [P3] [value] Completely fix the rent-or-buy UI and add the external website links
+644. [P3] [money-machine] [value] Compile up to 100 opportunity types with domain models and step-by-step guides
+645. [P3] [money-machine] [value] Add the negotiation tool to job hunting
+646. [P3] [money-machine] [value] Make job hunting handle the AI consulting lead generation
+647. [P3] [value] Install Hermes agent and compare it with OpenClaw
+648. [P3] [money-machine] [value] Begin the deploy-by-deploy SolarSizer SDK comparison to merge working features
+649. [P3] [money-machine] [value] Turn the personal job prompts into an automated job-hunting workflow or agent
+650. [P3] [money-machine] [value] Start applying the cold DM guides one by one
+651. [P3] [money-machine] [value] Finish the job autoapplier feature and run it on the hosted Oracle app
+652. [P3] [incoming-window] [value] Build the PR Chrome extension and its Android overlay harness for the Google hackathon
+653. [P3] [money-machine] [value] Generate the final feature spec, database schema and validation rules for the Strategy Engine
+654. [P3] [money-machine] [value] Ship all job-hunting cron jobs as installable blueprints
+655. [P3] [value] Completely rearchitect the codebase from the ground up using /grill-me-with-docs
+656. [P3] [money-machine] [value] Add separate minimum intelligence sliders for the brainstorm and execution tables
+657. [P3] [money-machine] [value] Fix the ranking math so the most intelligent model does not exclude itself
+658. [P3] [value] Factor actor aging into every part of the casting tool pipeline
+659. [P3] [money-machine] [value] Add all plans and providers plus a crawler that keeps them updated
+660. [P3] [money-machine] [value] Add task and project labels, averages and toggles to the spend tool
+661. [P3] [money-machine] [value] Add the two paid comparisons: best mix among plans and best plan for a model
+662. [P3] [value] Build GitHub-pia to run the usecase/best-option/hybrid process across systems
+663. [P3] [money-machine] [value] Perfect job-hunting's codebase component mapping for applications and outreach
+664. [P3] [money-machine] [value] Build a system to track viral tweets early, before they go viral
+665. [P3] [money-machine] [value] Build the final advanced ICP mapping and targeting system
+666. [P3] [money-machine] [value] Ensure the Twitter tool can perform every step of the account-building guide
+667. [P3] [money-machine] [value] Add the one-time payment system for the paid features
+668. [P3] [money-machine] [value] Add Threads then Instagram support to the Twitter tool
+669. [P3] [money-machine] [value] Read old notes and Twitter bookmarks for UGC/influencer marketing guides and optimise
+670. [P3] [value] Move backups to a remote location
+671. [P3] [money-machine] [value] Fix the wrong email parsing (phone number and email address)
+672. [P3] [value] Run the full smoke test, wipe and reinstall pipeline test regimen
+673. [P3] [money-machine] [value] Add the alerts and notifications system to bestmodelpicker
+674. [P3] [money-machine] [value] Deep dive how user inputs are translated into eval datasets
+675. [P3] [money-machine] [value] Solve helping workers quickly create eval datasets from their tasks
+676. [P3] [money-machine] [value] Write the implementation plan, ADR set and CONTEXT.md per the build list
+677. [P3] [money-machine] [value] Build the free-stack deployment runbook tool as both a product and a skill
+678. [P3] [value] Turn the Telegram send and receive fixes into patches and upstream PRs
+679. [P3] [value] Fix the ready application flow and apply the remaining suggested fixes
+680. [P3] [value] Do a deep grill/QA session to fix the too-lax scoring system
+681. [P3] [value] Map every function in your projects and classify content-generating vs search-and-comment
+682. [P3] [value] Research how semantic search works across tools and design its Twitter tool implementation
+683. [P3] [value] Add per-section search queries, personas and pairs to the Twitter tool UI
+684. [P3] [value] Dump all of Cody Schneider's tweets into Hermes agent until each is implemented
+685. [P3] [value] Create a hosted tool to extract all bookmarks with fieldtheory-cli and qmd
+686. [P3] [value] Do the prediction market teardown and rebuild
+687. [P3] [value] Deep debug Twitter A and test every button and feature
+688. [P3] [value] Merge Twitter A and B, add all new features, and link job-hunter-plugin with the Twitter tool
+689. [P3] [value] Go through the solarsizer commits to test and solve all the problems
+690. [P3] [value] Run the hostile red team analysis of the industry sourcing engine
+691. [P3] [value] Red-team strip the gift recommender spec using Ox Alpha
+692. [P3] [value] Build job-hunter-plugin add-on packages from Victoria's and Omoalhaja's tweets and Telegram posts
+693. [P3] [value] Build a job-hunter add-on package covering the RemoteReady job-search tips
+694. [P3] [value] Fix the transitivity and statelessness issues, then implement the APIM extensions
+695. [P3] [money-machine] [value] Turn the project ideas into services instead of software products
+696. [P3] [money-machine] [value] Launch the retatrutide site quickly using GLM 5.3
+697. [P3] [value] Do the exhaustive PRISMA-style search for all pattern library entries
+698. [P3] [value] Add thousands of romantic writing samples to the writing system
+699. [P3] [value] Build the four core dating app v2 components
+700. [P3] [value] Find and collate all free AI API sources to test bestmodelpicker's discovery engine
+701. [P3] [value] Run the waterfall chat-session comparison process to merge dating app versions
+702. [P3] [money-machine] [value] Build the grant-application variant of job hunting
+703. [P3] [money-machine] [value] Extend the decision engine with the v2 leverage tool
+704. [P3] [value] Revise the AI therapist memory and framework parsing systems
+705. [P3] [value] Add lago-voice-skill to job hunting with the user's writing samples
+706. [P3] [value] Clear all open grant and job application tabs
+707. [P3] [value] Add video, audio, and image generation models to the free-model provider tool
+708. [P3] [value] Deep dive on how voice AI agents handle semantic turn detection
+709. [P3] [money-machine] [value] Revise the MTN rollout campaign plans and website design
+710. [P3] [new-opportunity] [value] Explore every listed crypto earning opportunity with OpenCode, Hermes, grill-me, and qmd
+711. [P3] [value] Deep-compare the ResumeSkills repo against job-hunter
+712. [P3] [value] Curate 300+ application form questions into the starbank and verify the interview-question framework
+713. [P3] [value] Decide the best order for the four writing filters
+714. [P3] [value] Adapt style extraction to also work from user descriptions
+715. [P3] [value] Add automated profile updates to job hunter
+716. [P3] [value] Finish the target market file expansions and merge old and new files in ChatGPT
+717. [P3] [value] Apply the a16z speedrun system to every job application
+718. [P3] [money-machine] [value] Build detailed Nigeria ISP location maps with price-quality comparison
+719. [P3] [value] Build the simple note app to help focus
+720. [P3] [value] Run a granular skill-by-skill test of the job pipeline
+721. [P3] [money-machine] [value] Build the automated decision-engine API endpoint for AI agents
+722. [P3] [outgoing-due] [value] Subscribe to LeadMarina and Panbreak for manual cold outreach
+723. [P3] [value] Make autoresearch a core part of the AI therapist
+724. [P3] [value] Map LLM functions per project and train tiny local models with autoresearch
+725. [P3] [value] Layer a 'what is most important now' agent on qmd and the simple note app
+726. [P3] [money-machine] [value] Perfect the offering (website, service details) before pitching
+727. [P3] [value] Create the MapsData free account and pull leads for outreach
+728. [P3] [value] Collate essay and cold email answers into the first starbank document
+729. [P3] [value] Redo the base CV with new projects
+730. [P3] [value] Search all bookmarks for the hiring keyword set
+731. [P3] [value] Clean up existing websites and add them to CV, portfolio, GitHub, LinkedIn
+732. [P3] [incoming-window] [value] Apply to the listed grants and funding using Hermes application questions
+733. [P3] [value] Research how to become a fractional product manager
+734. [P3] [value] Build an evals system for the writing filters and their combinations
+735. [P3] [value] Build advanced evals comparing all memory options
+736. [P3] [value] Expand the job-hunting anti-scam feature into full scam-company detection
+737. [P3] [value] Extend job-hunting to discover all opportunity types for people like me
+738. [P3] [value] Answer questionnaire items Q3 to Q9
+739. [P3] [value] Pick which proposed ticket to start
+740. [P3] [value] Build the competition-analysis skill for every project
+741. [P3] [value] Make all GitHub repos private
+742. [P3] [value] Build the handle-to-best-match campaign
+743. [P3] [value] Move MTN to opencode muse after a red-team pass
+744. [P3] [value] Finish the job-hunting plugin and forwarder-bot
+745. [P3] [value] Confirm the S1 freeze and open S2
+746. [P3] [value] Add an applications-deadline calendar to the job-hunting plugin
+747. [P3] [value] Build the heuristic ranker and performance-ingestion engine with schema
+748. [P3] [value] Fully integrate the remaining humor frameworks with no duplicated functions
+749. [P3] [value] Make pooling similarity-aware as a knowledge graph
+750. [P3] [outgoing-due] [value] Buy the cheap G2G Google Flow and Gemini Pro plans
+751. [P3] [value] Architect the autoresearch recalibration system and benchmark schema
+752. [P3] [value] Bundle QMD into a desktop app
+753. [P3] [value] Build the boundless interview tool
+754. [P3] [outgoing-due] [value] Buy the omoalhaja cold emailing course and integrate it
+755. [P3] [value] Make the whole prioritization noteapp tool end-to-end working
+756. [P3] [value] Begin working on the your-advantages tool as the first filter or ranker
+757. [P3] [value] Use jev in QMD to replace the heavy embedding, reranking and expansion models
+758. [P3] [value] Set the prioritization engine goal to make as much money as possible
+759. [P3] [value] Apply for the next job and find all similar jobs
+760. [P3] [value] Build the redaction tool based solely on jev that edits and scrubs regional and semantic signals
+761. [P3] [value] Make job-hunting completely independent of Hermes, decoupled memory and self contained
+762. [P3] [value] Wrap Supermemory as the 2nd brain so semantic search can start
+763. [P3] [value] Collate all essays and cold email answers into the first starbank document
+764. [P3] [value] Redo LinkedIn and arrange and pin the best projects on GitHub
+765. [P3] [incoming-window] [value] Finally deliver the prediction market build if the opportunity is still open
+766. [P3] [new-opportunity] [value] Wrap Obsidian plus Smart Connections plus my fixes and sell on Nestuge for N10k
+767. [P3] [value] When wrapping open source repos, check each open issue is valid and fix all the valid ones
+768. [P3] [value] Collate complaints about all the assistant bots and build their fixes into the prioritization plugin and noteapp
+769. [P3] [value] Add model selectors to the QMD desktop executable based on device specs, downloading during install
+770. [P3] [value] Extract all GitHub projects, all filled applications and forms into the first starbank folder
+771. [P3] [value] Red-team all chat assumptions and verify every claimed task actually exists in the specs
+772. [P3] [value] Send 50 cold LinkedIn DMs using the summarised Omoalhaja method
+773. [P3] [value] Set up the YC outreach email finder tool repo as another section of the cloudflare scrapers
+774. [P3] [value] Decide what exactly is being sold in the YC outreach: a job search or AI automation services
+775. [P3] [value] Add a quick calendar module on the control plane with combined deadline warnings to WhatsApp
+776. [P3] [value] Put jev into the search query system so queries are semantic instead of boolean
+777. [P3] [value] Port the job scoring system and prompts from job hunting into the job alerts site
+778. [P3] [value] Add a feature that builds search queries from your CV, LinkedIn, GitHub and stated interests
+779. [P3] [value] Install a twitter tool and crawl all my bookmarks so I can keyword and semantically search them
+780. [P3] [value] Repeat the same for threads, reddit, IG, maybe Linkedin, tiktok and Facebook
+781. [P3] [value] Add freelancing sites with advanced filters and the same jev scoring engine as CVs and opportunities
+782. [P3] [value] Go through all my twitter bookmarks and list every new job directory, using their tweets as keywords for more
+783. [P3] [value] Decide whether to add Linkedin, and how to do it safely with full query search and many running queries
+784. [P3] [value] Build a quick jev-based CV customisation, cover letter, form application answering and cold DM system
+785. [P3] [value] Gather personal source repo files, commit history and issue histories into starbank
+786. [P3] [value] Gather all my application answers so far into one folder called PERSONAL FILES
+787. [P3] [incoming-window] [value] Only then manually use job hunting to apply for the TypeSafe job
+788. [P3] [value] Set end-time ranges and warning periods so I am warned as an opportunity nears closing
+789. [P3] [value] Add Upwork and all freelance sites as sources
+790. [P3] [value] Add all the AI training job sites, mercor, micro1 and handshake, as sources
+791. [P3] [value] Add the follow-up messages from the tutorial to opportunity-desk
+792. [P3] [value] Add a one-button email connector for Gmail when the control plane runs through WhatsApp
+793. [P3] [value] Build the cold-email dashboard using the same prompt as the twitter scraper
+794. [P3] [incoming-window] [value] Search my notes for every startup-credit website and apply to all of them through cold-email
+795. [P3] [value] Ask AI to find all hiring and freelance sites in my notes and add them at once as opportunity-desk sources
+796. [P3] [value] Deep grill each repo and project to list everything left to do and every presentation artifact for funders
+797. [P3] [outgoing-due] [value] Pay N3,800 for the Twitter blue tick so DMs get visible replies
+798. [P3] [value] Set up the loop using twitter scraper and personal_context to kick things off
+799. [P3] [value] Search my notes and personal_context for all things I can offer, including cold-email additions
+800. [P3] [value] Build the 'where you should be in your career' flashcards test into the full job-ops platform
+801. [P3] [value] Finish formalizing and installing the semantic search system in twitter_scraper and as a shared module
+802. [P3] [value] Deep-read fork_readmes and personal_context for existing niche-combination and localisation work
+803. [P3] [value] Use the job-hunting app as engine for a real-life career simulation game
+804. [P3] [value] Deep-compare the FeedHive AI slop detector with my cold-email writing system
+805. [P3] [value] Compile the new games strategy for me and Rotimi's game studio
+806. [P3] [value] Update and redesign personal portfolio website (mine twitter bookmarks for design guidance)
+807. [P3] [value] Weekly sprint: apply for startup grants, hackathons, and opportunities (collate from bookmarks + aggregator, close combo tool gaps)
+808. [P3] [value] Use Hermes SDK to add a UI to the job-hunting plugin
+809. [P3] [value] Build final full PR tool (knowledge graph of 5 tools' features vs PR specs; close gaps)
+810. [P3] [value] Bestmodelpicker: build system that turns community posts/opinions into qualitative model rankings
+811. [P3] [value] RL gap analysis: list remaining gaps between my apps/projects and real RL environments used at labs
+812. [P3] [value] Search notes + fork_readmes for non-embedding memory/retrieval systems to improve personal_context search (QMD alternative)
+813. [P3] [new-opportunity] [value] Get pangram-humanizer free or fund the $20/mo subscription (last piece of cold email, enables Japa/scholarship essays)
+814. [P3] [new-opportunity] [value] Set up the two VA engagements: $15/hr and $10/hr, 20 hours each per month
+815. [P3] [new-opportunity] [value] Apply the bookmarked zainab_ayoo technique: list high-fit freelance roles with exact step-by-step application instructions
+816. [P3] Show the exact model used on every response
+817. [P3] Try oh-my-openagent as the OpenCode orchestrator
+818. [P3] Decide whether lookback runs on user machines or central storage
+819. [P3] Check that the custom system prompt system controls every parameter
+820. [P3] Correct the website design system prompt with Claude
+821. [P3] Repeat the input parameter correction in the FreeLLMAPI config patch
+822. [P3] [new-opportunity] Check whether LightPost can replace postiz for the unified comments/DM inbox
+823. [P3] Check for existing automation or scripts that find jobs, opportunities and mercor-type AI gigs on twitter
+824. [P3] [money-machine] Verify the gift recommender crawls jiji.ng for lowest prices
+825. [P3] [money-machine] Fix gift suggestions to always use the highest scoring issue
+826. [P3] [money-machine] Add a button for gift suggestions on other mentioned issues
+827. [P3] Start the Twitter archive CLI-based download
+828. [P3] Build the modular viral marketing tab UI
+829. [P3] Switch AdAdvisor to free AI APIs (OpenRouter or kilo.ai minimax)
+830. [P3] Add beginner wizard page explaining each AdAdvisor input
+831. [P3] Fix psychographic agent profiles not showing on Netlify
+832. [P3] Add granular creator/influencer detail inputs to AdAdvisor
+833. [P3] Redesign AdAdvisor UI via AI Studio design pass
+834. [P3] Speed up AdAdvisor app performance
+835. [P3] Add per-ROAS download buttons and fix export bundling
+836. [P3] Load open-source video, audio and image models plus ComfyUI workflows in Colab if the pro trial expired
+837. [P3] [money-machine] Rebuild the jiji webscraper for the solar site with scrapling
+838. [P3] Implement the Tinder-style match presentation with tailored reasons
+839. [P3] [money-machine] Build the personal installation one-pager with three estimate packages
+840. [P3] [money-machine] Deploy the solar site to Vercel following the saved instructions
+841. [P3] Reconfirm every instrument and strategy description with fetched sources
+842. [P3] Verify every fund criterion against term sheets or investor presentations
+843. [P3] [money-machine] Add the product catalog with wattages and images to the solar calculator
+844. [P3] [money-machine] Mark in-stock and out-of-stock products in the solar calculator
+845. [P3] Improve the product scraper to scrape product listings for shop owners
+846. [P3] Run autoresearch optimization on all my apps
+847. [P3] [to-save] Execute the savings plan: save 1.25m across March to July
+848. [P3] Build the Reddit crawler/scraper from the /.json thread guide
+849. [P3] Run the smaug fetch until two consecutive runs return the same count
+850. [P3] Set up the GitHub scraper on the AWS server and download its output
+851. [P3] Add the OpenClaw RL piece to the AI therapy app
+852. [P3] Turn the whole Twitter download system into a webapp
+853. [P3] Ask the GitHub notebooklm for the best skills for the opencode orchestration stack
+854. [P3] Collate skills.md files and prompts into advanced search prompt templates for notebooklm
+855. [P3] Extend the GitHub scraper to readmes and text files and handle duplicates
+856. [P3] Add customizable opening-message skills to the dating app
+857. [P3] Add the dating app advanced profiling techniques to the AI therapist app
+858. [P3] Load the GitHub readmes into a quick notebooklm
+859. [P3] Load quick notes and temp files into a quick notebooklm
+860. [P3] Search notebooklm for complete OpenClaw setup guides, for myself then Seun
+861. [P3] [money-machine] Segment gift pain points into at most 3 or 4
+862. [P3] [money-machine] Diagnose the 2-5 minute gift generation time
+863. [P3] [money-machine] Set developer default search and NVIDIA API keys, drop user keys
+864. [P3] Collate links from all notes into the ultimate setup guide
+865. [P3] Add the logs, metrics, traces rule to all agent skill files
+866. [P3] Automate the skill-file audit on every new skill file
+867. [P3] [client-job] Integrate OpenAI and Anthropic automation reports into the AI-resistance trait
+868. [P3] [client-job] Red-team each Gemini data source suggestion
+869. [P3] [client-job] Deep dive on what changes by geography
+870. [P3] Turn products, AI chats and saved notes into blogs
+871. [P3] Replace all Tauri implementations with Electrobun and give the AI the full docs
+872. [P3] Add the Council of Advisors addon to the coach builder tool
+873. [P3] Add batch PDF-to-markdown conversion to the colab crawler and convert stored PDFs
+874. [P3] [client-job] Write the marketing proposal for Aunt Ngozi (layers.com and service chaining parts)
+875. [P3] Compare the old 5-Whys system against the new Abstraction Laddering system side by side
+876. [P3] Create the four scenario workbook comparing every assistant configuration and plan
+877. [P3] Go through every app and add 5-Whys only where it naturally fits
+878. [P3] Install and configure the pi-agent on the Oracle cloud
+879. [P3] Set up the Oracle phone-accessible agent stack with backups and the davinci job applier
+880. [P3] Add simple schedules (time ranges and notifications) to the to-do app
+881. [P3] Design the to-do app prioritization system (AI starred, drag ordered)
+882. [P3] Fix the Google authentication failure on the Render deployment
+883. [P3] Get the Twitter search colab tool working and the new archive scraper formatting files for NotebookLM
+884. [P3] [client-job] Fix all suspended accounts handling in the Seun app
+885. [P3] [money-machine] Research and update generator costs with current Nigerian prices
+886. [P3] [money-machine] Revert solar sizer PSH values to Gemini's or a midpoint
+887. [P3] [money-machine] Add a simple three-tab user guide to the top of solar sizer
+888. [P3] Use 5-Whys twice in the therapy app (retrieval and synthetic data generation)
+889. [P3] Apply 5-Whys to synthetic data generation for every LLM RL training run
+890. [P3] A/B test 5-Whys outputs against current designs with friends
+891. [P3] Update the CV and profile website with new sites and Google Drive links
+892. [P3] Finalize the 5-whys PRD
+893. [P3] [money-machine] Build the semi-manual solarsizer database update process
+894. [P3] [money-machine] Change the remaining calculator exports to PDF format
+895. [P3] Work out the 'best to use' categories list
+896. [P3] [money-machine] Add the load shedding feature
+897. [P3] [money-machine] Add seller margin and order buttons to scraper results
+898. [P3] Try every context compression skill and prompt
+899. [P3] [money-machine] Add installer-only product categories and fees
+900. [P3] [money-machine] Verify peak hourly overload handling in the algorithm
+901. [P3] [money-machine] Hand the gift website deploy chat to Antigravity to debug
+902. [P3] [money-machine] Find cheapest delivery service and set free shipping threshold
+903. [P3] [money-machine] Replicate the ORAIMO onepager for our product
+904. [P3] [money-machine] Produce demo videos showing runtime versus competitors
+905. [P3] [money-machine] Mark tab 1 and tab 2 prices as early bird and raise them
+906. [P3] [money-machine] Test 3 peptide suppliers with orders and add to supplier list
+907. [P3] [money-machine] Finalize prompt C after homepage
+908. [P3] [incoming-promised] Send devices to buyers in Lagos and to Rotimi
+909. [P3] [money-machine] Add extra panel addition fields and max-addition guides during order
+910. [P3] [money-machine] Reduce homepage copy and include missing prompt A parts
+911. [P3] [money-machine] Reduce Tab 3 Internet copy further for website cards
+912. [P3] [money-machine] Build the footer contact page marked not done
+913. [P3] [money-machine] Add graceful storage-full alerts to the SolarSizer SDK app
+914. [P3] [money-machine] Produce formatted catalog data for manual upload (labels, powerstations, internet)
+915. [P3] [money-machine] Fix SolarSizer admin import/export buttons (internet tab, catalog, profiles)
+916. [P3] [money-machine] Fix SolarSizer PDF exports and profit-margin fields
+917. [P3] [money-machine] Run the 8-subagent cleanup and ruff on the Telegram trading bot
+918. [P3] [money-machine] Build the Retatrutide website quickly after finishing SolarOne
+919. [P3] Move all script runs from Colab to the Google Cloud VM
+920. [P3] Add Unbrowse to OpenClaw and the Twitter PR tool
+921. [P3] [money-machine] Set up marketing reply and lead-gen bots from the clawdhub
+922. [P3] [money-machine] Explain the best free model score and its derivation on Freeaifinder
+923. [P3] [money-machine] Test how many FAQ questions the site can answer and update faq_version_3
+924. [P3] [money-machine] Apply fix to the 222kb HTML version, check completeness, combine final FAQ
+925. [P3] Compile the complete skill/plugin/MCP list and crosscheck against OpenCode and Codex
+926. [P3] [money-machine] Correct inaccurate FAQ questions before building the AI chat feature
+927. [P3] Fix issues with the ChatGPT taste-skills design version and integrate via diffs
+928. [P3] [money-machine] Redesign adadvisor
+929. [P3] [money-machine] Finish the AI therapist backend, then redesign it
+930. [P3] Adopt the new test stack (skill to test cases; Chrome MCP E2E; GUI route tests)
+931. [P3] Map all Hermes Agent abilities (self-improvement, skill creation, plugins)
+932. [P3] First map and build the AI plus personal notes qmd chat
+933. [P3] Create a PowerShell script to extract NotebookLM notes and chat histories
+934. [P3] Run code review and testing skills after each prediction-market phase
+935. [P3] Add hover tooltips with example usages to all buttons/functions
+936. [P3] [money-machine] Note missing functions exposed by the strategy-replication chat response
+937. [P3] Set up a warehousing/kanban system to coordinate multiple agent sessions
+938. [P3] Add 'automatically commit after each turn' to the orchestration rules
+939. [P3] Fix the SHAP installation issue
+940. [P3] Crawl the whole NFX website with the colab crawling tool
+941. [P3] [money-machine] Add lookback history scanning and central database download to the GitHub tool
+942. [P3] [money-machine] Check if the PM strategy builder can track and analyse other traders
+943. [P3] [money-machine] Package the GitHub tool for non-technical use (scripts/GUI installers)
+944. [P3] [money-machine] Test limits of Hermes self-learning on the prediction bot before trying evo
+945. [P3] [money-machine] Add OpenRouter rankings as the second default ranker in Freeaifinder
+946. [P3] [money-machine] Run line-by-line Hermes feature assessment for the prediction market builder
+947. [P3] Run react-doctor on all React apps and fix issues to score 100
+948. [P3] Map my full Solar-One website generation process (prompts, tools, order)
+949. [P3] Go along Jesus Save Street looking for a carpenter and an affordable mini fumigation seller
+950. [P3] [money-machine] Test replicating whole strategies in the Prediction Market builder via tipster_rubric v1 and v2
+951. [P3] [money-machine] Expand Freeaifinder to OpenRouter models, AI companies, assistants, the Chinese $1 providers and local options
+952. [P3] Update the OpenCode build flow with any gaps from the how-to-build-anything checklist
+953. [P3] [money-machine] Combine the tipster and punter tools into the strategy builder with a deep comparison
+954. [P3] Build tools to quickly edit and improve existing benchmarks alongside the benchmark creation tools
+955. [P3] [new-opportunity] Develop the AI save-a-cat based screenwriter tool with cinematographer and casting add-ons
+956. [P3] [money-machine] Add sentiment and trending features/nodes to the Prediction Market strategy builder
+957. [P3] [money-machine] Add market-manipulation and scam detection nodes to the Prediction Market builder, starting from Zachxbt sources
+958. [P3] Update the CV and all other profiles
+959. [P3] [money-machine] Factor caching into the freeaifinder cost calculator
+960. [P3] [outgoing-due] Buy more data months to reach four months total
+961. [P3] Sort out the two inverter settings
+962. [P3] Fix the typst resume export to include project links and sections
+963. [P3] Install Hermes desktop and audit installed coding tools
+964. [P3] Add a leak check for outgoing posts and documents
+965. [P3] Export opencode chats and mine the PowerShell fixes into AGENTS.md
+966. [P3] [money-machine] Add purchase and usage quality-check instructions to solar sizer exports
+967. [P3] [money-machine] Copy the HuggingFace leaderboard scoring and design into Freeaifinder
+968. [P3] Add the cold DM approval-or-autosend options to job-ops
+969. [P3] Expand enrichment search across people-data platforms
+970. [P3] Mine bookmarks and forks for AI writing tools and threads
+971. [P3] Expose QMD enrichment features in the UI
+972. [P3] Replicate expert judgment in the strategy builder
+973. [P3] [money-machine] Add usage-based charging to the apps
+974. [P3] Fix opencode's bad compaction behavior
+975. [P3] Run the next Gemini ablation prompt on the UI-SE process
+976. [P3] Pull the AI-VC paper's tips into the Industry Sourcing Engine
+977. [P3] Create 100 cold DM training examples without identifiable info
+978. [P3] [money-machine] Finish the ngozi, real estate and furniture n8n flows
+979. [P3] Set up Grok in opencode
+980. [P3] Set up nvidia models in opencode
+981. [P3] Create the Chatgpt-Claude-Gemini project chat
+982. [P3] Add the new chemicals to the retatrutide website
+983. [P3] Implement the 5k-plan onboarding system
+984. [P3] [money-machine] Repair the broken issues on the solar marketing website
+985. [P3] Get ngrok working and test all n8n workflows
+986. [P3] Complete the searxng/camoufox/scrapling and QMD merges
+987. [P3] Add the realistic best-candidate profile feature for HR
+988. [P3] Produce the updated job-ops architecture and end-to-end user flows
+989. [P3] Export the Claude and ChatGPT methods into Kimi K3 for comparison
+990. [P3] Red-team the full project in K3 and produce the final dev docs
+991. [P3] Expand the housing model's period options beyond 5-10 years (20-30, 30-45, all 55 years)
+992. [P3] Add last30days and my job, CDPA and other prompts to Claude and ChatGPT
+993. [P3] Try connecting Apollo or similar to find people and social accounts for cold DMs
+994. [P3] Implement stability, eviction/rent-hike risk and psychological value of owning in the housing tool
+995. [P3] Split Lagos into regions and use median home prices per region in the housing tool
+996. [P3] Add mortgage-interest tax deduction and rent stabilization/control effects to the housing tool
+997. [P3] Add CV parsing into potential roles to feed job search queries
+998. [P3] Turn the whole application process into a step-by-step wizard
+999. [P3] Follow omoahaljaba and send cold DMs of what I can do, including VA applications
+1000. [P3] [outgoing-due] Buy the focus supplements (modafinil, magnesium, iron, zinc) and pay for the most powerful AI models
+1001. [P3] Make the multi-platform gateway include WhatsApp (Hermes internal connectors first)
+1002. [P3] Curate jobfather's tweets and similar sites into the answer bank structure for application answers
+1003. [P3] Back up the memory card to the Rotimi hard drive
+1004. [P3] Install the RAM and verify the machine works
+1005. [P3] Naturalise the tool's own conversations with users (humanizer skills plus self-improvement on tone and style)
+1006. [P3] Expand the self-improvement loop to cover every artifact, output, metric and setting (not only skills)
+1007. [P3] Verify and complete the user-set output templates system (3 ways, 2 modes) for every artifact
+1008. [P3] Add user-supplied API key support for all paid people-search and enrichment providers
+1009. [P3] Add automated congratulatory messages for milestones
+1010. [P3] Export the career journal to markdown so qmd can see it
+1011. [P3] Implement all agreed qmd suggestions into the hybrid package
+1012. [P3] [money-machine] Upgrade portfolio pages with templates, embedded media frames and motion
+1013. [P3] Ensure LinkedIn and CV auto-update from the memory bank
+1014. [P3] Clone my GitHub repos starting with marketing
+1015. [P3] Clone the n8n community workflow repos for marketing workflows
+1016. [P3] Compare the final merge against all root packages for missed features
+1017. [P3] Add system and user-set rate limits to the twitter tool
+1018. [P3] Crawl complete data for the first 1,000 most popular cities
+1019. [P3] Supply the missing rent-or-buy inputs: Lagos price, build-to-buy ratios, stability value
+1020. [P3] Run the red team analysis prompt on the CDPA comparison
+1021. [P3] Add the measured trust system that stops asking once suggestions keep being accepted
+1022. [P3] [money-machine] Build the compile stage and the activation installer client
+1023. [P3] Run everything done in claude, gemini and chatgpt through Kimi K3
+1024. [P3] Run the adversarial red team on whether xbrowser is even needed
+1025. [P3] Crosscheck that every global skill actually works in OpenCode
+1026. [P3] [money-machine] [started] Finish installing job-ops
+1027. [P3] [money-machine] Update CV, clean the GitHub and refresh portfolio links
+1028. [P3] [money-machine] Begin the prediction market strategy builder
+1029. [P3] [money-machine] Collate the virtual assistant tweet strategies and implement them on job sites one by one
+1030. [P3] [legal-account] Complete the TEF application
+1031. [P3] [promise] Finish Aunty Ngozi's n8n automations
+1032. [P3] [money-machine] Start solar business marketing: social media, website, then price comparison bot and solar chatbot
+1033. [P3] Finish the final QMD version of the Twitter bookmark scraper (Smaug)
+1034. [P3] [money-machine] Run the next Aistudio prompt: Max Charging Current and DC System Voltage checks
+1035. [P3] [money-machine] Verify the blackout risk warning system and revisit the blackout risk prompts
+1036. [P3] [money-machine] Modify the 24hr cache to start from measured net recharge instead of a full battery at 6pm
+1037. [P3] Search Twitter bookmarks for cold DM and job hunting guides and note the phone-friendly ones
+1038. [P3] [money-machine] Add plug-and-play ports to the external batteries including the generator wire outlet
+1039. [P3] [money-machine] Rework the solar website prices, raising tab 1 and 2 by N5-12k and increasing tab 3
+1040. [P3] Red team the whole job-hunting pipeline using the Hermes browser docs
+1041. [P3] Turn all the Hermes fixes into a patch shipped with the skills bundle
+1042. [P3] [money-machine] Implement the agreed job-hunting upgrades from the Q19-Q23 review
+1043. [P3] Integrate every Weave piece that fits PIA
+1044. [P3] [money-machine] Build the Twitter reply pipeline: seed creators, semantic and viral search, analysis, 6-phase writing
+1045. [P3] [money-machine] Expand job hunting's user testimonial monitoring with the Twitter tool's discovery system
+1046. [P3] Produce the full red team reports on the concepts and the current implementation
+1047. [P3] [money-machine] Redo the prediction market unfuck and job-hunting pipeline fixes in fresh chats with the new models
+1048. [P3] Fix the job-hunting backup cron so snapshots are encrypted
+1049. [P3] [money-machine] Extend Job-Ops sourcing to AI-resistant and physical-interaction jobs
+1050. [P3] [money-machine] Fix the app 2 template currency conversion and tighten the scoring
+1051. [P3] [outgoing-due] Buy around 12 more domain names and finish the Bachs setup
+1052. [P3] [outgoing-due] Send Rotimi N75k to help with the LLC registration
+1053. [P3] [money-machine] Implement the bookmarked social-search idea in the job hunter
+1054. [P3] [money-machine] Add Microsoft partner directory sourcing to the job hunter
+1055. [P3] Model OpenCode Go usage limits and how long the $60 models last for the job-hunting runs
+1056. [P3] [money-machine] Copy everything from xpilot.ink for the Twitter marketing tool
+1057. [P3] Set up the AI-powered science replication model this evening
+1058. [P3] [money-machine] Fix the table sorting and add sort-by-any-column
+1059. [P3] [money-machine] Solve the negative ratio ranking so the cost-effective model is not sunk to the bottom
+1060. [P3] [money-machine] Add separate floor sliders for brainstorm and execution tiers
+1061. [P3] Research how automation experts estimate token usage of unbuilt workflows
+1062. [P3] [money-machine] Add all benchmarks and a toggle to switch the intelligence column
+1063. [P3] [money-machine] Add deep user profiling to the Twitter tool's semantic search
+1064. [P3] [money-machine] Redesign bestmodelpicker so it does not look AI-made
+1065. [P3] [money-machine] Build the Reddit sales system for Hermes
+1066. [P3] [money-machine] Work on the slideshow video platform, then search bookmarks for free video tutorials
+1067. [P3] Add semantic search as a third ingestion option in the Twitter tool
+1068. [P3] Add the option to route tweets to third-party API or inbuilt content responses
+1069. [P3] Add memes, jokes and sarcasm content types to the Twitter tool
+1070. [P3] Add /last30days to Hermes agent
+1071. [P3] Install destructive_command_guard on OpenCode and Hermes
+1072. [P3] Add ponytail globally to OpenCode, Antigravity, and Hermes
+1073. [P3] [to-save] Fund the GitHub-PIA CSR non-profit to protect platforms with top models
+1074. [P3] Find a free way to use muse 1.3 on the phone
+1075. [P3] Add the 20 missing site essentials
+1076. [P3] Sort out Google Flow UGC technicals with the three maps
+1077. [P3] Connect the twitter tool to fit-to-brand
+1078. [P3] Run the Layer 1 cross-check and cross-mapping exercise
+1079. [P3] Complete the narrative extension questions before repair features
+1080. [P3] Pass the AmirMushich design guides through fit-to-brand
+1081. [P3] Finish the QMD login task
+1082. [P3] Switch QMD web search to tinyfish with searxng as backup
+1083. [P3] Build the video production pipeline on cheap Google Flow credits
+1084. [P3] Build the pre-launch checklist knowledgebase in QMD
+1085. [P3] Start the QMD skills, plugins and connectors work with the system prompt sections
+1086. [P3] Extract jev capabilities, strengths and weaknesses from every bookmarked usecase
+1087. [P3] Save each jev usecase and repo as an individual ADR file
+1088. [P3] Synthesize the jev ADRs into one central architecture design specification
+1089. [P3] Use the central architecture doc to find 150-300 more jev usecases via the ICP prompt process
+1090. [P3] Parse each project against the jev ADRs to find replaces, plug-ins and companions
+1091. [P3] Finish the workflow to use googleflow credits
+1092. [P3] Finish the twitter tool and its associated tools
+1093. [P3] Keep reworking the forwarder bot spec until it self-runs in fomo.app
+1094. [P3] Use the remaining free jev credits on Vercel and typesafe before they expire
+1095. [P3] Add RLM to jev and to the whole project to solve the small context window
+1096. [P3] Combine the jev-autoresearch system with grilling into one comprehensive interview system
+1097. [P3] Search notes and bookmarks with QMD for tutorials on running ads
+1098. [P3] Build the therapy app low-cost finetuning system on the jev-autoresearch and RLM chassis
+1099. [P3] Build a red team training program for myself with a weekly routine of books, tools and drills
+1100. [P3] Check whether everything from the second-brain example is applied in the prioritization noteapp
+1101. [P3] Check whether everything from the second-brain example is applied in QMD
+1102. [P3] Secure the cloud-side and static corpus with cloudflare security and tunnel tools
+1103. [P3] Add user settings to choose which files and corpuses stay offline only
+1104. [P3] Use jev for the natural-language-to-strategy workflow in the prediction market strategy builder
+1105. [P3] Record all user actions, inputs and outputs in the logs as a separate section
+1106. [P3] Make cloudflare artifacts sync automatically every 30 to 60 minutes
+1107. [P3] Swap all the models across the projects
+1108. [P3] Deeply dig through the qmd tool to find every granular place jev can apply
+1109. [P3] Get QMD working first, then change all the models from notes, bookmarks and benchmarks
+1110. [P3] Add the grilling skills and tinyfish agent-reach data layer plus zvec-grep memory on top of red teaming
+1111. [P3] Feed all the twitter repos to qmd to design its twitter reading feature
+1112. [P3] Crawl all of omoalhaja's twitter account and collate his techniques one by one
+1113. [P3] Use the decision-engine-redteaming engine to design pricing for all my apps and services
+1114. [P3] Build the PR tool now that jev is available
+1115. [P3] Ensure image reading is perfect for all tweet screenshots using Qmd over bookmarks and repos
+1116. [P3] Integrate cogsend into the twitter tool for easier posting instead of postiz
+1117. [P3] Resolve the flagged genesis-trigger fix and verify it is fully built out
+1118. [P3] Bake the shared agent tools into the next Instinct, Muse or Grokbot by default
+1119. [P3] Integrate the high-leverage job hunt skill into the job-hunting routine
+1120. [P3] Convince yourself to watch the omoalhaja cold outreach course to perfect the cold outreach system
+1121. [P3] Use jev to revise and red-team the industry sourcing engine architecture and consolidate its enrichment APIs
+1122. [P3] Add a hold-body blue collar job mode to the career path planner
+1123. [P3] Fix the browser use in job-hunting, trying old hermes options then jev, checking bookmarks
+1124. [P3] Perfect the cold outreach and email monitoring systems in job-hunting
+1125. [P3] Find whether a simplenote API exists and tools that build API/MCP/CLI endpoints for any website
+1126. [P3] Add a pipeline step that rejects shallow restatements of a book's idea in favour of non-obvious ones
+1127. [P3] Fix the provenance and knowledge-graph lineage chain when the first link is a bare empirical trigger
+1128. [P3] Document the outcome_predictors, intervention_testing and departure_impact experiment types
+1129. [P3] Specify how pi-autoresearch finds new correlations and what counts as a real discovery
+1130. [P3] Build the live zoom listener that transcribes, suggests questions and fact-checks calls against the knowledgebase
+1131. [P3] Design a universal empirical objective scoring system to evaluate the red teaming tool
+1132. [P3] Test the red teaming tool against the best vanilla models as a full benchmark
+1133. [P3] Build a dirt-cheap jev-based crawler to track job boards and hiring posts across all social media
+1134. [P3] Add Thinking Fast and Slow as the pre-eminent foundational framework under every component
+1135. [P3] Expand the internal mode by borrowing agency and independence concepts from all the books and the paper
+1136. [P3] Build PRE and the prioritization engine as Muse plugins with the specific empowerment
+1137. [P3] Build the repeated daily QMD task that recategorizes the newest bookmarks and surfaces money opportunities
+1138. [P3] Design and architect all my projects to use cloudflare wrangler and the cloudflare agents sdk
+1139. [P3] Use the finished red teaming tool as the base for all my twitter bots, one book at a time
+1140. [P3] [new-opportunity] Use a book, tweets, reddit and discord extracts with the redteaming framework to make quick topic apps
+1141. [P3] [new-opportunity] Dump all my projects and start wrapping twitter repos and tutorials onto parameterAI and free domains
+1142. [P3] [new-opportunity] Wrap the supermemory second brain first, compile to a binary and improve it with jev
+1143. [P3] Swap job-hunting for the toyosi prompts, the Abayomi repo and the 59-application replies
+1144. [P3] [new-opportunity] Next week wrap one repo and two lead gen, GTM or cold email articles for marketing
+1145. [P3] Operationalize one or two GUI and frontend design skills from bookmarks and repos using the 2nd brain
+1146. [P3] Let AI read screens, chats and calls to proactively suggest or do tasks
+1147. [P3] Add the axis framework of digital/physical, people/non-people and internal/external impact across all domains
+1148. [P3] Do a deep line-by-line red team comparison between the red teaming tool and the AI Therapist app
+1149. [P3] Extend the business-skeleton rigour to every domain: canonical resources, framework mapping and gap filling
+1150. [P3] Verify every output from all the chats was fully included in the specs, including the lost opera turns
+1151. [P3] Build this paper's core method as a formal addendum to AHPAS §4.4 validation, in full
+1152. [P3] Factor in a new location/culture axis and filter all modes through local variants in per-profile validation
+1153. [P3] Close the four gaps one by one: disattenuation addendum, trait-match category, reviewer_model, health domain
+1154. [P3] Add Opus 5.5 with curated launch-video seeds as the video generator process in fit-to-brand
+1155. [P3] Write Section 7 expanded with the 65 analysis dimensions
+1156. [P3] Write Section 8 expanded with the 6 guardrails
+1157. [P3] Add the architecture diagram and question-battery template library as additional structural material
+1158. [P3] Reconcile the General Business Operations section against §4.10
+1159. [P3] Write §6.2 domain-specific question batteries for Medicine, Law and Engineering
+1160. [P3] Write §6.3 cross-domain meta-patterns: Experience Paradox, Two-Person Rule, Communication Goldilocks
+1161. [P3] Write the five LLM and Jev combination patterns
+1162. [P3] Crosscheck that every single task in the consolidated queue has been completed
+1163. [P3] Turn the Windows optimizing njemanze thread into a tool
+1164. [P3] Curate the complete list of Windows optimization themes, use cases and dimensions
+1165. [P3] Add a real-time rate-limit fallback router to bestmodelpicker
+1166. [P3] Design the Windows tool onboarding UX so it beats plain AI chat
+1167. [P3] Check whether the prioritization engine breaks down exactly as the variance critique describes
+1168. [P3] Train a skill bundle that constantly passes Pangram using backpass and jev
+1169. [P3] Improve salaryindex.ng know-your-worth with CV matching and pay-scale ranking
+1170. [P3] Add the incentives feature to the leverage tool so the decider also bears the consequences
+1171. [P3] Add Kahneman's biases, network theory and incentives as foundational frameworks in every app
+1172. [P3] Find and map the best researched frameworks for the full CFT Sequence inputs
+1173. [P3] Expand the Matzner Test deal-screening scorecard until it is exhaustive
+1174. [P3] Generate in full all the files of both toolkits
+1175. [P3] [new-opportunity] Create the full end-to-end AI consultant version for selling AI change programmes by business size
+1176. [P3] Use levels.fyi, Blind and Glassdoor-style sites as data sources for negotiation features
+1177. [P3] Build the advanced deploy router putting every platform CLI into one tool with openship
+1178. [P3] Build the one-click Chrome bundler and deploy tool
+1179. [P3] Evaluate knowledge-graph systems to close the QMD wiki limitations, starting with Supermemory
+1180. [P3] Install Supermemory on Antigravity, make a desktop binary and build out all UI surfaces in the spec
+1181. [P3] Ask opencode for a detailed granular breakdown of the end-to-end job hunting process
+1182. [P3] Wire supermemory with jev entity and fact extraction plus connectors
+1183. [P3] Clear out the LinkedIn Sales Navigator with Omoalhaja
+1184. [P3] Set up a quick social media automation process and accounts on reddit, threads, Bluesky and IG
+1185. [P3] Run a quick SEO audit and improvement on my sites using seoo.tools
+1186. [P3] Replicate the new QMD knowledgebase features into the zvec-grep based knowledgebase
+1187. [P3] Complete a deep read of all current, valid and core chats and flag every issue
+1188. [P3] Merge everything accurately, deleting nothing, fitting each component into its right slot
+1189. [P3] Unify everything into one systematic architecture with structures applied the same everywhere
+1190. [P3] Borrow all the QMD user and control planes for job-hunting
+1191. [P3] Finish setting up the Gemini Pro account in opencode
+1192. [P3] Finish the bandwidthguard internet management chat
+1193. [P3] Run the video pipeline: project specs, ICP, video types, script templates, character maps, videos
+1194. [P3] Read the relationship transcripts and turn each recurring lesson into its own relationship app
+1195. [P3] Create the grilling and mastery module and embed it into all my apps
+1196. [P3] Set up Omp as the Antigravity replacement and fix Hermes
+1197. [P3] Export full application pages as markdown or text, individually on WhatsApp and as a one-click zip
+1198. [P3] Package application pages by category and sort source platforms by category, with deadline query operators
+1199. [P3] Redesign the job alerts control plane with the emilkowalski plugin and reorder the information architecture
+1200. [P3] Write a fast calculator for total estimated messages, limited by the provider usage limit
+1201. [P3] Add application tracking with no authentication, or a very simple Google authentication setup
+1202. [P3] Join the crawler tool to QMD and compare it to the job-hunting suite for gaps or redundancy
 1203. [P3] Export my AI chats via archive exports tomorrow
 1204. [P3] Always answer whether to code a Cloudflare scraper, use a prebuilt repo, or install an agent harness
 1205. [P3] Add start-time filtering so alerts only cover jobs younger than the chosen window
@@ -1303,79 +1303,79 @@
 1301. [P3] Connect personal_context to job-hunting to generate the full starbank
 1302. [P3] Redownload and update the twitter projects and fetch all new readmes with github-pia
 1303. [P3] Copy the competitor's whole design as screenshots and PDF in Google Drive
-1304. [P3] Disable the EdgeUpdate services
-1305. [P3] Check whether the DoSvc service can be safely disabled
-1306. [P3] Collect Codex tips from Twitter day by day
-1307. [P3] Fix the two notepad++ items with glm-uncensored
-1308. [P3] Finish the image input test
-1309. [P3] Repeat the image test for FreeLLMAPI
-1310. [P3] Add back the save guide button
-1311. [P3] Add ROAS budget switcher to the prediction market chart
-1312. [P3] [money-machine] Move the 'api calls saved' details to backend logs and remove the frontend bar
-1313. [P3] Fix the invoice quantity fields so every digit can be deleted
-1314. [P3] [money-machine] Add a PDF download button to the comparison table
-1315. [P3] Finish the pending xbrowser task
-1316. [P3] [money-machine] Refine save logic so 'Result saved' shows only after a successful write
-1317. [P3] [money-machine] Add a Clear All Logs button in the Logs tab (Developer mode)
-1318. [P3] Whitelist Amara's bot as the Personal Assistant bot
-1319. [P3] [money-machine] Use Mimo for manual testing of the prediction market app
-1320. [P3] Create the Threads account
-1321. [P3] [started] Scour GitHub for AEO/GEO skill bundles to add to the SEO ahrefs-copy tool
-1322. [P3] Install the official typesafe-ai skill to use jev in existing projects
-1323. [P3] Use Artificial Analysis for all benchmark needs
-1324. [P3] Fix the slow performance
-1325. [P3] Bookmark every one of the ten books that build liking, trust and listening
-1326. [P3] Buy a new phone charger, the current one is dying
-1327. [P3] Build a quick agent that reads notes and emails and adds items to the google calendar
-1328. [P3] Use the Mitchell Keller approach to revise the industry sourcing engine
-1329. [P3] Email the Condia editor about AI in Africa coverage
-1330. [P3] Find the cheapest place to buy opus 5.5 and other models, and adapt BCWES to the model list
-1331. [P3] Go back through every listed book to find more that apply to the internal mode
-1332. [P3] Apply the affiliate program security provisions
-1333. [P3] Add the ideas tab that surfaces highly rated ideas from the user's demographic
-1334. [P3] Learn when each axis triggers rather than on every search
-1335. [P3] Check whether the platform can handle tweets, threads, reddit, telegram, discord and AI chats as source material
-1336. [P3] Add the v1.0 specs to the redteaming context folder alongside the other spec collections
-1337. [P3] Revisit the Annex's self-review reasoning and separate the two rationales
-1338. [P3] Cite the calibrated one-in-four caution wherever decision_stress_test output is shown to a human
-1339. [P3] Write the full unabridged version as its own separate document
-1340. [P3] Absorb the second option into §4.10's general layer and add a way to solve the discoverability problem
-1341. [P3] Split the document into two files now (Physical Services and Org People Ops)
-1342. [P3] Close the cookbook-pattern gap in the spec
-1343. [P3] Add the scale performance metrics tables to the spec
-1344. [P3] Decide the code-in-specs question so Appendix D can move forward
-1345. [P3] Illustrate the whole process with a complete worked example
-1346. [P3] Add short pop-up descriptions of each source and the types of things it provides
-1347. [P3] Turn the Paul Graham article into a startup list checker of all components that should be in my startup
-1348. [P3] Add a direct WHY and HOW reason to every hypocrisy callout in the hypocrisy bot
-1349. [P3] Translate the jev code outputs from the test runs into a simple English report
-1350. [P3] Install the TypeSafe skill
-1351. [P3] Let users add their own cold email template and customise the email format
-1352. [P3] Add the writing style function to the 12 reasons therapist bot
-1353. [P3] Check whether the red-teaming framework distillation method also works for distilling tweets
-1354. [P3] Then slowly start arranging my context files
-1355. [P3] Add a toggle to focus the tool on spec docs and AI chats rather than the codebase
-1356. [P3] Estimate the WhatsApp message usage for every step so the combined system stays inside the Kapso free limit
-1357. [P3] Turn that module into a scheduled twitter search feature, running say every week
-1358. [P3] Add getclera.com and the other new job boards to the job alert site
-1359. [P3] Add freellm.sh providers/models and related free-AI repos to bestmodelpicker provider list
-1360. [P3] Crawl twitter for advice on applying to YC and rank tips
-1361. [P3] Add experimental.ai APIs to evaluation list
-1362. [P3] Cold-email: apply deliverability rule (under 1% reply with OOO = deliverability problem, 1-15% positive = offer problem)
-1363. [P3] Add careerswithmary interview-gauntlet and inclusivelyremote to opportunity_desk
-1364. [P3] Later: crawl all tweets, distill views on women and relationships into a counseling bot
-1365. [P3] Open Hermes desktop and test whether it is working
-1366. [P3] Build cold-email deliverability diagnostics using OOO and positive-reply thresholds
-1367. [P3] Download the Black List and Blood List movies to watch
-1368. [P3] Work on founder video: collect motion-video tweets and asset resources
-1369. [P3] Collect lead source tweets and articles for TAM company discovery
-1370. [P3] Clean up the whole site, general and admin
+1304. [P3] Clean up the whole site, general and admin
+1305. [P3] Disable the EdgeUpdate services
+1306. [P3] Check whether the DoSvc service can be safely disabled
+1307. [P3] Collect Codex tips from Twitter day by day
+1308. [P3] Fix the two notepad++ items with glm-uncensored
+1309. [P3] Finish the image input test
+1310. [P3] Repeat the image test for FreeLLMAPI
+1311. [P3] Add back the save guide button
+1312. [P3] Add ROAS budget switcher to the prediction market chart
+1313. [P3] [money-machine] Move the 'api calls saved' details to backend logs and remove the frontend bar
+1314. [P3] Fix the invoice quantity fields so every digit can be deleted
+1315. [P3] [money-machine] Add a PDF download button to the comparison table
+1316. [P3] Finish the pending xbrowser task
+1317. [P3] [money-machine] Refine save logic so 'Result saved' shows only after a successful write
+1318. [P3] [money-machine] Add a Clear All Logs button in the Logs tab (Developer mode)
+1319. [P3] Whitelist Amara's bot as the Personal Assistant bot
+1320. [P3] [money-machine] Use Mimo for manual testing of the prediction market app
+1321. [P3] Create the Threads account
+1322. [P3] [started] Scour GitHub for AEO/GEO skill bundles to add to the SEO ahrefs-copy tool
+1323. [P3] Install the official typesafe-ai skill to use jev in existing projects
+1324. [P3] Use Artificial Analysis for all benchmark needs
+1325. [P3] Fix the slow performance
+1326. [P3] Bookmark every one of the ten books that build liking, trust and listening
+1327. [P3] Buy a new phone charger, the current one is dying
+1328. [P3] Build a quick agent that reads notes and emails and adds items to the google calendar
+1329. [P3] Use the Mitchell Keller approach to revise the industry sourcing engine
+1330. [P3] Email the Condia editor about AI in Africa coverage
+1331. [P3] Find the cheapest place to buy opus 5.5 and other models, and adapt BCWES to the model list
+1332. [P3] Go back through every listed book to find more that apply to the internal mode
+1333. [P3] Apply the affiliate program security provisions
+1334. [P3] Add the ideas tab that surfaces highly rated ideas from the user's demographic
+1335. [P3] Learn when each axis triggers rather than on every search
+1336. [P3] Check whether the platform can handle tweets, threads, reddit, telegram, discord and AI chats as source material
+1337. [P3] Add the v1.0 specs to the redteaming context folder alongside the other spec collections
+1338. [P3] Revisit the Annex's self-review reasoning and separate the two rationales
+1339. [P3] Cite the calibrated one-in-four caution wherever decision_stress_test output is shown to a human
+1340. [P3] Write the full unabridged version as its own separate document
+1341. [P3] Absorb the second option into §4.10's general layer and add a way to solve the discoverability problem
+1342. [P3] Split the document into two files now (Physical Services and Org People Ops)
+1343. [P3] Close the cookbook-pattern gap in the spec
+1344. [P3] Add the scale performance metrics tables to the spec
+1345. [P3] Decide the code-in-specs question so Appendix D can move forward
+1346. [P3] Illustrate the whole process with a complete worked example
+1347. [P3] Add short pop-up descriptions of each source and the types of things it provides
+1348. [P3] Turn the Paul Graham article into a startup list checker of all components that should be in my startup
+1349. [P3] Add a direct WHY and HOW reason to every hypocrisy callout in the hypocrisy bot
+1350. [P3] Translate the jev code outputs from the test runs into a simple English report
+1351. [P3] Install the TypeSafe skill
+1352. [P3] Let users add their own cold email template and customise the email format
+1353. [P3] Add the writing style function to the 12 reasons therapist bot
+1354. [P3] Check whether the red-teaming framework distillation method also works for distilling tweets
+1355. [P3] Then slowly start arranging my context files
+1356. [P3] Add a toggle to focus the tool on spec docs and AI chats rather than the codebase
+1357. [P3] Estimate the WhatsApp message usage for every step so the combined system stays inside the Kapso free limit
+1358. [P3] Turn that module into a scheduled twitter search feature, running say every week
+1359. [P3] Add getclera.com and the other new job boards to the job alert site
+1360. [P3] Add freellm.sh providers/models and related free-AI repos to bestmodelpicker provider list
+1361. [P3] Crawl twitter for advice on applying to YC and rank tips
+1362. [P3] Add experimental.ai APIs to evaluation list
+1363. [P3] Cold-email: apply deliverability rule (under 1% reply with OOO = deliverability problem, 1-15% positive = offer problem)
+1364. [P3] Add careerswithmary interview-gauntlet and inclusivelyremote to opportunity_desk
+1365. [P3] Later: crawl all tweets, distill views on women and relationships into a counseling bot
+1366. [P3] Open Hermes desktop and test whether it is working
+1367. [P3] Build cold-email deliverability diagnostics using OOO and positive-reply thresholds
+1368. [P3] Download the Black List and Blood List movies to watch
+1369. [P3] Work on founder video: collect motion-video tweets and asset resources
+1370. [P3] Collect lead source tweets and articles for TAM company discovery
 1371. [P3] Build movie recommendation tool from bookmarked lists
 1372. [P3] Collate saved Wikipedia articles into a ranked movie and TV graph
 1373. [P3] Buy the cockroach powder, pack of rubber bands and three earphones
-1374. [P3] Run job-hunting plugin as-is in opencode and see how well it runs
-1375. [P3] Run job-hunting plugin in hermes today and capture the current error message
-1376. [P3] Collect AliExpress items and get the fan cord, both chargers and fan port fixed at Konwei
+1374. [P3] Collect AliExpress items and get the fan cord, both chargers and fan port fixed at Konwei
+1375. [P3] Run job-hunting plugin as-is in opencode and see how well it runs
+1376. [P3] Run job-hunting plugin in hermes today and capture the current error message
 1377. [P3] [new-opportunity] Add shipping price field to shopping cart and order page modules
 1378. [P3] [new-opportunity] Add BM25 and advanced search bars to product catalog and internet catalog pages
 1379. [P3] Find what is using excess data (nvidia API, opencode/deepseek, or chrome)
@@ -1384,9 +1384,9 @@
 1382. [P3] Apply STAR/PREP/BLUF/AIDA speaking frameworks to decision engine, strategy engine, and general purpose apps
 1383. [P3] Add Visajobsdaily as a source to opportunity_desk
 1384. [P3] Try out deepseek, glm 5.3, kimi 3.1 and other models on Nvidia NIM
-1385. [P3] Redesign all PDF exports to look more polished and classy
-1386. [P3] Add HackList as a source to opportunities
-1387. [P3] Use treg to pull real monthly search volume and top related keywords
+1385. [P3] Add HackList as a source to opportunities
+1386. [P3] Use treg to pull real monthly search volume and top related keywords
+1387. [P3] Redesign all PDF exports to look more polished and classy
 1388. [P3] Set up treg in opencode using llms.txt
 1389. [P3] Use treg to find the work email of Peter Steinberger
 1390. [P3] Combine ChatGPT internet monitor tool with mtn search toolings

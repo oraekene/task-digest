@@ -1072,7 +1072,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "d001",
@@ -29299,18 +29304,20 @@
       "source_title": "https://chatgpt.com/c/6abfce29-7ac8-83ea-a70d-e1dcec4cd23f oraelosiken",
       "quote": "that guy's tweet (summary of omoalhaja's method) -> 50 cold linkedin DMs",
       "status": "open",
-      "tier": 2,
+      "tier": 3,
       "impact": 0.3,
       "deadline": null,
       "first_seen": "2026-10-03",
       "completed": null,
-      "why": "Concrete outreach batch with a named method.",
+      "why": "Concrete outreach batch with a named method. | demoted: stale",
       "category": "none",
-      "checkin_state": "queued",
+      "checkin_state": "demoted",
       "checkin_due": "2026-11-17",
-      "checkin_at": "2026-11-17",
+      "checkin_at": "2026-12-02",
       "checkin_jev": 0.86,
-      "checkin_reason": "jev 0.86"
+      "checkin_reason": "no answer",
+      "demoted_from": 2,
+      "demoted_at": "2026-12-02"
     },
     {
       "id": "b1708",
@@ -29451,18 +29458,20 @@
       "source_title": "SUITE OF RELATIONSHIP APPS:",
       "quote": "make each (including their sub features) into individual apps",
       "status": "open",
-      "tier": 1,
+      "tier": 2,
       "impact": 0.4,
       "deadline": null,
       "first_seen": "2026-10-04",
       "completed": null,
-      "why": "Explicit productisation decision. | money: money-machine",
+      "why": "Explicit productisation decision. | money: money-machine | demoted: stale",
       "category": "money-machine",
-      "checkin_state": "queued",
+      "checkin_state": "demoted",
       "checkin_due": "2026-11-18",
-      "checkin_at": "2026-11-18",
+      "checkin_at": "2026-12-02",
       "checkin_jev": 0.99,
-      "checkin_reason": "jev 0.99"
+      "checkin_reason": "no answer",
+      "demoted_from": 1,
+      "demoted_at": "2026-12-02"
     },
     {
       "id": "b1715",
@@ -29471,18 +29480,20 @@
       "source_title": "SUITE OF RELATIONSHIP APPS:",
       "quote": "CREATE A SEPERATE MODULE FOR THIS FUNCTIONALITY, THAT I THEN EMBED INTO ALL MY APPS",
       "status": "open",
-      "tier": 2,
+      "tier": 3,
       "impact": 0.2,
       "deadline": null,
       "first_seen": "2026-10-04",
       "completed": null,
-      "why": "Explicit build; same 2-hour drilling method as in 15bb70d0e45d4b22892daa4b5d261f8a.",
+      "why": "Explicit build; same 2-hour drilling method as in 15bb70d0e45d4b22892daa4b5d261f8a. | demoted: stale",
       "category": "none",
-      "checkin_state": "queued",
+      "checkin_state": "demoted",
       "checkin_due": "2026-11-18",
-      "checkin_at": "2026-11-18",
+      "checkin_at": "2026-12-02",
       "checkin_jev": 0.87,
-      "checkin_reason": "jev 0.87"
+      "checkin_reason": "no answer",
+      "demoted_from": 2,
+      "demoted_at": "2026-12-02"
     },
     {
       "id": "b1716",
@@ -29726,18 +29737,20 @@
       "source_title": "Claude 1: Omp as Antigravity replacement (still fix hermes)",
       "quote": "multi-user web saas (just put in your keys and/or use telegram for unlimited - free option for my friends - or monthly N5k/mo payment",
       "status": "open",
-      "tier": 1,
+      "tier": 2,
       "impact": 0.4,
       "deadline": null,
       "first_seen": "2026-10-04",
       "completed": null,
-      "why": "Revenue model priced in the note. | money: money-machine",
+      "why": "Revenue model priced in the note. | money: money-machine | demoted: stale",
       "category": "money-machine",
-      "checkin_state": "queued",
+      "checkin_state": "demoted",
       "checkin_due": "2026-11-18",
-      "checkin_at": "2026-11-18",
+      "checkin_at": "2026-12-02",
       "checkin_jev": 0.98,
-      "checkin_reason": "jev 0.98"
+      "checkin_reason": "no answer",
+      "demoted_from": 1,
+      "demoted_at": "2026-12-02"
     },
     {
       "id": "b1728",
@@ -29812,18 +29825,20 @@
       "source_title": "Claude 1: Omp as Antigravity replacement (still fix hermes)",
       "quote": "/////then i need to go through all my twitter bookmarks and start listing out all the new job directories i have found",
       "status": "open",
-      "tier": 2,
+      "tier": 3,
       "impact": 0.3,
       "deadline": null,
       "first_seen": "2026-10-04",
       "completed": null,
-      "why": "Next Task 5, the source list the tool needs.",
+      "why": "Next Task 5, the source list the tool needs. | demoted: stale",
       "category": "none",
-      "checkin_state": "queued",
+      "checkin_state": "demoted",
       "checkin_due": "2026-11-18",
-      "checkin_at": "2026-11-18",
+      "checkin_at": "2026-12-02",
       "checkin_jev": 0.7,
-      "checkin_reason": "jev 0.70"
+      "checkin_reason": "no answer",
+      "demoted_from": 2,
+      "demoted_at": "2026-12-02"
     },
     {
       "id": "b1732",
@@ -29898,18 +29913,20 @@
       "source_title": "Claude 1: Omp as Antigravity replacement (still fix hermes)",
       "quote": "compare\nto the job-hunting suite to see if it plugs any gaps or it is redundant (already features in job hunting that do it)",
       "status": "open",
-      "tier": 2,
+      "tier": 3,
       "impact": 0.2,
       "deadline": null,
       "first_seen": "2026-10-04",
       "completed": null,
-      "why": "Avoids rebuilding a feature that exists.",
+      "why": "Avoids rebuilding a feature that exists. | demoted: stale",
       "category": "none",
-      "checkin_state": "queued",
+      "checkin_state": "demoted",
       "checkin_due": "2026-11-18",
-      "checkin_at": "2026-11-18",
+      "checkin_at": "2026-12-02",
       "checkin_jev": 0.77,
-      "checkin_reason": "jev 0.77"
+      "checkin_reason": "no answer",
+      "demoted_from": 2,
+      "demoted_at": "2026-12-02"
     },
     {
       "id": "b1736",
@@ -30028,18 +30045,20 @@
       "source_title": "Claude 1: Omp as Antigravity replacement (still fix hermes)",
       "quote": "THEN EVERY MORNING ITS\n- get all job, opportunities, freelance alerts",
       "status": "open",
-      "tier": 1,
+      "tier": 2,
       "impact": 0.4,
       "deadline": null,
       "first_seen": "2026-10-04",
       "completed": null,
-      "why": "The daily income routine the note defines.",
+      "why": "The daily income routine the note defines. | demoted: stale",
       "category": "none",
-      "checkin_state": "queued",
+      "checkin_state": "demoted",
       "checkin_due": "2026-11-18",
-      "checkin_at": "2026-11-18",
+      "checkin_at": "2026-12-02",
       "checkin_jev": 0.72,
-      "checkin_reason": "jev 0.72"
+      "checkin_reason": "no answer",
+      "demoted_from": 1,
+      "demoted_at": "2026-12-02"
     },
     {
       "id": "b1742",
@@ -30107,18 +30126,20 @@
       "source_title": "Claude 1: Omp as Antigravity replacement (still fix hermes)",
       "quote": "Then later turn the whole job-hunting into a whatsapp bot. MAIN PAID",
       "status": "open",
-      "tier": 1,
+      "tier": 2,
       "impact": 0.4,
       "deadline": null,
       "first_seen": "2026-10-04",
       "completed": null,
-      "why": "The paid tier, explicitly sequenced later. | money: money-machine",
+      "why": "The paid tier, explicitly sequenced later. | money: money-machine | demoted: stale",
       "category": "money-machine",
-      "checkin_state": "queued",
+      "checkin_state": "demoted",
       "checkin_due": "2026-11-18",
-      "checkin_at": "2026-11-18",
+      "checkin_at": "2026-12-02",
       "checkin_jev": 0.76,
-      "checkin_reason": "jev 0.76"
+      "checkin_reason": "no answer",
+      "demoted_from": 1,
+      "demoted_at": "2026-12-02"
     },
     {
       "id": "b1746",
@@ -33389,7 +33410,12 @@
       "first_seen": "2026-10-12",
       "completed": null,
       "why": "Free endpoints to replace the current NIM setup.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1902",
@@ -33404,7 +33430,12 @@
       "first_seen": "2026-10-12",
       "completed": null,
       "why": "Idea in the same note; routes models by benchmark scores.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1903",
@@ -33419,7 +33450,12 @@
       "first_seen": "2026-10-12",
       "completed": null,
       "why": "Numbered task in the free-endpoints list.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1904",
@@ -33434,7 +33470,12 @@
       "first_seen": "2026-10-12",
       "completed": null,
       "why": "Paid plan currently unusable; finish the integration.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1905",
@@ -33449,7 +33490,12 @@
       "first_seen": "2026-10-12",
       "completed": null,
       "why": "Merge country and residency threads into the japa agent chats.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t060",
@@ -33463,7 +33509,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t061",
@@ -33477,7 +33528,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-02",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t062",
@@ -33491,7 +33547,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-02",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t063",
@@ -33505,7 +33566,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t064",
@@ -33519,7 +33585,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t067",
@@ -33533,7 +33604,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t068",
@@ -33547,7 +33623,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t071",
@@ -33561,7 +33642,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-02",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t072",
@@ -33575,7 +33661,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "t073",
@@ -33589,7 +33680,12 @@
       "deadline": null,
       "first_seen": "2026-10-17",
       "completed": null,
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1906",
@@ -33634,7 +33730,12 @@
       "first_seen": "2026-10-17",
       "completed": null,
       "why": "Income-critical task with time pressure.",
-      "category": "money-machine"
+      "category": "money-machine",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-02",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1909",
@@ -33649,7 +33750,12 @@
       "first_seen": "2026-10-17",
       "completed": null,
       "why": "Project-level refactoring.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-02",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1910",
@@ -33664,7 +33770,12 @@
       "first_seen": "2026-10-17",
       "completed": null,
       "why": "Marketing and customer acquisition initiative.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1911",
@@ -33679,7 +33790,12 @@
       "first_seen": "2026-10-17",
       "completed": null,
       "why": "Tooling and setup.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1912",
@@ -33694,7 +33810,12 @@
       "first_seen": "2026-10-17",
       "completed": null,
       "why": "Research/informational task.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1913",
@@ -33709,7 +33830,12 @@
       "first_seen": "2026-10-17",
       "completed": null,
       "why": "Development planning and implementation.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1914",
@@ -33739,7 +33865,12 @@
       "first_seen": "2026-10-17",
       "completed": null,
       "why": "Core development tooling dependency.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1916",
@@ -33754,7 +33885,12 @@
       "first_seen": "2026-10-17",
       "completed": null,
       "why": "Critical replacement coding alternative.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-01",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1917",
@@ -33844,7 +33980,12 @@
       "first_seen": "2026-10-18",
       "completed": null,
       "why": "Dataset research.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-02",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1923",
@@ -33859,7 +34000,12 @@
       "first_seen": "2026-10-18",
       "completed": null,
       "why": "Tool setup.",
-      "category": "none"
+      "category": "none",
+      "checkin_state": "queued",
+      "checkin_due": "2026-12-02",
+      "checkin_at": "2026-12-02",
+      "checkin_jev": null,
+      "checkin_reason": "Jev unavailable"
     },
     {
       "id": "b1924",
